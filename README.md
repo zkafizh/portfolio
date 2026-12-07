@@ -3,7 +3,7 @@
 Personal portfolio website showcasing my journey as an Informatics student at President University, software developer, and IoT enthusiast.
 
 ## 🌐 Live Site
-**https://zkafizh.github.io/portfolio/**
+**https://zkafizh-portfolio.vercel.app**
 
 ## 📋 Sections
 - **Hero** — Introduction, CTAs, social links
@@ -41,14 +41,14 @@ Built with **antislop** principles:
 ## 📁 Project Structure
 ```
 portfolio/
-├── portfolio.html   # Complete website (single file)
+├── index.html       # Complete website (single file)
 ├── IMG_7475.JPG     # Profile photo
 └── README.md        # This file
 ```
 
 ## 🚀 Local Development
 ```bash
-# Just open portfolio.html in a browser
+# Just open index.html in a browser
 # Or serve locally:
 npx serve .
 # Python: python -m http.server 8000
