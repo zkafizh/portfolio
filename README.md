@@ -29,14 +29,24 @@ Personal portfolio website showcasing my journey as an Informatics student at Pr
 - **Fonts** — Space Grotesk (display), JetBrains Mono (mono)
 - **No frameworks, no build step** — Single-file deployment
 
-## ✨ Design Philosophy
-Built with **antislop** principles:
-- No fake stats, testimonials, or placeholder content
-- Real data only from actual resume
-- WCAG AA contrast, keyboard navigation, reduced motion support
-- Automatic dark/light mode via `prefers-color-scheme`
-- Mobile-first responsive (320px+)
-- ENERGY 3 / RHYTHM 2 / MOTION 2 — bold, expressive, deliberate
+## 🔧 Under the Hood
+Everything ships in one `index.html` — hand-written HTML, CSS and JavaScript served straight from the repository root. No framework, no build step, no `package.json`: the file you read in this repo is the file the browser gets.
+
+**By the numbers**
+- 1 file, 0 dependencies, 0 build steps
+- 8 sections, 7 project cards, 8 certificates, 3 languages, all static markup
+- ~155 lines of vanilla JS in a single `'use strict'` closure
+
+**Details worth a look**
+- **Dark by default.** The light theme only wakes up on `prefers-color-scheme: light`, and the accent deepens from `#00d4aa` to `#00a888` there so contrast survives a pale background.
+- **Scroll effects that stay cheap.** Reveal animations run on one `IntersectionObserver` that unobserves each element as soon as it appears, and every scroll listener is registered `passive`.
+- **Reduced motion is a real path, not a slower one.** `prefers-reduced-motion: reduce` sets the transition durations to `0ms` and turns smooth scrolling off entirely.
+- **The mobile menu keeps its state honest.** `aria-expanded` flips with the panel, Escape closes it, and body scroll locks while it is open.
+- **Nav clicks land where you expect.** Anchor scrolling subtracts the sticky header height before jumping, then moves focus to the target.
+- **Contact form, no backend.** It posts to Formspree (form `mgakrlgk`) over AJAX, with `aria-live` regions carrying the success and error states.
+- **One deliberate omission.** Hero parallax is skipped because `::before` / `::after` cannot be selected for animation — the source says so in a comment.
+
+Every number on the page comes from the actual resume: GPA 3.63, TOEFL 583, 8 certificates, 7 shipped projects.
 
 ## 📁 Project Structure
 ```
