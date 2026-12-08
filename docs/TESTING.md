@@ -1,0 +1,155 @@
+# Testing — Phase 1 Baseline
+
+Date: 2026-12-09  
+Target: `https://zkafizh-portfolio.vercel.app/`  
+Branch under test: `main` (production); V2 branch has no implementation yet.
+
+## 1. Lighthouse
+
+Tool: Lighthouse 13.7.0 via `npx`, managed Chrome 158.  
+Command shape:
+
+```bash
+CHROME_PATH="…/chrome.exe" npx lighthouse https://zkafizh-portfolio.vercel.app/ \
+  --only-categories=performance,accessibility,best-practices,seo \
+  --chrome-flags="--headless=new --no-sandbox --disable-gpu" \
+  --output=json --output-path=lh-mobile.json --quiet
+```
+
+Desktop run added `--preset=desktop`.
+
+| Category | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 99 | 99 |
+| Accessibility | 90 | 90 |
+| Best practices | 96 | 96 |
+| SEO | 100 | 100 |
+
+| Metric | Mobile | Desktop |
+|---|---:|---:|
+| FCP | 1.8 s | 0.6 s |
+| LCP | 1.8 s | 0.9 s |
+| TBT | 0 ms | 0 ms |
+| CLS | 0 | 0 |
+| Speed Index | 2.1 s | 0.6 s |
+| Total transfer | 473 KiB | 473 KiB |
+
+Failing weighted audits:
+
+- `aria-required-children` — critical
+- `color-contrast` — serious
+- `landmark-one-main` — moderate
+- `errors-in-console` — the only error is a 404 for `/favicon.ico`
+
+PageSpeed Insights was attempted first but returned a quota error for the anonymous project. The local Lighthouse runs above are the measured baseline.
+
+## 2. axe-core
+
+Tool: axe-core 4.10.2, injected into the live page after animations completed and after scrolling through the document.
+
+| Rule | Impact | Result |
+|---|---|---|
+| `aria-required-children` | Critical | `.hero-social` and `.footer-social` have `role="list"` with bare `<a>` children |
+| `color-contrast` | Serious | Repeated small text at 2.55:1–2.92:1 (`#5a5a6a` on `#1a1a24` / `#0a0a0f`) |
+| `landmark-one-main` | Moderate | No `<main>` landmark |
+| `aria-allowed-role` | Minor | `role="listitem"` on `<article>` elements |
+
+Contrast failures include timeline locations, achievement headings, project periods/tags, language notes, and footer copyright. These are token-level problems, not one-off overrides.
+
+## 3. Manual checks
+
+### Responsive layout
+
+| Viewport | Result |
+|---|---|
+| 1440×900 | No horizontal overflow; 3-column project grid |
+| 390×844 | No horizontal overflow; one-column grids; desktop nav hidden; mobile trigger visible |
+| 320 px | Not exhaustively tested; target for Phase 2/5 |
+
+### Mobile menu
+
+- Closed state: 8 off-screen links remain in tab order because the panel is only translated (`transform: translateX(100%)`), not hidden/inert.
+- `Tab` from the menu button lands on the hidden "About" link.
+- Open state: `aria-expanded="true"`, body scroll locked; focus stays on the trigger.
+- Escape closes the panel and restores body scroll; focus already on the trigger.
+- No focus trap; background links remain reachable.
+- Trigger measures 27×44 px at 390 px.
+
+### Focus and landmarks
+
+- No skip link.
+- In-page nav calls `target.focus()` on `<section>` elements without `tabindex`; focus does not move to the section.
+- No `<main>` element.
+- `aria-current` is not used for the active nav item; a CSS class only.
+
+### No-JavaScript behavior
+
+- 3 timeline items and 7 project cards start at `opacity: 0`.
+- Only the IntersectionObserver script adds `.visible`.
+- Without JS, 10 content blocks are visually hidden; no `<noscript>` fallback.
+
+### Light theme
+
+- `--color-cool` is invalid (`#3a7fdore`).
+- `.logo-mark` has `background-image: none` in light mode.
+- Logo text computes to `rgb(250, 250, 250)` on `#fafafa`.
+- The automatic light theme is not shippable.
+
+### Form
+
+- `<form id="contact-form" novalidate>` has no `action` or `method`.
+- Formspree's AJAX script supplies behavior when it loads.
+- If the script fails, native submission falls back to a GET to the current URL; form contents may appear in the query string.
+- Formspree endpoint responds 405 to GET, which is expected for a POST-only endpoint.
+- No test submission was sent; the form's delivery was not verified.
+
+### Links and metadata
+
+- Internal anchors resolve; no broken `#` targets found.
+- Project cards contain 0 links.
+- `/favicon.ico`, `/robots.txt`, and `/sitemap.xml` return 404.
+- Only 3 `<meta>` tags; no OG/Twitter/canonical/JSON-LD.
+- Vercel production and GitHub Pages both return 200 for the same commit.
+
+## 4. Source checks
+
+- No API keys, tokens, or credentials found by a repository scan.
+- README claims MIT; no `LICENSE` file exists.
+- Current page is one 81 KB HTML file with inline CSS/JS; no build or test command exists.
+- The portrait is 1440×2160 and 406 KB; it has no `width`/`height`, `srcset`, or modern format.
+- Google Fonts and unpkg Formspree are third-party runtime requests.
+
+## 5. What is not verified
+
+- Formspree delivery (no test submission was sent).
+- Screen-reader behavior with real assistive technology.
+- Safari/Firefox rendering.
+- 320 px and 200% zoom layouts.
+- Production behavior under slow networks or CPU throttling beyond Lighthouse defaults.
+- Any deployed V2 implementation (none exists yet).
+
+## 6. Phase 2+ test gates
+
+| Gate | Command / method | Pass condition |
+|---|---|---|
+| TypeScript | `npm run typecheck` | 0 errors |
+| Production build | `npm run build` | clean |
+| Lint | `npm run lint` | 0 errors |
+| Unit tests | `npm test` (only high-value tests) | all pass |
+| Accessibility | axe on `/`, `/projects`, one detail route | 0 critical/serious |
+| Keyboard | manual tab/escape/focus-return pass | no traps; skip link works |
+| Responsive | 320, 390, 768, 1024, 1440 px | no horizontal overflow; media intact |
+| Lighthouse | mobile + desktop | ≥ 95 in all four categories |
+| Console | browser console on all key routes | no errors |
+| Links | internal + external link check | no broken internal links; external failures documented |
+| Secrets | search built client bundle | no token/private URL |
+| GitHub fallback | simulate 403/timeout | cached/error state visible, no crash |
+| Reduced motion | emulate `prefers-reduced-motion: reduce` | content visible, no transforms |
+| No-JS | disable JS | content remains readable; form has a documented fallback |
+
+## 7. Regression policy
+
+- Do not merge V2 if it scores below the V1 performance baseline without a documented reason.
+- Do not ship a project card without a real artifact and a truthful status.
+- Do not ship a light theme until every token and state passes contrast.
+- Do not run a production deployment from this branch without explicit approval.
