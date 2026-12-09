@@ -236,3 +236,10 @@ Deliberate omissions in Phase 2:
 - Hero reveal is transform-only; all content is visible at first paint. Terminal interaction is the only new hydration surface.
 - Desktop page height dropped from 10,560 px to 10,135 px while adding content.
 - Phase 2.1 Lighthouse: 100 mobile / 100 desktop; mobile LCP improved from 2.3 s to 0.9 s; transfer 321 KiB mobile. Mobile TBT varied 50–180 ms across runs.
+
+## 10. Phase 3 additions
+
+- Project explorer reuses the editorial index language: hairline rows, mono metadata, accent pressed states, and a polite live count.
+- Case-study pages keep the metadata rail (sticky on desktop, first on mobile) and hairline-section rhythm; architecture flows are text chips, not diagram images.
+- Credentials page reuses the same tokens; certificate cards use real WebP media with reserved aspect boxes. The preview dialog is a full-screen sheet with the mobile-menu focus pattern (trap, Escape, scroll lock, restore).
+- Homepage credentials section is a compact numbered list, keeping the Field Notes hierarchy without a card wall.

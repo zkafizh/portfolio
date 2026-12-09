@@ -252,3 +252,10 @@ All derivatives are WebP quality 82, preserve the source aspect ratio, and were 
 - Link verified credentials to their issuer verification pages, opening externally.
 - Add a disclosure that SUHU is preparation training, Linuxhackingid is webinar attendance, and IMPHNEN is community membership.
 - Do not add a homepage credentials section or navigation change until the owner approves the Phase 3D scope.
+
+## 10. Phase 3E privacy re-audit (2026-12-09)
+
+- Re-inspected all 24 public derivatives. Handwritten signatures are removed or redacted in every preview; printed names and wording are preserved, including the Thunderbird issued spelling.
+- The Entrepreneurship certificate is the least clean: its black signature strokes overlap the green printed names, so color-aware cleanup can leave faint residual marks. No generative reconstruction was used and nothing was retyped. The preview is retained because the names remain readable and the residual marks do not reproduce a legible signature; flag for owner review if stricter removal is wanted.
+- Credential IDs are intentionally public verification identifiers: they are printed on the certificates, embedded in Dicoding verification URLs, and present in the serialized payload because records are server-rendered. They are not displayed as visible text. Hiding them from visible UI does not make them private, and they are not described as private anywhere in the site copy.
+- No original PDFs, private filesystem paths, secrets, or staging files are tracked. The production build was verified from an isolated clean worktree without `.credentials-staging/`.

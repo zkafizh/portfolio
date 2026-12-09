@@ -125,6 +125,26 @@ Deferred to 3E: `PROGRESS.md`, `ROADMAP.md`, and `TESTING.md` updates and the fu
 
 ## 3E — Testing and documentation
 
-- [ ] Update `docs/PROGRESS.md`, `docs/ROADMAP.md`, and `docs/TESTING.md`.
-- [ ] Run the Phase 3 verification matrix.
-- [ ] Record evidence and remaining limitations.
+- [x] Full implementation audit (homepage, explorer, 8 details, credentials, dialog, terminal, nav, contact, 404).
+- [x] Certificate privacy re-audit of all 24 public derivatives and ID-exposure review.
+- [x] Content consistency across homepage, archives, details, About, and metadata.
+- [x] Accessibility/responsive testing at 320/390/768/1024/1366/1440 px plus 200% zoom proxy and reduced motion.
+- [x] Lighthouse: 3 runs per surface (home, explorer, Survive, credentials) on mobile and desktop.
+- [x] Clean-checkout reproducibility: isolated worktree `npm ci` (366 packages) + typecheck/lint/build without staging or local sources.
+- [x] Documentation updated: README, PROGRESS, ROADMAP (incl. Phase 4 plan), TESTING, PROJECT_INVENTORY, DESIGN_SYSTEM, CREDENTIALS_INVENTORY, CREDENTIALS_PUBLICATION, checklist.
+
+### 3E verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| axe-core | 0 violations on all 11 routes at 1440 px; 0 at 390 px (home/credentials/Survive) |
+| Overflow | None at 320/390/768/1024/1366/1440 px (home/projects/credentials/Survive) |
+| Console / images | 0 errors; 0 broken images |
+| Terminal | help/whoami/status/clear verified |
+| Mobile menu | Opens with focus in panel; Escape closes |
+| Reduced motion / zoom | Scroll auto; 200% proxy no overflow |
+| Lighthouse medians | Home 100/100, Explorer 100/100, Survive 99 mobile / 100 desktop, Credentials 99 mobile / 100 desktop; accessibility 100 everywhere, CLS 0 |
+| Clean checkout | `npm ci` + typecheck + lint + build pass isolated |
+| Environments | Chromium (Edge 158) tested; Firefox/WebKit unavailable — not claimed |
+
+Defects fixed in 3E: none required in shipped code (audit found no new functional defects); documentation staleness corrected. Remaining: Entrepreneurship faint residual marks (documented), IDs are public verification identifiers (documented, not private), Firefox/WebKit/Safari untested.

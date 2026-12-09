@@ -1,4 +1,4 @@
-# Testing — Phase 1 Baseline, Phase 2, and Phase 2.1
+# Testing — Phase 1 Baseline, Phase 2, 2.1, and Phase 3 (3A–3E)
 
 Date: 2026-12-09  
 Target: `https://zkafizh-portfolio.vercel.app/`  
@@ -286,3 +286,32 @@ The hero image removal improved LCP. The interactive terminal introduced hydrati
 - Live GitHub API data (Phase 4).
 - Full project detail routes and filters (Phase 3).
 - Public links for Survive, PPM, and Canteen.
+
+## 10. Phase 3 verification — 2026-12-09
+
+Target: local production build from `portfolio-v2` at `http://127.0.0.1:3100`. Tools: axe-core 4.10.2 (headless Edge 158 via CDP), Lighthouse 13.7.0 (Edge 158), manual keyboard passes. Firefox and WebKit were not available and were not tested; no physical Safari claim is made.
+
+| Gate | Result |
+|---|---|
+| TypeScript / lint / build | Pass (0 errors) |
+| Routes | Homepage, explorer, 8 case studies, credentials all 200; invalid slug 404 |
+| axe-core | 0 violations on all routes at 1440 px; 0 at 390 px on homepage/credentials/case study |
+| Responsive | No horizontal overflow at 320/390/768/1024/1366/1440 px; 200% zoom proxy passes |
+| Keyboard | Skip link first; mobile menu trap/Escape; explorer + credentials controls; dialog trap, Escape, focus restore |
+| Console / broken images | 0 errors; 0 broken images across routes |
+| Reduced motion | Content visible; smooth scrolling off |
+| Terminal | help/whoami/status/clear verified |
+| Contact | Copy-email present; Formspree form present (delivery not submitted in audit) |
+| Clean checkout | Isolated worktree: `npm ci` + typecheck + lint + build pass without staging/local sources |
+
+Lighthouse medians (3 runs per surface, mobile/desktop; CLS 0 on every run) are recorded per phase in `docs/evidence/phase-3a/`–`phase-3e/`. Phase 3E medians:
+
+| Surface | Mobile P/A/BP/SEO | Desktop P/A/BP/SEO |
+|---|---|---|
+| Homepage | 100/100/100/100 (LCP 0.91s, TBT 45ms) | 100/100/100/100 (LCP 0.26s) |
+| Project Explorer | 100/100/100/100 (LCP 0.76s, TBT 82ms) | 100/100/100/100 (LCP 0.49s) |
+| Survive case study | 99/100/100/100 (LCP 1.21s, TBT 127ms) | 100/100/100/100 (LCP 0.31s) |
+| Credentials | 99/100/100/100 (LCP 0.77s, TBT 95ms) | 100/100/100/100 (LCP 0.52s) |
+
+See `docs/evidence/phase-3e/audit.json` for the full 3E route/overflow/axe matrix and the per-run JSON reports for metrics.
+

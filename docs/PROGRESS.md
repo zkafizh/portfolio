@@ -2,14 +2,18 @@
 
 ## Current status
 
-Phase 2.1 complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 3 complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
 | 1 — Audit and discovery | Complete | Six docs; baseline measured |
 | 2 — Design system and shell | Complete | Next.js scaffold, tokens, typed content, responsive shell |
 | 2.1 — Visual refinement | Complete | Personal hero, terminal, identity strip, selected-work and copy refinement |
-| 3 — Homepage and showcase | Not started | Awaiting approval; detail routes, filters |
+| 3A — Project explorer | Complete | `/projects` search, filters, sort (`f99d628`) |
+| 3B — Case studies | Complete | 8 SSG detail routes, galleries, prev/next (`7f60849`) |
+| 3C — Credential inventory | Complete | 12 typed records; staged derivatives outside git (`061acad`) |
+| 3D — Credentials UI | Complete | `/credentials`, dialog, homepage section, nav (`2dcfe31`) |
+| 3E — Final audit | Complete | Axe/responsive/Lighthouse medians, clean-checkout build, docs |
 | 4 — GitHub and case studies | Not started | Depends on Phase 3 |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
@@ -56,6 +60,14 @@ Production remains V1 on `main`. V2 exists only on `portfolio-v2`.
 
 Full details are in `docs/TESTING.md`; screenshots are in `docs/evidence/phase-2.1/`.
 
+## Phase 3 outputs (3A–3E)
+
+- Project explorer at `/projects`: search by title/summary/stack, seven discipline filters, featured/newest/name sort, announced counts, empty state.
+- Eight project case studies at `/projects/[slug]` with objectives, architecture flows, challenges, verified testing rows, real screenshot galleries, limitations, related projects, and prev/next navigation.
+- Credentials inventory: 12 records in `content/credentials.ts` (6 featured) with sanitized derivatives in `public/credentials/`; handwritten signatures redacted, printed names and the Thunderbird issued spelling preserved.
+- Credentials page at `/credentials` with search, category filters, newest sort, on-demand preview dialog, and a compact homepage section; organizational experience integrated into About.
+- Final audit: axe 0 violations across routes, responsive checks at six widths, Lighthouse medians at targets, isolated clean-checkout `npm ci` + build passing without staging or local sources.
+
 ## Decisions made
 
 1. **Keep the terminal lightweight:** no external terminal package, a small local command set, no network requests.
@@ -76,4 +88,4 @@ Full details are in `docs/TESTING.md`; screenshots are in `docs/evidence/phase-2
 
 ## Next action
 
-Await Phase 3 approval. Do not begin project detail routes, GitHub integration, or deployment.
+Await Phase 4 approval. Do not begin GitHub integration or deployment without approval.

@@ -1,8 +1,8 @@
 # Muhammad Azka Hafizh — Portfolio V2
 
-Phase 2.1 of the portfolio rebuild: a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, and case-study disclosures.
+Portfolio V2 (Phase 3 complete): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
 
-**Status:** Phase 2.1 is implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
+**Status:** Phase 3 (3A–3E) is implemented and audited on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
 
 ## Live production
 
@@ -44,7 +44,15 @@ npm run lint
 npm run build
 ```
 
-Phase 2.1 results are recorded in [`docs/TESTING.md`](docs/TESTING.md). Screenshots are in [`docs/evidence/phase-2.1/`](docs/evidence/phase-2.1/). The Phase 2 screenshots remain as historical evidence.
+Phase 3 results are recorded in [`docs/TESTING.md`](docs/TESTING.md) and [`docs/PHASE-3-CHECKLIST.md`](docs/PHASE-3-CHECKLIST.md). Screenshots and Lighthouse reports are in [`docs/evidence/phase-3a/`](docs/evidence/phase-3a/) through [`docs/evidence/phase-3e/`](docs/evidence/phase-3e/).
+
+## Phase 3 scope (3A–3E)
+
+- Project explorer with search, filters, and sort (3A).
+- Eight case-study detail pages with evidence galleries (3B).
+- Credential inventory and sanitized asset pipeline (3C).
+- Credentials page, preview dialog, homepage section, and navigation (3D).
+- Final audit, clean-checkout build, and documentation (3E).
 
 ## Current scope
 
@@ -53,7 +61,7 @@ Phase 2.1 results are recorded in [`docs/TESTING.md`](docs/TESTING.md). Screensh
 - Per-project case-study disclosures containing evidence and publication notes.
 - Sanitized AI Agent Workspace systems case study.
 - 3D Coin Collector and Gas Leak Alert content records for later phases.
-- No project detail pages, GitHub dashboard, search, or filters yet. Those are Phase 3–4.
+- Eight project detail pages, a searchable project explorer, and a credentials showcase shipped in Phase 3; the GitHub dashboard remains Phase 4.
 
 ## Content rules
 
@@ -69,16 +77,18 @@ Phase 2.1 results are recorded in [`docs/TESTING.md`](docs/TESTING.md). Screensh
 app/
   layout.tsx, page.tsx, globals.css, icon.svg, not-found.tsx
 components/
-  mobile menu, hero terminal, identity strip, copy-email, project media, status badge, tech list
-  sections/hero, selected-work, about, currently, systems, contact
+  mobile menu, hero terminal, identity strip, copy-email, project media, project explorer, case study, credential explorer, certificate preview
+  sections/hero, selected-work, about, currently, systems, credentials, contact
 content/
-  profile, projects, currently, github-fallback, types
+  profile, projects, case-studies, credentials, credential-types, currently, github-fallback, types
 lib/
-  navigation, project display helpers
+  navigation, project display helpers, project index, credentials
 public/images/
   optimized project and portrait media
+public/credentials/
+  sanitized certificate thumbnails and previews (signatures redacted)
 docs/
-  Phase 1 audit, Phase 2 evidence, Phase 2.1 evidence
+  Phase 1 audit, Phase 2/2.1 evidence, Phase 3 checklist, credentials inventory/manifest, Phase 3A–3E evidence
 ```
 
 ## V1

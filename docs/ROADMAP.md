@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, and 2.1 are complete on branch `portfolio-v2`. Phases 3–6 are proposed and require approval before implementation.
+Phases 1, 2, 2.1, and 3 are complete on branch `portfolio-v2`. Phases 4–6 require owner approval before implementation.
 
 ## Phase summary
 
@@ -9,7 +9,11 @@ Phases 1, 2, and 2.1 are complete on branch `portfolio-v2`. Phases 3–6 are pro
 | 1 — Audit | Repository, GitHub, local projects, design/architecture review | Six Phase 1 docs committed; no site changes | `docs: complete phase 1 audit and inventory` |
 | 2 — System | Next.js scaffold, tokens, content schema, shell, responsive layout | **Met:** build/typecheck/lint pass; axe 0; 4-width screenshots; Lighthouse 98–100 | `feat: establish v2 design system and app shell` |
 | 2.1 — Refinement | Personal hero and terminal, identity strip, copy, dates, case-study disclosures | **Met:** build/typecheck/lint pass; axe 0; Lighthouse 100/100; 5 evidence captures | `feat: refine v2 hero and selected work` |
-| 3 — Homepage | Hero, selected work, about, currently, timeline, contact, All Projects filter, project detail template | Every route renders; filters work; no console errors; keyboard pass | `feat: build v2 homepage and project showcase` |
+| 3A — Explorer | `/projects` search/filter/sort | **Met:** build/typecheck/lint pass; axe 0; keyboard verified | `feat: add searchable project explorer` |
+| 3B — Case studies | 8 detail routes with evidence galleries | **Met:** all routes 200; invalid slug 404; no broken links | `feat: add project detail pages and case studies` |
+| 3C — Credential inventory | 12 records; staged sanitized derivatives | **Met:** 12/12 accounted; classified; verification checked | `feat: add credential inventory and asset pipeline` |
+| 3D — Credentials UI | `/credentials`, dialog, homepage section, nav | **Met:** dialog keyboard pass; Lighthouse ≥95 / a11y 100 | `feat: add credentials showcase and certificate previews` |
+| 3E — Audit | Full audit, clean-checkout build, docs | **Met:** axe 0; medians at target; isolated `npm ci` build passes | `chore: finalize phase 3 audit and stabilization` |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
 | 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |
@@ -259,3 +263,18 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
 - Work stays on `portfolio-v2` until Phase 6 review.
 - Vercel preview deployments are allowed only after approval; production promotion is a separate explicit action.
 - GitHub Pages is a duplicate surface. Decide whether to retire it before launch; do not leave two canonical sites.
+
+## Phase 4 implementation plan (proposed, not started)
+
+**Goal:** live public GitHub data without exposing credentials or overstating activity.
+
+1. **Server-only route** (`app/api/github/route.ts`): read `GITHUB_TOKEN` server-side only; fetch owned public repositories (`per_page=100`), normalize name/description/language/stars/forks/updated/topics/URL/fork/archived flags.
+2. **Caching:** `fetch` with `revalidate: 3600` and ETag handling; timeouts; degrade to `content/github-fallback.ts` snapshot with a visible stale notice.
+3. **Rate limits:** handle 403/rate-limit and 5xx by serving cached/fallback data and labelling it; never crash the page.
+4. **Privacy:** never send the token to the client; exclude private, empty, and third-party repositories; verify by searching the built client bundle.
+5. **Presentation:** quiet dashboard rows (name, description, language, stars, forks, updated, link) with search, language filter, sort, and originals/forks toggle; no invented contribution graph.
+6. **Verification:** compare normalized output to GitHub for a sample; simulate 403/timeout; keyboard and axe pass on the dashboard.
+
+## Phase 3 completion note
+
+Phase 3 (3A–3E) is complete on `portfolio-v2`. Production remains V1 on `main`. Phase 4 requires owner approval before implementation.

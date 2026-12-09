@@ -123,3 +123,10 @@ A five-project editorial set gives range without turning the homepage into a car
 4. Never claim a team project as solo work. Use "Team project — [role]" and state the split when known.
 5. Never publish private repository URLs, client media, or third-party song/film assets without permission.
 6. Every number on the site must have a source in `content/` or in a linked artifact.
+
+## 8. Phase 3 implementation status (2026-12-09)
+
+- All eight projects have detail pages (`/projects/[slug]`) with evidence-based case studies; Coin Collector was corrected to the final 10-coin/120-second scope (195 in-engine assertions) during Phase 3B.
+- Credentials: 12 records in `content/credentials.ts` with sanitized derivatives in `public/credentials/` (see `docs/CREDENTIALS_INVENTORY.md`). SUHU is preparation training, Linuxhackingid is webinar attendance, and IMPHNEN is membership only.
+- Counts (projects 8, featured 5, credentials 12, featured 6) are derived from typed content, not hardcoded.
+- Open evidence gaps unchanged: Survive public build/video and device gates; PPM/Canteen public repos and contribution splits; Gas Leak hardware/tests; AI Workspace UI.
