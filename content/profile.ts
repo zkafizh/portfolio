@@ -1,0 +1,70 @@
+import type {
+  EducationEntry,
+  ExperienceEntry,
+  SkillGroup,
+} from "./types";
+
+export const profile = {
+  name: "Muhammad Azka Hafizh",
+  shortName: "Azka Hafizh",
+  role: "Computing student · software builder",
+  location: "Bekasi, Indonesia",
+  email: "hafizhziyad@gmail.com",
+  availability: "Open to internships and freelance work",
+  intro:
+    "I build software across AI automation, game development, and creative technology — with a preference for systems that are easy to inspect and honest about their limits.",
+  about: [
+    "I am a computing student at President University, working across software, AI tooling, games, and creative technology. My projects tend to sit where a clear interface meets a defensible implementation.",
+    "That ranges from a two-wave Roblox survival prototype and a local-first agent workspace to a full-stack printing system and a native Android canteen app. I care about readable systems, real evidence, and shipping the unglamorous parts.",
+  ],
+  focus: ["AI automation", "Game systems", "Creative tooling"],
+  links: {
+    github: "https://github.com/zkafizh",
+    linkedin: "https://www.linkedin.com/in/zkafizh/",
+    instagram: "https://instagram.com/zkafizh",
+  },
+  skills: [
+    {
+      label: "Languages",
+      items: ["TypeScript", "JavaScript", "Java", "Kotlin", "PHP", "Luau", "Python", "SQL"],
+    },
+    {
+      label: "Web & systems",
+      items: ["Next.js", "React", "Tailwind CSS", "Node.js", "Express", "MySQL", "SQLite"],
+    },
+    {
+      label: "Creative & game",
+      items: ["Remotion", "FFmpeg", "Roblox Studio", "Rojo", "Blender", "UPBGE"],
+    },
+    {
+      label: "Tooling",
+      items: ["Git", "Vercel", "XAMPP", "MCP", "OMP / DSH"],
+    },
+  ] satisfies SkillGroup[],
+  education: [
+    {
+      institution: "President University",
+      program: "Sarjana Komputer (S.Kom.) — Informatics",
+      period: "Sep 2025 — Present",
+      location: "Bekasi, West Java",
+      detail:
+        "Coursework in software development, data structures, algorithms, and web technologies.",
+    },
+    {
+      institution: "MAS Darunnajah",
+      program: "High School Diploma",
+      period: "Jun 2021 — Jun 2024",
+      location: "Karawang, West Java",
+    },
+  ] satisfies EducationEntry[],
+  experience: [
+    {
+      organization: "Darul Ma'rifah Islamic Boarding School",
+      role: "Teacher — Devotion",
+      period: "Jul 2024 — May 2025",
+      location: "Sawangan, Depok City",
+      detail:
+        "Taught Islamic lessons and general education subjects during a year of service.",
+    },
+  ] satisfies ExperienceEntry[],
+};

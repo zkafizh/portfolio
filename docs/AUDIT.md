@@ -2,6 +2,7 @@
 
 Date: 2026-12-09  
 Canonical repository: `https://github.com/zkafizh/portfolio`  
+Phase 2 update: the Next.js shell is implemented on `portfolio-v2`; see `PROGRESS.md` and `TESTING.md`. Production remains V1 on `main`.  
 Working clone: owner's workstation (absolute path omitted)  
 Audit branch: `portfolio-v2` (created from clean `main`; not pushed)
 

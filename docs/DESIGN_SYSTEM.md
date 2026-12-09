@@ -1,6 +1,6 @@
 # Design System — Portfolio V2
 
-Status: proposed. Not implemented. Phase 2 will turn these decisions into tokens and components.
+Status: implemented in Phase 2 on `portfolio-v2`. Dark-only; no light theme shipped.
 
 ## 1. Design concept
 
@@ -43,7 +43,7 @@ No gradient fills. Images may have a CSS scrim for legibility. Do not use purple
 |---|---|---|
 | Display | **Instrument Serif** | 400 + italic; large editorial headlines. Tight leading. |
 | Body/UI | **Manrope** | 400/500/600; 16–18 px body, 1.55–1.65 leading. |
-| Metadata | **JetBrains Mono** | 11–12 px, uppercase, tracking 0.08–0.14em; dates, indexes, status. |
+| Metadata | **JetBrains Mono** | 11 px, uppercase, tracking 0.1–0.16em; dates, indexes, status. |
 
 Use `next/font` with local subsets; no runtime Google Fonts request. Font files must be OFL-compatible and shipped with their licenses.
 
@@ -204,13 +204,22 @@ Before shipping a page, reject it if it has:
 - Body text below 16 px or metadata below 11 px at 1.4 leading.
 - A light theme that has not been contrast-tested.
 
-## 8. Phase 2 deliverable
+## 8. Phase 2 implementation record
 
-Phase 2 should produce:
+Implemented:
 
-- `app/globals.css` (or Tailwind theme) with the tokens above.
-- Font loading via `next/font`.
-- Header, footer, skip link, container, section intro, status badge, media frame, and project row primitives.
-- A static design proof of the homepage at 1440, 1024, 768, and 390 px.
-- An axe pass with zero critical/serious violations on the proof.
-- A written note on any token that failed contrast and how it was fixed.
+- Tokens in `app/globals.css` via Tailwind `@theme`; no light theme.
+- Instrument Serif, Manrope, and JetBrains Mono via `next/font`; no runtime font request.
+- Header, skip link, footer, mobile menu, section heading, status badge, project media, technology list, copy-email button, and section components.
+- Editorial hero with an 8/4 desktop split, five alternating project rows, grayscale portrait, numbered sections, and hairline rules.
+- Motion limited to the mobile menu; all other transitions are CSS.
+- Focus-visible ring, 44 px targets, mobile focus trap, inert background, reduced-motion path.
+- Evidence at 1440×900, 1366×768, 768×1024, and 390×844.
+- axe: 0 violations at 1440, 768, and 390.
+
+Deliberate omissions in Phase 2:
+
+- No light mode.
+- No custom cursor, glow, glass, gradient headline, or scroll-jacking.
+- No project detail pages or filter UI yet; those are Phase 3.
+- No autoplaying video; media is still imagery until a poster/video treatment is implemented.

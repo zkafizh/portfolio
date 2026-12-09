@@ -1,76 +1,85 @@
-# Muhammad Azka Hafizh — Portfolio
+# Muhammad Azka Hafizh — Portfolio V2
 
-Personal portfolio website showcasing my journey as an Informatics student at President University, software developer, and IoT enthusiast.
+Phase 2 of the portfolio rebuild: a dark-first, editorial developer portfolio built with Next.js, TypeScript, and Tailwind CSS.
 
-## 🌐 Live Site
-**https://zkafizh-portfolio.vercel.app**
+**Status:** Phase 2 shell is implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
 
-## 📋 Sections
-- **Hero** — Introduction, CTAs, social links
-- **About** — Personal statement + key metrics (GPA, experience, projects, certificates)
-- **Education** — President University (S.Kom, GPA 3.63) + MAS Darunnajah
-- **Experience** — Teacher at Darul Ma'rifah Islamic Boarding School
-- **Projects** — 7 featured projects:
-  - **QR Flow** — Automated lead-generation prototype with dynamic QR codes (WhatsApp/Email deep-linking)
-  - **Gas Leak Alert** — IoT safety system (ESP32 + MQ-6) with real-time mobile notifications
-  - **Web Portfolio** — This website
-  - **Khutbatul Arsy Camp** — Event operations & competition coordination
-  - **Art Arena** — Public relations & proposal seeking
-  - **Zahirul Ma'ala Comparative Study** — Fundraising lead
-  - **Sports, Arts & Scouts Week** — PR & invitation management
-- **Skills & Certificates** — Marketing & Digital Sales, Software Development + 8 certificates
-- **Languages** — Arabic, English (TOEFL 583, English Domestic Excellent)
-- **Contact** — Email, phone, LinkedIn, Instagram, location + functional contact form
+## Live production
 
-## 🛠 Tech Stack
-- **HTML5** — Semantic, accessible markup
-- **CSS3** — Custom properties, Grid/Flexbox, animations, dark/light mode
-- **Vanilla JS** — Mobile menu, scroll spy, reveal animations, form handling, back-to-top
-- **Fonts** — Space Grotesk (display), JetBrains Mono (mono)
-- **No frameworks, no build step** — Single-file deployment
+The existing site is still live at <https://zkafizh-portfolio.vercel.app>. Do not deploy this branch without approval.
 
-## 🔧 Under the Hood
-Everything ships in one `index.html` — hand-written HTML, CSS and JavaScript served straight from the repository root. No framework, no build step, no `package.json`: the file you read in this repo is the file the browser gets.
+## Stack
 
-**By the numbers**
-- 1 file, 0 dependencies, 0 build steps
-- 8 sections, 7 project cards, 8 certificates, 3 languages, all static markup
-- ~155 lines of vanilla JS in a single `'use strict'` closure
+- Next.js 16.5.1 — App Router, static rendering
+- React 19.3.1
+- TypeScript 5.9.3
+- Tailwind CSS 4.3.5
+- Motion 15.0.2 — mobile menu only
+- Lucide 1.89.0
+- Instrument Serif, Manrope, JetBrains Mono via `next/font`
 
-**Details worth a look**
-- **Dark by default.** The light theme only wakes up on `prefers-color-scheme: light`, and the accent deepens from `#00d4aa` to `#00a888` there so contrast survives a pale background.
-- **Scroll effects that stay cheap.** Reveal animations run on one `IntersectionObserver` that unobserves each element as soon as it appears, and every scroll listener is registered `passive`.
-- **Reduced motion is a real path, not a slower one.** `prefers-reduced-motion: reduce` sets the transition durations to `0ms` and turns smooth scrolling off entirely.
-- **The mobile menu keeps its state honest.** `aria-expanded` flips with the panel, Escape closes it, and body scroll locks while it is open.
-- **Nav clicks land where you expect.** Anchor scrolling subtracts the sticky header height before jumping, then moves focus to the target.
-- **Contact form, no backend.** It posts to Formspree (form `mgakrlgk`) over AJAX, with `aria-live` regions carrying the success and error states.
-- **One deliberate omission.** Hero parallax is skipped because `::before` / `::after` cannot be selected for animation — the source says so in a comment.
+## Local development
 
-Every number on the page comes from the actual resume: GPA 3.63, TOEFL 583, 8 certificates, 7 shipped projects.
-
-## 📁 Project Structure
-```
-portfolio/
-├── index.html       # Complete website (single file)
-├── IMG_7475.JPG     # Profile photo
-└── README.md        # This file
-```
-
-## 🚀 Local Development
 ```bash
-# Just open index.html in a browser
-# Or serve locally:
-npx serve .
-# Python: python -m http.server 8000
+npm install
+npm run dev
 ```
 
-## 📄 License
-MIT — Feel free to use as reference for your own portfolio.
+Open <http://localhost:3000>.
 
----
+Production build:
 
-**Connect with me:**
-- 📧 hafizhziyad@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/zkafizh)
-- 📸 [Instagram](https://instagram.com/zkafizh)
-- 📍 Bekasi, West Java, Indonesia
+```bash
+npm run build
+npm run start -- -p 3100
+```
+
+Open <http://localhost:3100>.
+
+## Checks
+
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
+Phase 2 results are recorded in [`docs/TESTING.md`](docs/TESTING.md). Screenshots are in [`docs/evidence/phase-2/`](docs/evidence/phase-2/).
+
+## Current scope
+
+- Responsive header, hero, selected work, about, currently-building, systems case study, contact, and footer.
+- Five featured projects: Survive the Random Chaos, Cinematic Code Lyrics, Motion Graphics Agent Skill, PPM Printing Service System, Campus Canteen.
+- Sanitized AI Agent Workspace systems case study.
+- 3D Coin Collector and Gas Leak Alert content records for later phases.
+- No project detail pages, GitHub dashboard, search, or filters yet. Those are Phase 3–4.
+
+## Content rules
+
+- Private repositories and local-only projects are described without links.
+- Public links point only to public repositories.
+- Simulated telemetry is labelled as simulated.
+- Empty repositories, unverified project claims, and unauthorized third-party media are excluded.
+- The public phone number is removed from V2.
+
+## Structure
+
+```text
+app/
+  layout.tsx, page.tsx, globals.css, icon.svg, not-found.tsx
+components/
+  mobile menu, copy-email, project media, status badge, tech list
+  sections/hero, selected-work, about, currently, systems, contact
+content/
+  profile, projects, currently, github-fallback, types
+lib/
+  navigation, project display helpers
+public/images/
+  optimized project and portrait media
+docs/
+  Phase 1 audit and Phase 2 evidence
+```
+
+## V1
+
+`index.html`, `IMG_7475.JPG`, and the existing deployment remain untouched for the production site. V2 is additive on `portfolio-v2` until approved.

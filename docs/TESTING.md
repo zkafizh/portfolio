@@ -1,8 +1,8 @@
-# Testing — Phase 1 Baseline
+# Testing — Phase 1 Baseline and Phase 2 Verification
 
 Date: 2026-12-09  
 Target: `https://zkafizh-portfolio.vercel.app/`  
-Branch under test: `main` (production); V2 branch has no implementation yet.
+Baseline: `main` production. Phase 2: local production build from `portfolio-v2` at `http://127.0.0.1:3100`.
 
 ## 1. Lighthouse
 
@@ -153,3 +153,79 @@ Contrast failures include timeline locations, achievement headings, project peri
 - Do not ship a project card without a real artifact and a truthful status.
 - Do not ship a light theme until every token and state passes contrast.
 - Do not run a production deployment from this branch without explicit approval.
+
+## 8. Phase 2 verification — 2026-12-09
+
+Target: local production build at `http://127.0.0.1:3100`.  
+Commands: `npm run build`, `npm run start -- -p 3100`, Lighthouse 13.7.0, axe-core 4.10.2.
+
+### Build and static checks
+
+| Check | Result |
+|---|---|
+| `npm run build` | Pass; `/`, `/_not-found`, `/icon.svg` generated |
+| `npm run typecheck` | Pass, 0 errors |
+| `npm run lint` | Pass, 0 warnings/errors |
+| Internal anchors | No broken targets |
+| Rendered private names/URLs | None found |
+| Rendered phone number | None |
+| Browser console / uncaught errors | 0 at 1440, 768, and 390 |
+| Horizontal overflow | None at 1440, 1366, 1024, 768, 390 |
+
+### Lighthouse
+
+| Category | V1 mobile | V2 mobile | V1 desktop | V2 desktop |
+|---|---:|---:|---:|---:|
+| Performance | 99 | **98** | 99 | **100** |
+| Accessibility | 90 | **100** | 90 | **100** |
+| Best practices | 96 | **100** | 96 | **100** |
+| SEO | 100 | **100** | 100 | **100** |
+
+| Metric | V2 mobile | V2 desktop |
+|---|---:|---:|
+| FCP | 0.9 s | 0.2 s |
+| LCP | 2.3 s | 0.3 s |
+| TBT | 70 ms | 0 ms |
+| CLS | 0 | 0 |
+| Speed Index | 0.9 s | 0.3 s |
+| Interactive | 3.4 s | 0.3 s |
+| Transfer | 344 KiB | 346 KiB |
+
+Notes:
+
+- V1 was measured against the live Vercel site; V2 was measured against a local production server. The comparison is directional, not a controlled deployment comparison.
+- The hero image has `fetchpriority="high"` and `loading="eager"`; Lighthouse confirms the priority hint. Mobile LCP remains 2.3 s in the latest run.
+- Mobile performance varied between runs; 98 is the final recorded run.
+
+### Accessibility
+
+axe-core returned **0 violations** at 1440×900, 768×1024, and 390×844.
+
+Manual checks:
+
+- Skip link is the first tab stop and moves focus to `<main id="main">`.
+- Mobile menu: `aria-expanded` and label update, focus moves into the dialog, Tab cycles within the panel, Escape closes, focus returns to the trigger, `<main>` and footer become `inert`, body scroll locks.
+- No off-screen links remain tabbable when the menu is closed.
+- Reduced motion: animation duration collapses to 0.01 ms, content opacity remains 1, smooth scrolling becomes `auto`.
+- All project images have non-empty alt text; PPM screenshot is cropped to exclude teammate identity.
+
+### Evidence screenshots
+
+Saved in `docs/evidence/phase-2/`:
+
+- `desktop-1440x900.png`
+- `laptop-1366x768.png`
+- `tablet-768x1024.png`
+- `mobile-390x844.png`
+- `mobile-menu-390x844.png`
+- `work-1440x900.png`
+- `about-1440x900.png`
+- `lighthouse-summary.json` — trimmed category/metric summary
+
+### What remains unverified
+
+- Deployment on Vercel, Safari/Firefox, physical phones, and 200% zoom.
+- Real GitHub API behavior (not implemented yet).
+- Project detail routes and All Projects filters (Phase 3–4).
+- Team contribution splits and public links for Survive, PPM, and Canteen.
+- Form delivery (no form in Phase 2).

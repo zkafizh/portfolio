@@ -1,13 +1,13 @@
 # Roadmap — Portfolio V2
 
-Phase 1 is complete on branch `portfolio-v2`. Phases 2–6 are proposed and require approval before implementation.
+Phases 1 and 2 are complete on branch `portfolio-v2`. Phases 3–6 are proposed and require approval before implementation.
 
 ## Phase summary
 
 | Phase | Scope | Exit gate | Commit |
 |---|---|---|---|
 | 1 — Audit | Repository, GitHub, local projects, design/architecture review | Six Phase 1 docs committed; no site changes | `docs: complete phase 1 audit and inventory` |
-| 2 — System | Next.js scaffold, tokens, content schema, shell, responsive layout | Build/typecheck pass; axe 0 critical/serious on static proof; 4-width review | `feat: establish v2 design system and app shell` |
+| 2 — System | Next.js scaffold, tokens, content schema, shell, responsive layout | **Met:** build/typecheck/lint pass; axe 0; 4-width screenshots; Lighthouse 98–100 | `feat: establish v2 design system and app shell` |
 | 3 — Homepage | Hero, selected work, about, currently, timeline, contact, All Projects filter, project detail template | Every route renders; filters work; no console errors; keyboard pass | `feat: build v2 homepage and project showcase` |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
@@ -17,7 +17,19 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
 
 ## Phase 2 — Design system, architecture, responsive shell
 
+**Status: complete (2026-12-09).**  
 **Goal:** a real application shell and design proof, not the final homepage.
+
+### Delivered
+
+- Next.js 16.5.1 App Router shell with static rendering and strict TypeScript.
+- Dark-only token system in `app/globals.css`; fonts via `next/font`.
+- Typed content for projects, case studies, profile, skills, education, experience, currently-building, and GitHub fallback.
+- Responsive homepage: header, hero, five-project editorial index, about, currently, sanitized systems case study, contact, footer, 404.
+- Mobile menu with focus trap, inert background, Escape handling, and focus return.
+- Copy-email interaction with `aria-live` feedback.
+- Evidence screenshots and Phase 2 test record.
+- No private repository names, no phone number, no third-party music.
 
 ### Tasks
 
@@ -27,23 +39,24 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
 4. Create the typed content layer:
    - `content/profile.ts`
    - `content/projects.ts`
-   - `content/github-fallback.json`
+   - `content/github-fallback.ts`
    - `lib/projects.ts` for filtering/sorting helpers.
 5. Build primitives:
    - `SkipLink`, `SiteHeader`, `MobileMenu`, `SiteFooter`
-   - `Container`, `SectionIntro`, `StatusBadge`, `MediaFrame`, `TechList`
-6. Build a static homepage proof with header, hero, one selected-work row, about block, and footer.
+   - `SectionHeading`, `StatusBadge`, `ProjectMedia`, `TechList`, `CopyEmail`
+6. Build a static homepage proof with header, hero, selected-work index, about, currently, systems, contact, and footer.
 7. Add base metadata, favicon, and a placeholder-free 404 page.
 8. Record design decisions and any token changes in `docs/DESIGN_SYSTEM.md`.
 
 ### Verification
 
-- `npm run typecheck` and `npm run build` pass.
-- axe on the static proof: 0 critical, 0 serious.
-- No horizontal overflow at 1440, 1024, 768, 390 px.
-- Keyboard: skip link, header, mobile menu open/close/escape/focus return.
-- No runtime Google Fonts request.
-- Reduced-motion CSS verified.
+- **Met:** `npm run typecheck`, `npm run lint`, and `npm run build` pass.
+- **Met:** axe returns 0 violations at 1440×900, 768×1024, and 390×844.
+- **Met:** no horizontal overflow at 1440, 1366, 1024, 768, 390 px.
+- **Met:** skip link, mobile menu focus trap, Escape, focus return, and inert background verified.
+- **Met:** fonts are loaded by `next/font`; no runtime Google Fonts request.
+- **Met:** reduced-motion CSS verified.
+- **Met:** Lighthouse 98 mobile / 100 desktop; screenshots saved in `docs/evidence/phase-2/`.
 
 ### Commit
 

@@ -21,7 +21,7 @@ Profile bio/name/location: empty (`name: "zkafizh"`, no bio, no blog)
 | [`StudentApp`](https://github.com/zkafizh/StudentApp) | Public | Original | Java | Small Android exercise | 0 / 0 | 2026-10-27 | No — academic exercise |
 | [`FinSpace`](https://github.com/zkafizh/FinSpace) | Public | Original | — | Empty repository | 0 / 0 | 2026-04-04 | No — exclude |
 | Private Canteen repository | Private | Original | Java | Complete course prototype | — | 2026-12-08 | Only after publication approval |
-| Private Facebook Reels repository | Private | Original | Python | Active private pipeline | — | 2026-12-03 | No — private/client-style work |
+| Private motion pipeline repository | Private | Original | Python | Active private pipeline | — | 2026-12-03 | No — private/client-style work |
 
 ### Notes
 
@@ -29,7 +29,7 @@ Profile bio/name/location: empty (`name: "zkafizh"`, no bio, no blog)
 - `FinSpace` is empty and must not be presented as a project.
 - `StudentApp` is a small two-source-file Android/SQLite CRUD exercise. It is real but too thin for a featured slot.
 - The private Canteen repository is readable by the authenticated owner, but a public portfolio cannot link it until visibility changes.
-- The private Facebook Reels repository has no public media or repository link. It can only be described generically, with owner approval, or omitted.
+- The private motion pipeline repository has no public media or repository link. It can only be described generically, with owner approval, or omitted.
 
 ## 2. Local project inventory
 
@@ -48,7 +48,7 @@ Status legend: **Verified** = source and/or runtime evidence inspected; **Partia
 | **NOAH — Cinematic Lyrics** | Personal creative-coding film; complete private | Remotion, React, TypeScript, Shiki, FFmpeg, Whisper analysis | 50 s 9:16 master; detailed QA reports; screenshots and audio analysis | Uses a third-party song/reference video; cannot publish the media without rights | Private case study only; publish the sanitized `cinematic-code-lyrics` instead |
 | **QR Flow** | Claimed prototype | Unknown | Only portfolio prose and a limitations note | No source, repo, screenshots, demo, or dates | **Exclude** until evidence is supplied |
 | **StudentApp** | Academic Android exercise | Java, SQLite | Public repo; add/edit/delete/list student records | No README, screenshots, or depth | All Projects "Academic" at most |
-| **Facebook Reels Motion** | Private production pipeline | Python, GitHub Actions, FFmpeg | Private repo and local outputs | No public media or permission | Omit from public site unless approved |
+| **Private motion pipeline** | Private production pipeline | Python, GitHub Actions, FFmpeg | Private repo and local outputs | No public media or permission | Omit from public site unless approved |
 | **Portfolio V1** | Personal website | HTML, CSS, vanilla JS | Public repo; Vercel + GitHub Pages live | Single page; content issues documented in `AUDIT.md` | Replace with V2; keep as source/meta project if useful |
 | **PRESU / old portfolio clones** | Duplicate | HTML | Same repository at an earlier commit | Not a separate project | Exclude |
 | **Survive The Random Disaster** | Scaffold | Rojo | `default.project.json`, empty Git history | No commits, no game | Exclude/archive |
@@ -101,7 +101,18 @@ A five-project editorial set gives range without turning the homepage into a car
 | Contact preference | Contact | Phone currently public | Confirm removal or keep; email/LinkedIn are enough |
 | GitHub profile README | Profile | No bio/name | Add a short bio and pinned repositories |
 
-## 6. Accuracy rules for V2 content
+## 6. Phase 2 implementation status
+
+- The five recommended projects are implemented on the homepage in the approved order.
+- Cinematic Code Lyrics and Motion Graphics Agent Skill expose public repository links.
+- Survive the Random Chaos, PPM Printing Service, and Campus Canteen are rendered as private/local builds without links.
+- AI Agent Workspace is included as a sanitized systems case study with three manifest metrics.
+- 3D Coin Collector is in Currently Building.
+- Gas Leak Alert has a content record only; it is not featured and is explicitly labelled a simulated prototype.
+- QR Flow, FinSpace, private client-style motion work, and NOAH’s copyrighted media are excluded.
+- No private repository names or URLs appear in rendered HTML.
+
+## 7. Accuracy rules for V2 content
 
 1. A project is "Featured" only if it has a truthful status, at least one real visual, and a verifiable artifact or a clearly labeled private case study.
 2. Never describe simulated sensor data as hardware telemetry.
