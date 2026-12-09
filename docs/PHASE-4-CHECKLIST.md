@@ -31,3 +31,30 @@ Started 2026-12-09 from `portfolio-v2` at `0ef24c4` (Phase 3 complete).
 | Build | typecheck/lint/build pass; `/api/github` dynamic route |
 
 Deferred to 4B: dashboard UI, homepage GitHub section, navigation, and any contribution/pinned display.
+
+## 4B — GitHub dashboard UI
+
+- [x] Create `/github` as a server-first page consuming `getGitHubDataset()` (no duplicate fetching, no client API calls, no token required).
+- [x] Profile summary distinguishing profile-wide vs displayed counts.
+- [x] Featured repositories (cinematic-code-lyrics, motion-graphics-agent-skill) with case-study links; not labelled pinned.
+- [x] Repository explorer: search, language filter, All/Originals/Forks, sort (recent/stars/name), live count, empty state/reset.
+- [x] Language distribution labelled “Primary languages by repository” with counts/percentages; no chart dependency.
+- [x] Freshness banner (live/cache/snapshot) with timestamps; partial pagination serves the complete snapshot instead of partial totals.
+- [x] No navigation item, homepage section, or contribution calendar (all Phase 4C).
+
+### 4B verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| `npm run typecheck` / `lint` / `build` | Pass; `/github` static with 1h revalidation |
+| Live dataset | 4 repos; featured 2 with case-study links; demo link for portfolio |
+| Search | Title/issuer/topic narrow correctly (mocked + live) |
+| Filters | Language (Java → StudentApp); Forks → empty state with reset |
+| Sorting | Recent/stars/name verified |
+| Fallback | Invalid-token server returns `source: fallback` with snapshot date; banner captured |
+| axe | 0 violations (1440 all tested routes; 390 github/projects) |
+| Responsive | No overflow at 320/390/768/1024/1366/1440 px |
+| Lighthouse `/github` medians | Mobile 100/100/100/100 (LCP 0.76s, TBT 28ms); Desktop 100/100/100/100 (LCP 0.21s); CLS 0 |
+| Evidence | 5 screenshots + 6 Lighthouse reports in `docs/evidence/phase-4b/` |
+
+Deferred to 4C: homepage GitHub integration, global navigation, public activity. Deferred to 4D: GitHub security/resilience/performance audit.

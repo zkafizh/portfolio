@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, 2.1, 3, and 4A are complete on branch `portfolio-v2`. Phase 4B and Phases 5–6 require owner approval.
+Phases 1, 2, 2.1, 3, 4A, and 4B are complete on branch `portfolio-v2`. Phase 4C, 4D, and Phases 5–6 require owner approval.
 
 ## Phase summary
 
@@ -15,7 +15,9 @@ Phases 1, 2, 2.1, 3, and 4A are complete on branch `portfolio-v2`. Phase 4B and 
 | 3D — Credentials UI | `/credentials`, dialog, homepage section, nav | **Met:** dialog keyboard pass; Lighthouse ≥95 / a11y 100 | `feat: add credentials showcase and certificate previews` |
 | 3E — Audit | Full audit, clean-checkout build, docs | **Met:** axe 0; medians at target; isolated `npm ci` build passes | `chore: finalize phase 3 audit and stabilization` |
 | 4A — GitHub data | Server-only API module, endpoint, fallback | **Met:** live 200; secret scan clean; regressions pass | `feat: add resilient server-side GitHub data integration` |
-| 4B — Dashboard UI | Repository presentation on the site | Pending approval | — |
+| 4B — Dashboard UI | `/github` page, explorer, languages | **Met:** live/fallback verified; axe 0; Lighthouse at target | `feat: add GitHub dashboard` |
+| 4C — Homepage + nav | Homepage GitHub, navigation, public activity | Pending approval | — |
+| 4D — GitHub audit | Security/resilience/performance audit | Pending approval | — |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
 | 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |
@@ -129,8 +131,8 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
    - server-only `GITHUB_TOKEN`
    - `per_page=100`, owned repos
    - normalize fields: name, description, language, stars, forks, updated, topics, URL, fork/private flags
-   - `fetch` with `revalidate: 3600` and ETag
-   - timeout and fallback to `content/github-fallback.json`.
+   - `fetch` with `revalidate: 3600` (no ETag; documented in `docs/GITHUB_ARCHITECTURE.md`)
+   - timeout and fallback to `content/github-fallback.ts` (snapshot).
 2. Build the dashboard:
    - summary counts
    - repository search
@@ -271,7 +273,7 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
 **Goal:** live public GitHub data without exposing credentials or overstating activity.
 
 1. **Server-only route** (`app/api/github/route.ts`): read `GITHUB_TOKEN` server-side only; fetch owned public repositories (`per_page=100`), normalize name/description/language/stars/forks/updated/topics/URL/fork/archived flags.
-2. **Caching:** `fetch` with `revalidate: 3600` and ETag handling; timeouts; degrade to `content/github-fallback.ts` snapshot with a visible stale notice.
+2. **Caching:** `fetch` with `revalidate: 3600` (no ETag; see `docs/GITHUB_ARCHITECTURE.md`); timeouts; degrade to the complete `content/github-fallback.ts` snapshot with a visible stale notice (partial totals are never shown as complete).
 3. **Rate limits:** handle 403/rate-limit and 5xx by serving cached/fallback data and labelling it; never crash the page.
 4. **Privacy:** never send the token to the client; exclude private, empty, and third-party repositories; verify by searching the built client bundle.
 5. **Presentation:** quiet dashboard rows (name, description, language, stars, forks, updated, link) with search, language filter, sort, and originals/forks toggle; no invented contribution graph.

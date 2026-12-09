@@ -1,6 +1,6 @@
 # Design System — Portfolio V2
 
-Status: implemented in Phase 2 and refined in Phase 2.1 on `portfolio-v2`. Dark-only; no light theme shipped.
+Status: implemented through Phase 4B on `portfolio-v2`. Dark-only; no light theme shipped.
 
 ## 1. Design concept
 
@@ -75,7 +75,7 @@ Display headlines may use italic for one phrase, not every heading.
 ### Header
 
 - Left: name/wordmark, small role label.
-- Center/right: `Work`, `About`, `GitHub`, `Contact`.
+- Center/right: `Work`, `Projects`, `Credentials`, `About`, `Currently`, `Systems`, `Contact` (GitHub button links externally; a `/github` page exists without a nav item until Phase 4C).
 - Right: resume link (only when a real CV exists).
 - Sticky but not floating glass; a hairline bottom border appears after scroll.
 - Active section uses `aria-current="page"` and a short underline, not a colored pill.
@@ -243,3 +243,10 @@ Deliberate omissions in Phase 2:
 - Case-study pages keep the metadata rail (sticky on desktop, first on mobile) and hairline-section rhythm; architecture flows are text chips, not diagram images.
 - Credentials page reuses the same tokens; certificate cards use real WebP media with reserved aspect boxes. The preview dialog is a full-screen sheet with the mobile-menu focus pattern (trap, Escape, scroll lock, restore).
 - Homepage credentials section is a compact numbered list, keeping the Field Notes hierarchy without a card wall.
+
+## 11. Phase 4B GitHub dashboard
+
+- Dedicated `/github` page: “Building in public.” headline, profile stats distinguishing profile-wide vs displayed counts, featured repositories, explorer rows, and a compact language distribution.
+- Rows are quiet editorial entries (no admin cards/charts): name, description, language, stars/forks, pushed date, license, classification, GitHub/demo/case-study links.
+- Freshness is explicit (live/cached/snapshot) with timestamps; partial data never masquerades as complete totals.
+- No navigation item and no homepage section yet (Phase 4C); no contribution calendar.

@@ -1,8 +1,8 @@
 # Muhammad Azka Hafizh — Portfolio V2
 
-Portfolio V2 (Phase 3 complete): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
+Portfolio V2 (Phase 4B in progress): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
 
-**Status:** Phase 3 (3A–3E) is implemented and audited on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
+**Status:** Phases 3A–3E and 4A–4B are implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
 
 ## Live production
 
@@ -46,6 +46,11 @@ npm run build
 
 Phase 3 results are recorded in [`docs/TESTING.md`](docs/TESTING.md) and [`docs/PHASE-3-CHECKLIST.md`](docs/PHASE-3-CHECKLIST.md). Screenshots and Lighthouse reports are in [`docs/evidence/phase-3a/`](docs/evidence/phase-3a/) through [`docs/evidence/phase-3e/`](docs/evidence/phase-3e/).
 
+## Phase 4 scope (4A–4B)
+
+- Server-only GitHub data module with hourly revalidation and snapshot fallback (4A).
+- `/github` dashboard: profile summary, featured repositories, explorer, language distribution (4B). No contribution calendar.
+
 ## Phase 3 scope (3A–3E)
 
 - Project explorer with search, filters, and sort (3A).
@@ -61,7 +66,7 @@ Phase 3 results are recorded in [`docs/TESTING.md`](docs/TESTING.md) and [`docs/
 - Per-project case-study disclosures containing evidence and publication notes.
 - Sanitized AI Agent Workspace systems case study.
 - 3D Coin Collector and Gas Leak Alert content records for later phases.
-- Eight project detail pages, a searchable project explorer, and a credentials showcase shipped in Phase 3; the GitHub dashboard remains Phase 4.
+- Eight project detail pages, a searchable project explorer, and a credentials showcase shipped in Phase 3; a GitHub dashboard page (`/github`) shipped in Phase 4B (homepage integration is Phase 4C).
 
 ## Content rules
 
@@ -82,7 +87,7 @@ components/
 content/
   profile, projects, case-studies, credentials, credential-types, currently, github-fallback, types
 lib/
-  navigation, project display helpers, project index, credentials
+  navigation, project display helpers, project index, credentials, github (server, normalize, display)
 public/images/
   optimized project and portrait media
 public/credentials/

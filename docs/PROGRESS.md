@@ -2,7 +2,7 @@
 
 ## Current status
 
-Phase 4A complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 4B complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -15,7 +15,7 @@ Phase 4A complete on `portfolio-v2`. No push, merge, or deployment.
 | 3D — Credentials UI | Complete | `/credentials`, dialog, homepage section, nav (`2dcfe31`) |
 | 3E — Final audit | Complete | Axe/responsive/Lighthouse medians, clean-checkout build, docs |
 | 4A — GitHub data architecture | Complete | Server-only module, endpoint, fallback (`4A` commit) |
-| 4B — GitHub dashboard UI | Not started | Awaiting approval |
+| 4B — GitHub dashboard UI | Complete | `/github` page, explorer, featured, languages |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 
@@ -77,10 +77,17 @@ Full details are in `docs/TESTING.md`; screenshots are in `docs/evidence/phase-2
 - Refreshed fallback snapshot (2026-12-09): 4 public originals, 1 star total.
 - Contribution/pinned investigation documented in `docs/GITHUB_ARCHITECTURE.md`; no heatmap implemented.
 
+## Phase 4B outputs
+
+- `/github` server-first page: profile summary (public vs displayed counts distinguished), featured repositories with case-study links, and a freshness banner (live/cache/snapshot).
+- Repository explorer: search (name/description/language/topics), language filter, All/Originals/Forks, sort by recent/stars/name, live count, empty state/reset.
+- Language distribution labelled “Primary languages by repository” with counts and percentages; no charting dependency.
+- Partial pagination now serves the complete snapshot instead of misleading partial totals.
+
 ## Decisions made
 
 1. **Keep the terminal lightweight:** no external terminal package, a small local command set, no network requests.
-2. **No live GitHub data:** identity count is a checked public-only snapshot dated 2026-12-09.
+2. **Live GitHub data (Phase 4A):** the identity strip remains a checked snapshot; `/github` and `/api/github` use the live server module with snapshot fallback.
 3. **Case-study pattern:** native `<details>` disclosures now hold evidence and publication notes. Full routes remain Phase 3.
 4. **Date correction:** Survive is 2026 based on its Git history, not 2025–2026.
 5. **No production changes:** `main`, V1, and the deployment remain untouched.

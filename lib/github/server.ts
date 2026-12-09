@@ -204,28 +204,15 @@ export async function getGitHubDataset(): Promise<GitHubDataset> {
         `/users/${LOGIN}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page=${page}`,
       );
       if (result.status === 403 || result.status === 429) {
-        return repositories.length
-          ? buildDataset(
-              profile,
-              repositories,
-              "cache",
-              "Repository list was truncated by a rate limit.",
-            )
-          : fallbackDataset(
-              "GitHub rate limit reached; showing the latest snapshot.",
-            );
+        // Partial data would misrepresent totals; prefer the complete snapshot.
+        return fallbackDataset(
+          "GitHub rate limit reached during pagination; showing the complete snapshot instead of partial totals.",
+        );
       }
       if (result.status !== 200 || !Array.isArray(result.data)) {
-        return repositories.length
-          ? buildDataset(
-              profile,
-              repositories,
-              "cache",
-              "Repository list was truncated; showing partial data.",
-            )
-          : fallbackDataset(
-              "GitHub repository request failed; showing the latest snapshot.",
-            );
+        return fallbackDataset(
+          "GitHub repository request failed during pagination; showing the complete snapshot instead of partial totals.",
+        );
       }
       for (const item of result.data) {
         const normalized = normalizeRepository(item);
