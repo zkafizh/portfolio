@@ -2,7 +2,7 @@
 
 ## Current status
 
-Phase 3 complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 4A complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -14,7 +14,8 @@ Phase 3 complete on `portfolio-v2`. No push, merge, or deployment.
 | 3C — Credential inventory | Complete | 12 typed records; staged derivatives outside git (`061acad`) |
 | 3D — Credentials UI | Complete | `/credentials`, dialog, homepage section, nav (`2dcfe31`) |
 | 3E — Final audit | Complete | Axe/responsive/Lighthouse medians, clean-checkout build, docs |
-| 4 — GitHub and case studies | Not started | Depends on Phase 3 |
+| 4A — GitHub data architecture | Complete | Server-only module, endpoint, fallback (`4A` commit) |
+| 4B — GitHub dashboard UI | Not started | Awaiting approval |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 
@@ -67,6 +68,14 @@ Full details are in `docs/TESTING.md`; screenshots are in `docs/evidence/phase-2
 - Credentials inventory: 12 records in `content/credentials.ts` (6 featured) with sanitized derivatives in `public/credentials/`; handwritten signatures redacted, printed names and the Thunderbird issued spelling preserved.
 - Credentials page at `/credentials` with search, category filters, newest sort, on-demand preview dialog, and a compact homepage section; organizational experience integrated into About.
 - Final audit: axe 0 violations across routes, responsive checks at six widths, Lighthouse medians at targets, isolated clean-checkout `npm ci` + build passing without staging or local sources.
+
+## Phase 4A outputs
+
+- Server-only GitHub module (`lib/github/server.ts`) with 1-hour revalidation, 8s timeouts, one bounded retry, and snapshot fallback.
+- Pure normalization/statistics (`lib/github/normalize.ts`): restricted (FinSpace, QR Flow) and empty repos excluded; forks/archived classified.
+- Public endpoint `GET /api/github` for the fixed `zkafizh` account only; no proxy behavior, no secrets in responses or bundles.
+- Refreshed fallback snapshot (2026-12-09): 4 public originals, 1 star total.
+- Contribution/pinned investigation documented in `docs/GITHUB_ARCHITECTURE.md`; no heatmap implemented.
 
 ## Decisions made
 
