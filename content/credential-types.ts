@@ -48,6 +48,7 @@ export interface Credential {
   description: string;
   thumbnail?: string;
   previewImage?: string;
+  redaction?: string;
   mediaStatus: CredentialMediaStatus;
   featured: boolean;
   publicationStatus: CredentialPublicationStatus;

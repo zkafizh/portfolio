@@ -14,7 +14,7 @@ export function Contact() {
     <section id="contact" aria-labelledby="contact-title" className="border-t border-line">
       <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
-          index="05"
+          index="06"
           label="Contact"
           title={<span id="contact-title">Start with a real problem.</span>}
           lede="I'm open to internships and freelance work across software, AI tooling, games, and creative technology."

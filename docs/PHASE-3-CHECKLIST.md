@@ -95,9 +95,33 @@ Deferred to 3D: credentials page, homepage section, navigation, preview modal, a
 
 ## 3D — Credentials UI and integration
 
-- [ ] Add credentials route or section with verified entries.
-- [ ] Integrate navigation and project/person metadata.
-- [ ] Verify keyboard, responsive, and evidence labelling.
+- [x] Publish all 12 credential records and approved sanitized derivatives in `public/credentials/`.
+- [x] Add `/credentials` page with the Field Notes / Signal system, counts, search, category filters, newest sort, empty state, and reset.
+- [x] Add an accessible certificate preview dialog with on-demand loading, prev/next, Escape, focus trap/restore, scroll lock, and redaction disclosure.
+- [x] Add a compact homepage Credentials & Experience section (six featured) without large cards.
+- [x] Add Credentials to desktop/mobile navigation and organizational experience to About.
+- [x] Keep classifications accurate; only Dicoding and IMPHNEN are labelled verified.
+- [x] Redact handwritten signatures in public derivatives (PDF image-object removal or color-aware cleanup); printed names preserved, including the Thunderbird spelling.
+
+### 3D verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| `npm run typecheck` / `lint` / `build` | Pass; `/credentials` static |
+| Route matrix | 22/22 route/viewport checks; 0 overflow, 0 broken images, 0 console errors |
+| axe-core | 0 violations (1440 all routes; 390 credentials + homepage) |
+| Search | Title, issuer, and type each narrow to 1 result |
+| Filters | Technical 5, Business 3, Organization 4 |
+| Sort | Newest-first (IMPHNEN Nov 2026 first) |
+| Preview load | 0 full previews before open; loads on demand |
+| Dialog | Focus trapped, Escape closes, focus restored, scroll unlocked; redaction disclosure shown |
+| Credential IDs | Not rendered in visible text (only verification links shown) |
+| Lighthouse medians | Home 100/100 mobile+desktop; Credentials 98 mobile / 100 desktop; Survive 100/100; accessibility 100 everywhere |
+| Responsive | No overflow at 320, 390, 768, 1024, 1366, 1440 px |
+| Privacy | No original PDFs, private paths, or staging files in git; 24 approved derivatives in `public/credentials/` |
+| Evidence | 7 screenshots + 18 Lighthouse JSON reports in `docs/evidence/phase-3d/` |
+
+Deferred to 3E: `PROGRESS.md`, `ROADMAP.md`, and `TESTING.md` updates and the full Phase 3 matrix.
 
 ## 3E — Testing and documentation
 

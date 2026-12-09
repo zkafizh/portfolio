@@ -59,6 +59,38 @@ export const profile = {
   ] satisfies EducationEntry[],
   experience: [
     {
+      organization: "Zahirul Ma'ala",
+      role: "Entrepreneurship Member",
+      period: "2025 — 2026",
+      location: "President University",
+      detail:
+        "Cabinet role in the Entrepreneurship division. Documented on the credentials page.",
+    },
+    {
+      organization: "Muharram Fest 2026",
+      role: "Sponsorship Division",
+      period: "2026",
+      location: "President University",
+      detail:
+        "Sponsorship work for the Muharram Fest 2026 event organized by Zahirul Ma'ala.",
+    },
+    {
+      organization: "Insightful Journey",
+      role: "PIC of Fundraising",
+      period: "14 Mar 2026",
+      location: "Institut Pertanian Bogor, Cikarang",
+      detail:
+        "Fundraising lead for the Insightful Journey event, recognized by Zahirul Ma'ala.",
+    },
+    {
+      organization: "IMPHNEN",
+      role: "Official Community Member",
+      period: "Joined Nov 2026",
+      location: "Online community",
+      detail:
+        "Community member of IMPHNEN. Membership only — not a programming qualification.",
+    },
+    {
       organization: "Darul Ma'rifah Islamic Boarding School",
       role: "Teacher — Devotion",
       period: "Jul 2024 — May 2025",
