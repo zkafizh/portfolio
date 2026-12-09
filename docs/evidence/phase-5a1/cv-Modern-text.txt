@@ -1,0 +1,62 @@
+Muhammad Azka Hafizh
+Informatics Undergraduate — Software
+Development Intern
+Bekasi, West Java, Indonesia
+hafizhziyad@gmail.com
+GitHub · LinkedIn · Portfolio
+Profile — Informatics undergraduate at President University (S.Kom. candidate, GPA 3.63/4.00) with shipped builds across
+web, mobile, AI-assisted developer workflows, game development, and creative technology. Active Jababeka Scholarship
+holder. Focused on readable systems, tested implementations, and honest reporting of limits.
+G EDUCATION
+President University — Bekasi, West Java  |  Sep 2025 – Present
+Informatics — Candidate for Sarjana Komputer (S.Kom.) · GPA 3.63/4.00. Active Jababeka Scholarship (Aug 2025 – Present). TOEFL
+Prediction Test — Score: 583. Coursework in software development, data structures, algorithms, and web technologies.
+MAS Darunnajah — Karawang, West Java  |  Jun 2021 – Jun 2024
+High School Diploma.
+G TECHNICAL SKILLS
+Languages
+TypeScript, JavaScript, Java, Kotlin, PHP, Luau, Python, SQL
+Web & systems
+Next.js, React, Tailwind CSS, Node.js, Express, MySQL, SQLite
+Creative & game
+Remotion, FFmpeg, Roblox Studio, Rojo, Blender, UPBGE
+Tooling
+Git, Vercel, XAMPP, MCP, OMP / DSH
+G SELECTED PROJECTS
+Cinematic Code Lyrics — Released (public) · Solo build
+Designed and shipped a config-driven Remotion pipeline (Shiki tokenization, measured caret positioning, generated camera) as a public
+MIT v1.0.0 release; 19/19 automated tests pass.
+Remotion, React, TypeScript, Shiki, FFmpeg · zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics
+Motion Graphics Agent Skill — Active · Solo build
+Authored a production motion-graphics system for AI agents: timeline contract, reusable Remotion components, and automated
+coverage/loudness/black-frame QA gates with a rendered demo.
+Remotion, TypeScript, Python, FFmpeg · zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill
+Survive the Random Chaos — In progress · Solo build
+Built the authoritative two-wave survival loop, three readable disasters, and server-owned progression in Luau/Rojo; validated with an
+8-client Studio pass and a 30-round lifecycle soak.
+Luau, Roblox Studio, Rojo, Blender · zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos
+PPM Printing Service System — Academic project · Team of 2
+Co-built a PHP/MySQL printing service (customer ordering, uploads, simulated payments, admin queue) with CSRF and role guards; 47
+functional + 19 guardrail checks passed. Contribution split not documented.
+PHP, MySQL, PDO, Vanilla JS, XAMPP · zkafizh-portfolio.vercel.app/projects/ppm-printing-service
+Campus Canteen — Academic project · Team of 3
+Built a native Android canteen app with persistent per-user SQLite cart, transactional checkout, and PBKDF2 password migration; 3 unit
++ 4 instrumentation tests passed. Contribution split not documented.
+Java, Android, SQLite, Material Components · zkafizh-portfolio.vercel.app/projects/campus-canteen
+G EXPERIENCE AND ORGANIZATIONS
+Entrepreneurship Member — Zahirul Ma'ala  |  2025 – 2026
+Cabinet role in the Entrepreneurship division at President University.
+Sponsorship Division — Muharram Fest 2026  |  2026
+Sponsorship work for the Muharram Fest 2026 event organized by Zahirul Ma'ala.
+PIC of Fundraising — Insightful Journey  |  Mar 2026
+Fundraising lead for the Insightful Journey event at Institut Pertanian Bogor, Cikarang.
+Teacher (Devotion) — Darul Ma'rifah Islamic Boarding School  |  Jul 2024 – May 2025
+Taught Islamic lessons and general education subjects during a year of service, Sawangan, Depok City.
+G SELECTED CREDENTIALS
+• Introduction to Large Language Models — IBM SkillsBuild · Oct 2026
+• Lab: Troubleshoot Your Code Using IBM Bob — IBM SkillsBuild · Oct 2026
+• E-Learning Preparation for BNSP Certified Cyber Security Analyst — SUHU Training and Consulting (preparation
+training) · Oct 2026 – Oct 2027
+• Belajar Dasar Data Science — Dicoding Indonesia · May 2026
+• Web Recon 101: How to Map the Attack Surface — Linuxhackingid (webinar attendance) · Nov 2026
+• Global Entrepreneurship & Innovation Bootcamp — Thunderbird School of Global Management, ASU · Dec 2025
