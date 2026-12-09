@@ -1,15 +1,12 @@
 import { ArrowUpRight } from "lucide-react";
 import { currentlyBuilding } from "@/content/currently";
-import {
-  githubFallback,
-  githubFallbackSnapshotAt,
-} from "@/content/github-fallback";
+import type { GitHubDataset } from "@/content/github-types";
 import { profile } from "@/content/profile";
 import { featuredProjects } from "@/content/projects";
 
 const count = (value: number) => String(value).padStart(2, "0");
 
-export function IdentityStrip() {
+export function IdentityStrip({ dataset }: { dataset: GitHubDataset }) {
   return (
     <section aria-labelledby="identity-title" className="border-b border-line">
       <h2 id="identity-title" className="sr-only">
@@ -33,10 +30,12 @@ export function IdentityStrip() {
             Public repos with source
           </p>
           <p className="mt-4 font-serif text-[3.25rem] leading-none tracking-[-0.03em]">
-            {count(githubFallback.length)}
+            {count(dataset.statistics.displayedRepos)}
           </p>
           <p className="mt-3 max-w-[24ch] text-sm leading-[1.5] text-muted">
-            Verified snapshot · {githubFallbackSnapshotAt}
+            {dataset.status.source === "fallback"
+              ? `Snapshot · ${dataset.status.snapshotAt ?? "—"}`
+              : "Live · hourly refresh"}
           </p>
         </div>
 

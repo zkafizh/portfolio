@@ -1,6 +1,6 @@
 # Design System — Portfolio V2
 
-Status: implemented through Phase 4B on `portfolio-v2`. Dark-only; no light theme shipped.
+Status: implemented through Phase 4C on `portfolio-v2`. Dark-only; no light theme shipped.
 
 ## 1. Design concept
 
@@ -75,7 +75,7 @@ Display headlines may use italic for one phrase, not every heading.
 ### Header
 
 - Left: name/wordmark, small role label.
-- Center/right: `Work`, `Projects`, `Credentials`, `About`, `Currently`, `Systems`, `Contact` (GitHub button links externally; a `/github` page exists without a nav item until Phase 4C).
+- Center/right: `Work`, `Projects`, `GitHub`, `Credentials`, `About`, `Currently`, `Systems`, `Contact`. No separate external GitHub button (the nav item links to `/github`).
 - Right: resume link (only when a real CV exists).
 - Sticky but not floating glass; a hairline bottom border appears after scroll.
 - Active section uses `aria-current="page"` and a short underline, not a colored pill.
@@ -250,3 +250,9 @@ Deliberate omissions in Phase 2:
 - Rows are quiet editorial entries (no admin cards/charts): name, description, language, stars/forks, pushed date, license, classification, GitHub/demo/case-study links.
 - Freshness is explicit (live/cached/snapshot) with timestamps; partial data never masquerades as complete totals.
 - No navigation item and no homepage section yet (Phase 4C); no contribution calendar.
+
+## 12. Phase 4C homepage GitHub
+
+- Open Source is section 06 between Credentials (05) and Contact (07): compact stats, two featured repositories, freshness text, and an “Explore all repositories” CTA. It does not reproduce the dashboard.
+- The identity strip reads the same server dataset as `/github`, so counts cannot drift between surfaces.
+- No homepage activity timeline: recent-activity detail stays on `/github` to avoid duplicating pushed-date metadata.

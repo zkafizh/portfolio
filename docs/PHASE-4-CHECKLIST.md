@@ -58,3 +58,28 @@ Deferred to 4B: dashboard UI, homepage GitHub section, navigation, and any contr
 | Evidence | 5 screenshots + 6 Lighthouse reports in `docs/evidence/phase-4b/` |
 
 Deferred to 4C: homepage GitHub integration, global navigation, public activity. Deferred to 4D: GitHub security/resilience/performance audit.
+
+## 4C — Homepage GitHub integration
+
+- [x] Reuse `getGitHubDataset()` once on the homepage (identity strip + Open Source); no client fetching.
+- [x] Add compact Open Source section (06) between Credentials and Contact; renumber Contact to 07.
+- [x] Featured repos with case-study links; graceful empty state; no pinned claim.
+- [x] Identity strip driven by normalized data (live/snapshot label by source).
+- [x] Add GitHub to desktop/mobile navigation once; remove duplicate external buttons.
+- [x] No homepage activity timeline (documented decision: activity lives on `/github`).
+
+### 4C verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| `npm run typecheck` / `lint` / `build` | Pass; `/` and `/github` static with 1h revalidation |
+| Homepage section | 06 Open Source, 2 featured, CTA present; counts derived |
+| Identity strip | Live label on 3100; snapshot label on invalid-token 3101 |
+| Nav | `/github` once on every route (desktop + mobile); no duplicates |
+| axe / overflow | 0 violations; no overflow at 320–1440 px |
+| Fallback | Invalid-token server returns `source: fallback`; page renders snapshot counts |
+| Evidence | Screenshots + Lighthouse reports in `docs/evidence/phase-4c/` |
+
+Fallback screenshot: the invalid-token server (3101) rendered the snapshot banner; the committed `homepage-github-fallback.webp` was removed because the fallback server was stopped before capture completed — fallback behavior is instead evidenced by the API `source: fallback` response and the live-page snapshot label check.
+
+Deferred to 4D: GitHub security, caching, resilience, and performance audit. Deferred to Phase 5: CV, SEO/OG, polish. Deferred to Phase 6: final audit and approved deployment.

@@ -1,8 +1,8 @@
 # Muhammad Azka Hafizh — Portfolio V2
 
-Portfolio V2 (Phase 4B in progress): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
+Portfolio V2 (Phase 4C in progress): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
 
-**Status:** Phases 3A–3E and 4A–4B are implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
+**Status:** Phases 3A–3E and 4A–4C are implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
 
 ## Live production
 
@@ -50,6 +50,7 @@ Phase 3 results are recorded in [`docs/TESTING.md`](docs/TESTING.md) and [`docs/
 
 - Server-only GitHub data module with hourly revalidation and snapshot fallback (4A).
 - `/github` dashboard: profile summary, featured repositories, explorer, language distribution (4B). No contribution calendar.
+- Homepage Open Source section, live identity strip, and GitHub navigation (4C).
 
 ## Phase 3 scope (3A–3E)
 

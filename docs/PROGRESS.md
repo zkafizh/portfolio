@@ -2,7 +2,7 @@
 
 ## Current status
 
-Phase 4B complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 4C complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -16,6 +16,7 @@ Phase 4B complete on `portfolio-v2`. No push, merge, or deployment.
 | 3E — Final audit | Complete | Axe/responsive/Lighthouse medians, clean-checkout build, docs |
 | 4A — GitHub data architecture | Complete | Server-only module, endpoint, fallback (`4A` commit) |
 | 4B — GitHub dashboard UI | Complete | `/github` page, explorer, featured, languages |
+| 4C — Homepage integration | Complete | Open Source section, nav, live identity strip |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 

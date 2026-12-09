@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { profile } from "@/content/profile";
 import { navigation } from "@/lib/navigation";
@@ -130,17 +130,6 @@ export function MobileMenu() {
             </nav>
 
             <div className="mt-8 flex flex-col gap-4">
-              <a
-                href={profile.links.github}
-                target="_blank"
-                rel="noreferrer noopener"
-                className="inline-flex items-center justify-between border border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
-              >
-                <span className="inline-flex items-center gap-2">
-                  GitHub
-                </span>
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
               <p className="font-mono text-[11px] uppercase leading-[1.7] tracking-[0.12em] text-muted">
                 {profile.availability}
                 <br />

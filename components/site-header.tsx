@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { MobileMenu } from "@/components/mobile-menu";
 import { profile } from "@/content/profile";
 import { navigation } from "@/lib/navigation";
@@ -33,7 +32,7 @@ export function SiteHeader() {
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-5 lg:flex">
             {navigation.map((item) => (
               <Link
                 key={item.href}
@@ -43,15 +42,6 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <a
-              href={profile.links.github}
-              target="_blank"
-              rel="noreferrer noopener"
-              className="inline-flex min-h-11 items-center gap-2 border border-line px-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
-            >
-              GitHub
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </a>
           </nav>
 
           <MobileMenu />

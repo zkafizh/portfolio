@@ -1,6 +1,6 @@
 # GitHub Architecture — Phase 4A
 
-Server-only GitHub integration for the fixed account `zkafizh`. No dashboard UI ships in Phase 4A.
+Server-only GitHub integration for the fixed account `zkafizh`. Dashboard shipped in 4B; homepage/nav integration in 4C.
 
 ## Modules
 
@@ -71,3 +71,11 @@ Public profile: 4 repositories, all original, none forked/archived/empty.
 | StudentApp | Java | 0/0 | — | Academic exercise |
 
 FinSpace (empty in Phase 1) no longer appears in the public list and is excluded by name regardless. QR Flow remains excluded. Private repositories are never listed.
+
+## Homepage integration (4C)
+
+- `app/page.tsx` is now an async Server Component that calls `getGitHubDataset()` once and passes the result to `IdentityStrip` and `OpenSource`. No client fetching; no duplicate requests (fetch cache dedupes within the hour).
+- Rendering: `/` is static with `revalidate: 1h` (build output `○ / 1h`), same as `/github`. The page does not become per-request dynamic. Local `next start` behavior does not guarantee identical Vercel ISR timing.
+- Identity strip counts come from the dataset (`displayedRepos`); the strip label switches between “Live · hourly refresh” and “Snapshot · …” by source.
+- Homepage Open Source (06) shows displayed/public counts, original stars, language count, featured repos, freshness, and the `/github` CTA. No homepage activity timeline is rendered: with four repositories the activity is already fully visible on `/github`, and a homepage timeline would duplicate pushed-date metadata without new information. Detailed activity stays on `/github`.
+- Navigation: `/github` appears once in desktop and mobile nav; the duplicate external GitHub buttons were removed.
