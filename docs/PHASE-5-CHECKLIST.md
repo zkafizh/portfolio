@@ -23,7 +23,15 @@ Remaining roadmap (preserved): 5A CV/resume → 5B SEO/OG/sitemap/robots → 5C 
 | Routes | `/resume` 200; PDF 200 (direct file); regressions clean |
 | axe | 0 violations (1440 all tested routes; 390 resume/home) |
 | Overflow | None at 320/390/768/1024/1366/1440 (home + resume) |
-| Lighthouse | Home mobile 99 / desktop 100; Resume mobile 100 / desktop 100 (a11y/BP/SEO 100, CLS 0) |
+| Lighthouse | Home 100/100 mobile+desktop (mobile LCP 0.91s, TBT 51ms); Resume 100/100 (mobile LCP 0.76s, TBT 34ms); a11y/BP/SEO 100, CLS 0 |
 | DOCX | `local-deliverables/Muhammad-Azka-Hafizh-CV.docx` (gitignored, owner deliverable) |
 
 Deferred to 5B: SEO/metadata/OG/sitemap/robots/JSON-LD. Deferred to 6: independent audit + approved deployment.
+
+## Resource management (mandatory)
+
+- Peak observed memory during 5A verification: ~80% used (free ~3.0–3.3 GB of 15.6 GB); the 85% pause gate was never triggered in the re-verification batches.
+- Browser instances: 1 harness-owned Edge launched and closed per batch (sequential), plus Lighthouse's own short-lived Edge per run — all verified closed after each run ("clean after run"). No orphans remain.
+- Temporary servers: only the preserved preview on :3100 (restarted once after it had exited; still running). No fallback/cache test servers remain.
+- Remaining portfolio processes: preview server on :3100 only. No Edge/Chromium test processes.
+- Rule for all future phases: sequential tests only, one browser at a time, `scripts/browser-test-harness.mjs` with try/finally cleanup, memory check before heavy batches, pause above 85%.
