@@ -6,3 +6,6 @@ out/
 .env*
 !.env.example
 .DS_Store
+
+# Local certificate staging; unapproved previews stay out of git
+.credentials-staging/

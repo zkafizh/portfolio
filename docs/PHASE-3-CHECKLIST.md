@@ -63,9 +63,35 @@ Deferred to Phase 3E: `PROGRESS.md`, `ROADMAP.md`, and `TESTING.md` updates.
 
 ## 3C — Credentials inventory and certificate asset processing
 
-- [ ] Inventory certificate files and extract only verifiable claims.
-- [ ] Process certificate assets into publish-safe previews.
-- [ ] Record private-source handling and publication limits.
+- [x] Locate and inspect all 12 source PDF and image certificates.
+- [x] Extract titles, issuers, dates, durations, identifiers, and verification records from the originals.
+- [x] Classify courses, labs, training, bootcamp, webinar, event participation, organizational appreciation, and membership.
+- [x] Add typed credential records in `content/credential-types.ts` and `content/credentials.ts`.
+- [x] Select six featured credentials.
+- [x] Generate 640 px thumbnails and 1600 px previews from the real certificates.
+- [x] Keep originals outside the repository and derivatives in gitignored `.credentials-staging/`.
+- [x] Write `docs/CREDENTIALS_INVENTORY.md` and `docs/CREDENTIALS_PUBLICATION.json`.
+- [x] Record privacy concerns, publication recommendations, and owner approval requirements.
+- [x] Verify source coverage, record uniqueness, asset dimensions, metadata stripping, and build checks.
+
+### 3C verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| Source coverage | 12/12 files accounted for; SHA-256 recorded |
+| Records | 12 unique IDs and slugs; 6 featured |
+| Classifications | 3 courses, 1 lab, 1 training, 1 bootcamp, 1 webinar, 1 event, 3 organizational, 1 membership |
+| `npm run typecheck` | 0 errors |
+| `npm run lint` | 0 errors |
+| `npm run build` | Pass |
+| Verification URLs | Dicoding ×2 and IMPHNEN returned 200 with matching name/credential |
+| Thumbnails | 12 files, all ≤640 px wide, 308,658 bytes total |
+| Previews | 12 files, all ≤1600 px wide, 910,902 bytes total |
+| Original sources | 6,876,750 bytes total; unchanged |
+| Metadata | No EXIF/XMP in derivatives; no email, phone, address, or QR found |
+| Git staging | No certificate images or PDFs staged; `.credentials-staging/` ignored |
+
+Deferred to 3D: credentials page, homepage section, navigation, preview modal, and approved public images. Deferred to 3E: `PROGRESS.md`, `ROADMAP.md`, and `TESTING.md` updates.
 
 ## 3D — Credentials UI and integration
 
