@@ -73,7 +73,12 @@ export function SelectedWork() {
                       id={`${project.slug}-title`}
                       className="mt-5 font-serif text-[clamp(2.1rem,3.6vw,3.5rem)] leading-[0.98] tracking-[-0.025em]"
                     >
-                      {project.title}
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="transition-colors duration-200 hover:text-accent"
+                      >
+                        {project.title}
+                      </Link>
                     </h3>
                     <p className="mt-4 max-w-[46ch] text-[16px] leading-[1.65] text-muted">
                       {project.summary}
@@ -111,8 +116,8 @@ export function SelectedWork() {
                       <TechList items={project.stack} />
                     </div>
 
-                    {repository ? (
-                      <div className="mt-5">
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {repository ? (
                         <a
                           href={repository.href}
                           target="_blank"
@@ -125,12 +130,22 @@ export function SelectedWork() {
                             aria-hidden="true"
                           />
                         </a>
-                      </div>
-                    ) : null}
+                      ) : null}
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                      >
+                        View case study
+                        <ArrowUpRight
+                          className="h-3.5 w-3.5"
+                          aria-hidden="true"
+                        />
+                      </Link>
+                    </div>
 
                     <details className="case-study mt-5 border-t border-line pt-4">
                       <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:text-paper">
-                        <span>Case study</span>
+                        <span>Evidence & notes</span>
                         <Plus
                           className="case-study-icon h-3.5 w-3.5 transition-transform duration-200"
                           aria-hidden="true"

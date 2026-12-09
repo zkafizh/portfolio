@@ -13,11 +13,11 @@ export const currentlyBuilding: CurrentlyBuildingEntry[] = [
   },
   {
     project: "3D Coin Collector",
-    status: "In progress",
-    tone: "warning",
+    status: "Academic build",
+    tone: "muted",
     detail:
-      "Rigged character, 367-object maze, 51 coins, and a small original sound set in Blender and UPBGE.",
-    next: "Packaged build, final report, and a clean gameplay capture.",
+      "BOLT robot, 10 energy coins, a 120-second battery timer, and a complete menu-to-results loop in Blender and UPBGE.",
+    next: "Final report and approval for a public build.",
     lastTouched: "Dec 2026",
   },
   {

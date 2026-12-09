@@ -1,8 +1,11 @@
 import { SectionHeading } from "@/components/section-heading";
+import { caseStudies } from "@/content/case-studies";
 import { systemsCaseStudy } from "@/content/projects";
 
 export function Systems() {
-  const caseStudy = systemsCaseStudy?.caseStudy;
+  const caseStudy = systemsCaseStudy
+    ? caseStudies[systemsCaseStudy.slug]
+    : undefined;
 
   if (!caseStudy) return null;
 
@@ -20,7 +23,7 @@ export function Systems() {
 
         <div className="mt-10 grid gap-8 md:grid-cols-12 md:gap-10 lg:mt-14 lg:gap-12">
           <div className="md:col-span-7">
-            {caseStudy.sections.map((section) => (
+            {caseStudy.sections?.map((section) => (
               <section
                 key={section.title}
                 className="border-t border-line py-6 first:border-t-0 first:pt-0"

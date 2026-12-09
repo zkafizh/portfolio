@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
@@ -159,7 +160,12 @@ export function ProjectExplorer({ projects }: { projects: readonly Project[] }) 
                         </div>
 
                         <h3 className="mt-4 font-serif text-[clamp(1.9rem,3vw,2.9rem)] leading-[1] tracking-[-0.025em]">
-                          {project.title}
+                          <Link
+                            href={`/projects/${project.slug}`}
+                            className="transition-colors duration-200 hover:text-accent"
+                          >
+                            {project.title}
+                          </Link>
                         </h3>
                         <p className="mt-3 max-w-[62ch] text-[16px] leading-[1.65] text-muted">
                           {project.summary}
@@ -205,24 +211,32 @@ export function ProjectExplorer({ projects }: { projects: readonly Project[] }) 
                           </div>
                         </dl>
 
-                        {repository ? (
-                          <a
-                            href={repository.href}
-                            target="_blank"
-                            rel="noreferrer noopener"
-                            className="mt-5 inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                        <div className="mt-5 flex flex-wrap gap-2">
+                          {repository ? (
+                            <a
+                              href={repository.href}
+                              target="_blank"
+                              rel="noreferrer noopener"
+                              className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                            >
+                              {repository.label}
+                              <ArrowUpRight
+                                className="h-3.5 w-3.5"
+                                aria-hidden="true"
+                              />
+                            </a>
+                          ) : null}
+                          <Link
+                            href={`/projects/${project.slug}`}
+                            className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
                           >
-                            {repository.label}
+                            View case study
                             <ArrowUpRight
                               className="h-3.5 w-3.5"
                               aria-hidden="true"
                             />
-                          </a>
-                        ) : (
-                          <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                            Private or local build
-                          </p>
-                        )}
+                          </Link>
+                        </div>
                       </div>
 
                       {project.media ? (

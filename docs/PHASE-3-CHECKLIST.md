@@ -30,10 +30,36 @@ Deferred to 3B: detail routes, explorer-to-detail links, and case-study bodies.
 
 ## 3B — Project detail pages and case studies
 
-- [ ] Add `/projects/[slug]` route and static params.
-- [ ] Add metadata rail, case-study sections, evidence, and previous/next navigation.
-- [ ] Link explorer rows and homepage selected work to detail pages.
-- [ ] Verify all routes render and no internal links break.
+- [x] Add `/projects/[slug]` route, static params, metadata, and invalid-slug 404 handling.
+- [x] Add a reusable typed case-study template with objectives, role, stack, features, architecture, challenges, verification, evidence, limitations, links, related projects, and previous/next navigation.
+- [x] Populate all eight approved projects from the project inventory and source evidence.
+- [x] Add real screenshot galleries for Survive, Cinema, Motion, PPM, Canteen, and Coin Collector.
+- [x] Link explorer rows and featured homepage projects to detail pages.
+- [x] Add back-to-projects breadcrumb navigation.
+- [x] Preserve Field Notes / Signal styling, responsive layouts, and reduced-motion behavior.
+- [x] Verify all routes render and no internal links break.
+
+### 3B verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| `npm run typecheck` | 0 errors |
+| `npm run lint` | 0 errors |
+| `npm run build` | Pass; 8 SSG detail routes |
+| Route matrix | 8/8 detail pages return 200; invalid slug returns 404 |
+| Responsive matrix | 20/20 route/viewport checks at 1440 and 390; no overflow |
+| Browser console | 0 errors across all routes |
+| Broken images | 0 |
+| axe-core | 0 violations on 13 route/viewport combinations |
+| Keyboard | Skip link first; breadcrumb, related, and pagination reachable |
+| Internal links | 17 unique paths checked; 0 broken |
+| Privacy | No private repo URLs, credentials, demo passwords, or local paths in rendered HTML |
+| Homepage Lighthouse | 99 mobile / 100 desktop, all four categories ≥ 95 |
+| Explorer Lighthouse | 95 mobile / 100 desktop, all four categories ≥ 95 |
+| Case-study Lighthouse | 99 mobile / 100 desktop, all four categories ≥ 95 |
+| Evidence | 12 screenshots and 6 Lighthouse JSON reports in `docs/evidence/phase-3b/` |
+
+Deferred to Phase 3E: `PROGRESS.md`, `ROADMAP.md`, and `TESTING.md` updates.
 
 ## 3C — Credentials inventory and certificate asset processing
 

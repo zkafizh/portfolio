@@ -40,10 +40,34 @@ export interface CaseStudySection {
   body: string[];
 }
 
+export interface CaseStudyFlow {
+  summary: string;
+  steps: string[];
+  notes?: string[];
+}
+
+export interface CaseStudyChallenge {
+  title: string;
+  problem: string;
+  resolution: string;
+}
+
+export interface CaseStudyTest {
+  label: string;
+  result: string;
+}
+
 export interface ProjectCaseStudy {
   lede: string;
+  objectives: string[];
+  features: string[];
+  architecture: CaseStudyFlow;
+  challenges: CaseStudyChallenge[];
+  testing: CaseStudyTest[];
+  limitations: string[];
+  gallery?: ProjectMedia[];
   metrics?: Array<{ value: string; label: string }>;
-  sections: CaseStudySection[];
+  sections?: CaseStudySection[];
 }
 
 export interface Project {
@@ -63,7 +87,6 @@ export interface Project {
   note?: string;
   featured: boolean;
   order: number;
-  caseStudy?: ProjectCaseStudy;
 }
 
 export interface SkillGroup {

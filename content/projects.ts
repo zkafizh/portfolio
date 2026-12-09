@@ -185,63 +185,34 @@ export const projects = [
     note: "Sanitized systems case study. Private paths, credentials, and transcripts are excluded.",
     featured: false,
     order: 6,
-    caseStudy: {
-      lede:
-        "A shared, reviewable layer for agent runtimes, skills, tools, and session handover.",
-      metrics: [
-        { value: "49", label: "skill entries tracked" },
-        { value: "4", label: "MCP servers registered" },
-        { value: "3 / 35", label: "OMP / DSH plugin registrations" },
-      ],
-      sections: [
-        {
-          title: "Problem",
-          body: [
-            "Agent work was spread across runtimes, skill folders, MCP servers, memory, and session handovers. Context was easy to duplicate and hard to audit.",
-          ],
-        },
-        {
-          title: "System",
-          body: [
-            "A shared workspace with a canonical skill manifest, MCP registry, memory index, and reviewable session bridge. Each surface has a documented owner and verification state.",
-          ],
-        },
-        {
-          title: "Safeguards",
-          body: [
-            "Private configs, credentials, raw logs, and recovery data stay outside the shared vault. Changes are scoped, backups are verified, and session handovers require review.",
-          ],
-        },
-      ],
-    },
   },
   {
     slug: "coin-collector",
     title: "3D Coin Collector",
     summary:
-      "A Blender and UPBGE course project: a rigged character, a maze, 51 collectible coins, and a small sound set.",
+      "A Blender and UPBGE course project: a rigged robot, a maze, 10 energy coins, and a 120-second battery timer.",
     year: "2026",
-    status: "in-progress",
+    status: "academic",
     visibility: "local",
     role: "3D art and game development",
     attribution: "Course project",
     categories: ["game", "academic"],
     stack: ["Blender", "UPBGE", "Python"],
     media: {
-      src: "/images/coin.webp",
-      alt: "Low-poly maze environment with collectible coins from the 3D Coin Collector project",
-      width: 960,
-      height: 540,
+      src: "/images/coin-final.webp",
+      alt: "BOLT robot inside the Coin Collector maze with energy coins visible in the corridors",
+      width: 1280,
+      height: 720,
       aspect: "16 / 9",
-      caption: "Maze render · Blender / UPBGE project",
+      caption: "Gameplay camera render · UPBGE 0.50",
     },
     links: [],
     evidence: [
-      "367-object maze scene with 51 collectible coins",
-      "Rigged character with an idle action",
-      "Four original sound cues for click, coin, lose, and win",
+      "10 energy coins reachable from the maze spawn (10/10 BFS check)",
+      "195 in-engine assertions passed with 0 failures in the v2 test build",
+      "Menu, intro, maze, win, lose, retry, and main-menu flow implemented",
     ],
-    note: "Course project in progress. Not packaged as a public build.",
+    note: "Local course build. No public repository, executable, or store listing is published.",
     featured: false,
     order: 7,
   },
