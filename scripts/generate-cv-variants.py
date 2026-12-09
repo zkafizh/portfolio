@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "local-deliverables" / "CV"
 
 NAME = "Muhammad Azka Hafizh"
-TARGET = "Informatics Undergraduate — Software Development Intern"
+TARGET = "Informatics Undergraduate | Software Development & AI Automation"
 LOCATION = "Bekasi, West Java, Indonesia"
 EMAIL = "hafizhziyad@gmail.com"
 LINKS = [
@@ -35,9 +35,9 @@ LINKS = [
 ]
 SUMMARY = (
     "Informatics undergraduate at President University (S.Kom. candidate, GPA 3.63/4.00) "
-    "with shipped builds across web, mobile, AI-assisted developer workflows, game development, "
-    "and creative technology. Active Jababeka Scholarship holder. Focused on readable systems, "
-    "tested implementations, and honest reporting of limits."
+    "with hands-on experience building web and mobile applications, AI-assisted developer "
+    "tools, and creative technology projects. Active Jababeka Scholarship holder seeking a "
+    "software development internship."
 )
 EDUCATION = [
     ("President University", "Bekasi, West Java", "Sep 2025 – Present",
@@ -50,42 +50,37 @@ SKILLS = [
     ("Languages", "TypeScript, JavaScript, Java, Kotlin, PHP, Luau, Python, SQL"),
     ("Web & systems", "Next.js, React, Tailwind CSS, Node.js, Express, MySQL, SQLite"),
     ("Creative & game", "Remotion, FFmpeg, Roblox Studio, Rojo, Blender, UPBGE"),
-    ("Tooling", "Git, Vercel, XAMPP, MCP, OMP / DSH"),
+    ("AI-assisted development", "OMP, DSH, MCP (AI agent tooling)"),
 ]
 PROJECTS = [
-    ("Cinematic Code Lyrics", "Released (public) · Solo build",
-     "Designed and shipped a config-driven Remotion pipeline (Shiki tokenization, measured caret positioning, generated camera) as a public MIT v1.0.0 release; 19/19 automated tests pass.",
+    ("Cinematic Code Lyrics", "Solo project · Public MIT release",
+     "Turns a song and source file into a lyric video with lyrics typed as code. Built the Remotion pipeline end to end — Shiki highlighting and measured caret positioning drive the typing. Public MIT release v1.0.0; 19 automated tests pass.",
      "Remotion, React, TypeScript, Shiki, FFmpeg", "https://zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics"),
-    ("Motion Graphics Agent Skill", "Active · Solo build",
-     "Authored a production motion-graphics system for AI agents: timeline contract, reusable Remotion components, and automated coverage/loudness/black-frame QA gates with a rendered demo.",
-     "Remotion, TypeScript, Python, FFmpeg", "https://zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill"),
-    ("Survive the Random Chaos", "In progress · Solo build",
-     "Built the authoritative two-wave survival loop, three readable disasters, and server-owned progression in Luau/Rojo; validated with an 8-client Studio pass and a 30-round lifecycle soak.",
-     "Luau, Roblox Studio, Rojo, Blender", "https://zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos"),
-    ("PPM Printing Service System", "Academic project · Team of 2",
-     "Co-built a PHP/MySQL printing service (customer ordering, uploads, simulated payments, admin queue) with CSRF and role guards; 47 functional + 19 guardrail checks passed. Contribution split not documented.",
+    ("PPM Printing Service System", "Team project (2) · Academic",
+     "Built a local printing-service web app: customers upload files, order, and track jobs; admins manage services, payments, and the print queue. PHP/MySQL modules with CSRF and role checks; 47 functional + 19 guardrail checks passed.",
      "PHP, MySQL, PDO, Vanilla JS, XAMPP", "https://zkafizh-portfolio.vercel.app/projects/ppm-printing-service"),
-    ("Campus Canteen", "Academic project · Team of 3",
-     "Built a native Android canteen app with persistent per-user SQLite cart, transactional checkout, and PBKDF2 password migration; 3 unit + 4 instrumentation tests passed. Contribution split not documented.",
+    ("Campus Canteen", "Team project (3) · Academic",
+     "Built a native Android canteen app covering browsing, cart, checkout, and order history with on-device SQLite data. Added per-user carts, transactional checkout, and a PBKDF2 password migration; unit and emulator tests pass.",
      "Java, Android, SQLite, Material Components", "https://zkafizh-portfolio.vercel.app/projects/campus-canteen"),
+    ("Motion Graphics Agent Skill", "Solo project · Open source",
+     "Created a reusable motion-graphics system for producing full-canvas vertical videos with AI agents. Defined the timeline contract and Remotion components, with automated QA checks (coverage, loudness, black-frame) and a rendered demo.",
+     "Remotion, TypeScript, Python, FFmpeg", "https://zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill"),
 ]
 EXPERIENCE = [
     ("Entrepreneurship Member — Zahirul Ma'ala", "2025 – 2026",
-     "Cabinet role in the Entrepreneurship division at President University."),
+     "Contributed to entrepreneurship programs as a cabinet member."),
     ("Sponsorship Division — Muharram Fest 2026", "2026",
-     "Sponsorship work for the Muharram Fest 2026 event organized by Zahirul Ma'ala."),
+     "Secured sponsorships for the Muharram Fest 2026 event."),
     ("PIC of Fundraising — Insightful Journey", "Mar 2026",
-     "Fundraising lead for the Insightful Journey event at Institut Pertanian Bogor, Cikarang."),
+     "Led fundraising for the Insightful Journey event."),
     ("Teacher (Devotion) — Darul Ma'rifah Islamic Boarding School", "Jul 2024 – May 2025",
-     "Taught Islamic lessons and general education subjects during a year of service, Sawangan, Depok City."),
+     "Taught Islamic and general subjects during a year of service."),
 ]
 CREDENTIALS = [
     ("Introduction to Large Language Models", "IBM SkillsBuild", "Oct 2026"),
     ("Lab: Troubleshoot Your Code Using IBM Bob", "IBM SkillsBuild", "Oct 2026"),
-    ("E-Learning Preparation for BNSP Certified Cyber Security Analyst", "SUHU Training and Consulting (preparation training)", "Oct 2026 – Oct 2027"),
-    ("Belajar Dasar Data Science", "Dicoding Indonesia", "May 2026"),
-    ("Web Recon 101: How to Map the Attack Surface", "Linuxhackingid (webinar attendance)", "Nov 2026"),
-    ("Global Entrepreneurship & Innovation Bootcamp", "Thunderbird School of Global Management, ASU", "Dec 2025"),
+    ("BNSP Cyber Security Analyst Preparation", "SUHU Training and Consulting", "2026–2027"),
+    ("Belajar Dasar Data Science", "Dicoding", "2026"),
 ]
 
 NAVY = colors.HexColor("#16202e")
@@ -94,20 +89,20 @@ MUTED = colors.HexColor("#4b5563")
 RULE = colors.HexColor("#cbd5e1")
 
 
-def base_styles(size=8.7, leading=11.2):
+def base_styles(size=10.0, leading=12.6):
     return {
-        "name": ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=19, leading=21, textColor=NAVY),
-        "target": ParagraphStyle("target", fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=ACCENT),
-        "meta": ParagraphStyle("meta", fontName="Helvetica", fontSize=8.8, leading=11.5, textColor=MUTED),
-        "h": ParagraphStyle("h", fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=NAVY, spaceBefore=6, spaceAfter=2),
+        "name": ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=23, leading=25, textColor=NAVY),
+        "target": ParagraphStyle("target", fontName="Helvetica-Bold", fontSize=11.5, leading=14, textColor=ACCENT),
+        "meta": ParagraphStyle("meta", fontName="Helvetica", fontSize=9.0, leading=11.5, textColor=MUTED),
+        "h": ParagraphStyle("h", fontName="Helvetica-Bold", fontSize=11.5, leading=13, textColor=NAVY, spaceBefore=4, spaceAfter=1),
         "body": ParagraphStyle("body", fontName="Helvetica", fontSize=size, leading=leading, textColor=colors.HexColor("#111827")),
-        "small": ParagraphStyle("small", fontName="Helvetica", fontSize=8.4, leading=11.0, textColor=MUTED),
+        "small": ParagraphStyle("small", fontName="Helvetica", fontSize=9.2, leading=11.8, textColor=MUTED),
     }
 
 
 def heading(text, st, modern=False):
     label = f'<font color="#b44a1e">●</font> {text.upper()}' if modern else text.upper()
-    return [Spacer(1, 1), Paragraph(label, st["h"]), HRFlowable(width="100%", thickness=0.7 if not modern else 1.1, color=ACCENT if modern else RULE, spaceAfter=4)]
+    return [Spacer(1, 0.5), Paragraph(label, st["h"]), HRFlowable(width="100%", thickness=0.7 if not modern else 1.1, color=ACCENT if modern else RULE, spaceAfter=3)]
 
 
 def contact_line(st):
@@ -121,14 +116,14 @@ def project_block(title, meta, desc, stack, url, st):
     return [
         Paragraph(f"<b>{title}</b> — {meta}", st["body"]),
         Paragraph(desc, st["small"]),
-        Paragraph(f"{stack} · <link href='{url}' color='#16202e'>{url.replace('https://', '')}</link>", st["small"]),
-        Spacer(1, 1),
+        Paragraph(f"{stack} · <link href='{url}' color='#16202e'>View project</link>", st["small"]),
+        Spacer(1, 0.5),
     ]
 
 
 def build_pdf(path: Path, modern=False, public=False):
     path.parent.mkdir(parents=True, exist_ok=True)
-    st = base_styles(size=8.9)
+    st = base_styles(size=10.0, leading=12.6)
     doc = SimpleDocTemplate(
         str(path), pagesize=A4,
         leftMargin=14 * mm, rightMargin=14 * mm, topMargin=9 * mm, bottomMargin=9 * mm,
@@ -164,7 +159,7 @@ def build_pdf(path: Path, modern=False, public=False):
     story += heading("Technical Skills", st, modern)
     rows = [[Paragraph(f"<b>{label}</b>", st["body"]), Paragraph(items, st["body"])] for label, items in SKILLS]
     table = Table(rows, colWidths=[95, 420])
-    table.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
+    table.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
     story.append(table)
 
     story += heading("Selected Projects", st, modern)

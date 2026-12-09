@@ -29,15 +29,15 @@ const statusLabels: Record<string, string> = {
 /** Evidence-based one-line bullets per selected project (no invented metrics). */
 const projectBullets: Record<string, string> = {
   "survive-the-random-chaos":
-    "Built the authoritative two-wave loop, three readable disasters, and server-owned progression in Luau/Rojo; validated with an 8-client Studio pass and a 30-round soak.",
+    "Developing a two-wave Roblox survival game in a supermarket. Implemented the server-authoritative round loop, three readable hazards, and progression; validated with multiplayer Studio tests and a 30-round soak.",
   "cinematic-code-lyrics":
-    "Designed and shipped a config-driven Remotion pipeline (Shiki tokenization, measured caret, generated camera) as a public MIT v1.0.0 release with 19 passing tests.",
+    "Turns a song and source file into a lyric video with lyrics typed as code. Built the Remotion pipeline end to end — Shiki highlighting and measured caret positioning drive the typing. Public MIT release v1.0.0; 19 automated tests pass.",
   "motion-graphics-agent-skill":
-    "Authored a production motion-graphics system for AI agents: timeline contract, Remotion components, length/loudness/coverage QA gates, and a rendered demo.",
+    "Created a reusable motion-graphics system for producing full-canvas vertical videos with AI agents. Defined the timeline contract and Remotion components, with automated QA checks (coverage, loudness, black-frame) and a rendered demo.",
   "ppm-printing-service":
-    "Co-built a PHP/MySQL printing service (customer ordering, uploads, simulated payments, admin queue) with CSRF/auth guards; 47 functional + 19 guardrail checks passed.",
+    "Built a local printing-service web app: customers upload files, order, and track jobs; admins manage services, payments, and the print queue. PHP/MySQL modules with CSRF and role checks; 47 functional + 19 guardrail checks passed.",
   "campus-canteen":
-    "Built a native Android canteen app with persistent per-user SQLite cart, transactional checkout, and a PBKDF2 password migration; 3 unit + 4 instrumentation tests passed.",
+    "Built a native Android canteen app with browsing, cart, checkout, and order history on SQLite. Added per-user carts, transactional checkout, and a PBKDF2 password migration; unit and emulator tests pass.",
   "ai-agent-workspace":
     "Design and maintain a shared agent workspace (49 tracked skills, 4 MCP servers, memory index, session bridge) with documented privacy boundaries.",
   "gas-leak-alert":
@@ -79,7 +79,7 @@ export const confirmedAcademic = {
 
 export const resume = {
   name: profile.name,
-  title: "Computing undergraduate · Software builder",
+  title: "Informatics Undergraduate | Software Development & AI Automation",
   location: profile.location,
   email: profile.email,
   links: [
@@ -88,7 +88,7 @@ export const resume = {
     { label: "Instagram", href: profile.links.instagram },
   ],
   summary:
-    "Informatics undergraduate at President University (S.Kom. candidate) with practical builds across web, mobile, AI-assisted developer workflows, game development, and creative technology. Focused on readable systems, tested implementations, and honest reporting of limits.",
+    "Informatics undergraduate at President University (S.Kom. candidate, GPA 3.63/4.00) with hands-on experience building web and mobile applications, AI-assisted developer tools, and creative technology projects. Active Jababeka Scholarship holder seeking a software development internship.",
   education: [
     {
       institution: confirmedAcademic.institution,
