@@ -2,7 +2,7 @@
 
 ## Current status
 
-Phase 4 complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 5A complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -18,7 +18,10 @@ Phase 4 complete on `portfolio-v2`. No push, merge, or deployment.
 | 4B — GitHub dashboard UI | Complete | `/github` page, explorer, featured, languages |
 | 4C — Homepage integration | Complete | Open Source section, nav, live identity strip |
 | 4D — GitHub audit | Complete | Cache/security/resilience audit; honest freshness labels |
-| 5 — Polish | Not started | Depends on Phase 4 |
+| 5A — CV and resume | Complete | `/resume`, gated PDF, DOCX deliverable |
+| 5B — SEO/OG | Not started | Awaiting approval |
+| 5C — Visual polish | Not started | Awaiting approval |
+| 5D — Media showcase | Not started | Awaiting approval |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 
 Production remains V1 on `main`. V2 exists only on `portfolio-v2`.

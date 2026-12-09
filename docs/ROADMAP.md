@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, 2.1, 3, and 4 are complete on branch `portfolio-v2`. Phases 5–6 require owner approval.
+Phases 1, 2, 2.1, 3, 4, and 5A are complete on branch `portfolio-v2`. Phases 5B–5D and 6 require owner approval.
 
 ## Phase summary
 
@@ -19,6 +19,10 @@ Phases 1, 2, 2.1, 3, and 4 are complete on branch `portfolio-v2`. Phases 5–6 r
 | 4C — Homepage + nav | Homepage GitHub, navigation | **Met:** section/nav verified; fallback verified | `feat: integrate GitHub showcase into homepage and navigation` |
 | 4D — GitHub audit | Security/resilience/performance audit | **Met:** mocked failures pass; audit 0 vulns; medians at target | `chore: finalize GitHub integration audit and stabilization` |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
+| 5A — CV and resume | Typed resume source, `/resume`, gated one-page PDF + DOCX | **Met:** 1-page ATS PDF; privacy reviewed; axe 0 | `feat: add professional resume and downloadable CV` |
+| 5B — SEO/OG | Metadata, OG images, sitemap, robots, JSON-LD | Pending approval | — |
+| 5C — Visual polish | Typography, hierarchy, spacing, mobile polish | Pending approval | — |
+| 5D — Media showcase | Authentic project media improvements | Pending approval | — |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
 | 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |
 

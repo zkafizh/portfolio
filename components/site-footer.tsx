@@ -1,7 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import { profile } from "@/content/profile";
 
-const footerLinks = [
+const footerLinks: Array<{ label: string; href: string; internal?: boolean }> = [
+  { label: "Resume", href: "/resume", internal: true },
   { label: "GitHub", href: profile.links.github },
   { label: "LinkedIn", href: profile.links.linkedin },
   { label: "Instagram", href: profile.links.instagram },
@@ -29,8 +30,9 @@ export function SiteFooter() {
               <li key={link.label}>
                 <a
                   href={link.href}
-                  target="_blank"
-                  rel="noreferrer noopener"
+                  {...(link.internal
+                    ? {}
+                    : { target: "_blank", rel: "noreferrer noopener" })}
                   className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition-colors duration-200 hover:text-paper"
                 >
                   {link.label}

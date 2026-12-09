@@ -58,6 +58,12 @@ export function Hero() {
             >
               About me
             </a>
+            <a
+              href="/resume"
+              className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.12em] text-muted underline decoration-line-strong underline-offset-4 transition-colors duration-200 hover:text-paper"
+            >
+              Resume
+            </a>
           </div>
 
           <div className="mt-8 flex flex-col gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">

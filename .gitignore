@@ -9,3 +9,6 @@ out/
 
 # Local certificate staging; unapproved previews stay out of git
 .credentials-staging/
+
+# Local owner deliverables (editable CV source); never publish automatically
+local-deliverables/
