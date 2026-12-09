@@ -1,9 +1,10 @@
+import Link from "next/link";
 import { ArrowUpRight, Plus } from "lucide-react";
 import { ProjectMedia } from "@/components/project-media";
 import { SectionHeading } from "@/components/section-heading";
 import { StatusBadge } from "@/components/status-badge";
 import { TechList } from "@/components/tech-list";
-import { featuredProjects } from "@/content/projects";
+import { featuredProjects, projects as allProjects } from "@/content/projects";
 import {
   categoryMeta,
   statusMeta,
@@ -169,6 +170,20 @@ export function SelectedWork() {
               </article>
             );
           })}
+        </div>
+
+        <div className="mt-8 flex flex-col gap-4 border-b border-line pb-8 sm:flex-row sm:items-center sm:justify-between">
+          <p className="max-w-[52ch] text-sm leading-[1.55] text-muted">
+            {allProjects.length} projects in the archive, including private,
+            local, and academic builds.
+          </p>
+          <Link
+            href="/projects"
+            className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+          >
+            Browse all projects
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </section>

@@ -93,6 +93,11 @@ section[id] {
   transform: translateY(0);
 }
 
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .hero-reveal > * {
   animation: rise-in 700ms var(--ease-editorial) both;
 }
