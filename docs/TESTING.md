@@ -315,3 +315,12 @@ Lighthouse medians (3 runs per surface, mobile/desktop; CLS 0 on every run) are 
 
 See `docs/evidence/phase-3e/audit.json` for the full 3E route/overflow/axe matrix and the per-run JSON reports for metrics.
 
+## 11. Phase 4 verification — 2026-12-09
+
+Target: local production build from `portfolio-v2` at `http://127.0.0.1:3100` (plus isolated 3102/3103 fallback servers). Chromium (Edge 158) only; Firefox/WebKit unavailable and not claimed.
+
+- Live GitHub endpoint returns normalized data for `zkafizh` only; arbitrary usernames ignored; no secrets in responses or client bundles.
+- Mocked scenarios (normalize/empty/invalid/new-repo) pass; `npm audit --omit=dev` reports 0 vulnerabilities.
+- Isolated bad-token build renders the snapshot (“Snapshot · GitHub unavailable”) on homepage and `/github`; build-time prerender + persisted fetch cache explained the earlier stale label (see `docs/GITHUB_ARCHITECTURE.md`).
+- Lighthouse medians (3 runs/surface): homepage, `/github`, `/projects`, `/credentials`, Survive — performance ≥95, accessibility/BP/SEO 100, CLS 0. Full reports in `docs/evidence/phase-4d/`.
+- Clean-checkout build (isolated worktree, `npm ci` + typecheck/lint/build) passes without staging, token, or local sources.

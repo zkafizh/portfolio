@@ -16,9 +16,9 @@ export function OpenSource({ dataset }: { dataset: GitHubDataset }) {
   const languageCount = statistics.languageDistribution.length;
   const freshness =
     status.source === "live"
-      ? "Live · GitHub API"
+      ? "GitHub API · hourly refresh"
       : status.source === "cache"
-        ? "Cached · GitHub API"
+        ? "Cached GitHub data · hourly refresh"
         : "Snapshot · GitHub unavailable";
 
   return (
@@ -135,7 +135,7 @@ export function OpenSource({ dataset }: { dataset: GitHubDataset }) {
           <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
             <StatusBadge
               label={freshness}
-              tone={status.source === "live" ? "success" : "warning"}
+              tone={status.source === "fallback" ? "warning" : "success"}
             />
             <span>
               {status.source === "fallback"

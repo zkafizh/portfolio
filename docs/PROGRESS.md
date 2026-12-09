@@ -2,7 +2,7 @@
 
 ## Current status
 
-Phase 4C complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 4 complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -17,6 +17,7 @@ Phase 4C complete on `portfolio-v2`. No push, merge, or deployment.
 | 4A — GitHub data architecture | Complete | Server-only module, endpoint, fallback (`4A` commit) |
 | 4B — GitHub dashboard UI | Complete | `/github` page, explorer, featured, languages |
 | 4C — Homepage integration | Complete | Open Source section, nav, live identity strip |
+| 4D — GitHub audit | Complete | Cache/security/resilience audit; honest freshness labels |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { NavLink } from "@/components/nav-link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -118,14 +118,14 @@ export function MobileMenu() {
 
             <nav aria-label="Mobile" className="flex flex-col py-3">
               {navigation.map((item) => (
-                <Link
+                <NavLink
                   key={item.href}
                   href={item.href}
                   onClick={() => setOpen(false)}
                   className="border-b border-line py-4 font-serif text-[2.15rem] leading-none tracking-[-0.02em] text-paper transition-colors duration-200 hover:text-accent"
                 >
                   {item.label}
-                </Link>
+                </NavLink>
               ))}
             </nav>
 

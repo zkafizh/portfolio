@@ -12,6 +12,8 @@ import {
 } from "@/lib/github/display";
 import { getGitHubDataset } from "@/lib/github/server";
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "GitHub",
   description:

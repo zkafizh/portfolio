@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, 2.1, 3, 4A, 4B, and 4C are complete on branch `portfolio-v2`. Phase 4D and Phases 5–6 require owner approval.
+Phases 1, 2, 2.1, 3, and 4 are complete on branch `portfolio-v2`. Phases 5–6 require owner approval.
 
 ## Phase summary
 
@@ -17,7 +17,7 @@ Phases 1, 2, 2.1, 3, 4A, 4B, and 4C are complete on branch `portfolio-v2`. Phase
 | 4A — GitHub data | Server-only API module, endpoint, fallback | **Met:** live 200; secret scan clean; regressions pass | `feat: add resilient server-side GitHub data integration` |
 | 4B — Dashboard UI | `/github` page, explorer, languages | **Met:** live/fallback verified; axe 0; Lighthouse at target | `feat: add GitHub dashboard` |
 | 4C — Homepage + nav | Homepage GitHub, navigation | **Met:** section/nav verified; fallback verified | `feat: integrate GitHub showcase into homepage and navigation` |
-| 4D — GitHub audit | Security/resilience/performance audit | Pending approval | — |
+| 4D — GitHub audit | Security/resilience/performance audit | **Met:** mocked failures pass; audit 0 vulns; medians at target | `chore: finalize GitHub integration audit and stabilization` |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
 | 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |

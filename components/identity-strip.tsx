@@ -35,7 +35,7 @@ export function IdentityStrip({ dataset }: { dataset: GitHubDataset }) {
           <p className="mt-3 max-w-[24ch] text-sm leading-[1.5] text-muted">
             {dataset.status.source === "fallback"
               ? `Snapshot · ${dataset.status.snapshotAt ?? "—"}`
-              : "Live · hourly refresh"}
+              : "GitHub API · hourly refresh"}
           </p>
         </div>
 

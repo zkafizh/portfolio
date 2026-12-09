@@ -79,3 +79,12 @@ FinSpace (empty in Phase 1) no longer appears in the public list and is excluded
 - Identity strip counts come from the dataset (`displayedRepos`); the strip label switches between “Live · hourly refresh” and “Snapshot · …” by source.
 - Homepage Open Source (06) shows displayed/public counts, original stars, language count, featured repos, freshness, and the `/github` CTA. No homepage activity timeline is rendered: with four repositories the activity is already fully visible on `/github`, and a homepage timeline would duplicate pushed-date metadata without new information. Detailed activity stays on `/github`.
 - Navigation: `/github` appears once in desktop and mobile nav; the duplicate external GitHub buttons were removed.
+
+## Cache investigation (4D, 2026-12-09)
+
+Isolated worktree reproduction (clean `.next`, bad-token server):
+
+- `/api/github` correctly returned fallback immediately.
+- `/` and `/github` initially kept serving the build-time “Live” HTML because the pages were prerendered at build time and the fetch Data Cache persisted across restarts in the same `.next` directory. With route-level `revalidate = 3600` added in 4D, a freshly built bad-token deployment prerenders the snapshot correctly and serves it (“Snapshot · GitHub unavailable”, snapshot date visible). Environment/token changes therefore take effect on the next build or hourly regeneration — they are not instant.
+- Honest wording: success is now labelled “GitHub API · hourly refresh” (never “Live”), fallback is “Snapshot · GitHub unavailable”, and the identity strip mirrors the source. `fetchedAt` is the fetch time for live/cache datasets only; fallback uses the snapshot date. Hourly revalidation is a target interval, not a guaranteed maximum data age (stale content can persist past one hour when upstream fails or regeneration is throttled).
+- Verified locally on `next start`. Identical Vercel ISR/Data Cache behavior still requires preview-deployment testing (Phase 6).

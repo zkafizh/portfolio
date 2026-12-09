@@ -83,3 +83,32 @@ Deferred to 4C: homepage GitHub integration, global navigation, public activity.
 Fallback screenshot: the invalid-token server (3101) rendered the snapshot banner; the committed `homepage-github-fallback.webp` was removed because the fallback server was stopped before capture completed — fallback behavior is instead evidenced by the API `source: fallback` response and the live-page snapshot label check.
 
 Deferred to 4D: GitHub security, caching, resilience, and performance audit. Deferred to Phase 5: CV, SEO/OG, polish. Deferred to Phase 6: final audit and approved deployment.
+
+## 4D — GitHub security, resilience, and performance audit
+
+- [x] Audit all 4A–4C files; fix confirmed defects only.
+- [x] Cache investigation in an isolated worktree (build-time prerender + Data Cache persistence identified; route `revalidate = 3600` added).
+- [x] Honest freshness labels (“GitHub API · hourly refresh” instead of “Live”).
+- [x] Accessible current-page nav via a tiny client `NavLink` (`aria-current="page"`); duplicate header CTAs removed in 4C.
+- [x] Mocked failure scenarios (200/empty/invalid schema/JSON, unknown language, new-repo appearance) pass.
+- [x] Security scan: token server-only, no secrets in bundles/responses, fixed-account endpoint only.
+- [x] Lighthouse: 3 runs/surface (home, /github, /projects, /credentials, Survive) mobile+desktop.
+- [x] Clean-checkout verification in an isolated worktree.
+- [x] Documentation updated; Phase 5 plan recorded below.
+
+### 4D verification — 2026-12-09
+
+| Check | Result |
+|---|---|
+| Mocked scenarios | Normalize/empty/invalid/unknown/new-repo — all pass (`docs/evidence/phase-4d/mock-tests.txt`) |
+| npm audit (prod) | 0 vulnerabilities |
+| Fallback (isolated bad-token build) | Homepage + /github render “Snapshot · GitHub unavailable” with snapshot date |
+| Cache finding | Build-time prerender + persisted fetch cache explained the 4C stale Live label; route revalidation + honest labels fix the wording |
+| Lighthouse | See medians in the completion report and `docs/evidence/phase-4d/lighthouse-*.json` |
+| Environments | Chromium (Edge 158) tested; Firefox/WebKit unavailable — not claimed |
+
+## Phase 5 plan (proposed, not started)
+
+- Downloadable professional CV (generated from typed profile content; verify privacy before publishing).
+- SEO/metadata pass, Open Graph images, sitemap and robots.
+- Visual refinement, motion/accessibility polish, and performance optimization (explorer hydration is the main lever).

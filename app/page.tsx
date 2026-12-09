@@ -11,6 +11,8 @@ import { Hero } from "@/components/sections/hero";
 import { SelectedWork } from "@/components/sections/selected-work";
 import { Systems } from "@/components/sections/systems";
 
+export const revalidate = 3600;
+
 export default async function Home() {
   const github = await getGitHubDataset();
   return (

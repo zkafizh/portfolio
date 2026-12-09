@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NavLink } from "@/components/nav-link";
 import { MobileMenu } from "@/components/mobile-menu";
 import { profile } from "@/content/profile";
 import { navigation } from "@/lib/navigation";
@@ -34,13 +35,13 @@ export function SiteHeader() {
 
           <nav aria-label="Primary" className="hidden items-center gap-5 lg:flex">
             {navigation.map((item) => (
-              <Link
+              <NavLink
                 key={item.href}
                 href={item.href}
                 className="relative py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-accent after:transition-all after:duration-200 hover:text-paper hover:after:w-full focus-visible:text-paper focus-visible:after:w-full"
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
           </nav>
 
