@@ -111,6 +111,9 @@ A five-project editorial set gives range without turning the homepage into a car
 - Gas Leak Alert has a content record only; it is not featured and is explicitly labelled a simulated prototype.
 - QR Flow, FinSpace, private client-style motion work, and NOAH’s copyrighted media are excluded.
 - No private repository names or URLs appear in rendered HTML.
+- Phase 2.1 corrected all project dates to verified 2026 ranges (Survive: 2026-12-03 to 2026-12-05; Canteen: 2026-11-29 to 2026-12-08; PPM/Cinematic/Motion: 2026).
+- The Survive preview now uses the Barcode Sweep capture; its old alt/caption mismatch was removed.
+- Evidence and publication notes are in per-project case-study disclosures rather than the main card.
 
 ## 7. Accuracy rules for V2 content
 

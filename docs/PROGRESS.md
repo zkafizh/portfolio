@@ -2,39 +2,39 @@
 
 ## Current status
 
-Phase 2 complete on `portfolio-v2`. No push, merge, or deployment.
+Phase 2.1 complete on `portfolio-v2`. No push, merge, or deployment.
 
 | Phase | Status | Notes |
 |---|---|---|
 | 1 — Audit and discovery | Complete | Six docs; baseline measured |
-| 2 — Design system and shell | Complete | Next.js scaffold, tokens, typed content, responsive homepage shell, evidence |
-| 3 — Homepage and showcase | Not started | Awaiting approval; detail routes, All Projects, filters |
+| 2 — Design system and shell | Complete | Next.js scaffold, tokens, typed content, responsive shell |
+| 2.1 — Visual refinement | Complete | Personal hero, terminal, identity strip, selected-work and copy refinement |
+| 3 — Homepage and showcase | Not started | Awaiting approval; detail routes, filters |
 | 4 — GitHub and case studies | Not started | Depends on Phase 3 |
 | 5 — Polish | Not started | Depends on Phase 4 |
 | 6 — Release prep | Not started | Depends on Phase 5 and owner approval |
 
 Production remains V1 on `main`. V2 exists only on `portfolio-v2`.
 
-## Phase 2 outputs
+## Phase 2.1 outputs
 
-- Next.js 16.5.1 App Router scaffold with TypeScript and Tailwind CSS 4.
-- `app/globals.css` with the approved dark-only tokens, type styles, focus states, and reduced-motion handling.
-- `next/font` loading for Instrument Serif, Manrope, and JetBrains Mono.
-- Typed content layer: `content/types.ts`, `profile.ts`, `projects.ts`, `currently.ts`, `github-fallback.ts`.
-- Responsive shell: header, mobile menu with focus trap, hero, selected work, about, currently, sanitized systems case study, contact, footer, 404.
-- Five featured projects in order:
-  1. Survive the Random Chaos
-  2. Cinematic Code Lyrics
-  3. Motion Graphics Agent Skill
-  4. PPM Printing Service System
-  5. Campus Canteen
-- AI Agent Workspace systems case study, sanitized.
-- 3D Coin Collector in Currently Building.
-- Gas Leak Alert content record, labelled simulated prototype and not featured.
-- Optimized project media and portrait; no third-party music or unauthorized media.
-- Evidence screenshots at 1440×900, 1366×768, 768×1024, 390×844, plus menu and section captures.
+- Hero now leads with Muhammad Azka Hafizh, President University, and the computing-student role.
+- Retained "Building software. Exploring intelligence." with cleaner responsive line composition.
+- Replaced the hero code image with a lightweight technical terminal:
+  - initial `whoami`, `study`, `focus`, `status` output;
+  - limited `help`, `contact`, `github`, and `clear` commands;
+  - native form semantics, labelled input, live output, 44px input/button targets.
+- Added Explore my work, View GitHub, and About me calls to action.
+- Added a verified technical identity strip: 05 selected projects, 04 public repositories with source, 03 active builds, GitHub profile.
+- Reworked selected-work copy to the approved "Selected work." / "Real-world ideas, built into software." language.
+- Corrected all project dates to verified 2026 ranges.
+- Replaced the Survive preview with the Barcode Sweep capture and corrected alt/caption.
+- Added media borders, top alignment, Stack labels, active feedback, and hover/focus imagery.
+- Moved evidence and publication restrictions into per-project case-study disclosures.
+- Reduced desktop page height from 10,560 px to 10,135 px while adding the identity strip and terminal.
+- Updated the hero reveal to transform-only so content is visible at first paint.
 
-## Phase 2 verification
+## Phase 2.1 verification
 
 | Check | Result |
 |---|---|
@@ -43,42 +43,37 @@ Production remains V1 on `main`. V2 exists only on `portfolio-v2`.
 | `npm run lint` | 0 errors |
 | axe at 1440 / 768 / 390 | 0 violations |
 | Browser console / uncaught errors | 0 |
-| Horizontal overflow | None at 1440, 1366, 1024, 768, 390 |
-| Lighthouse mobile | 98 / 100 / 100 / 100 |
+| Horizontal overflow | None at 1440, 1024, 768, 390 |
+| Lighthouse mobile | 100 / 100 / 100 / 100 |
 | Lighthouse desktop | 100 / 100 / 100 / 100 |
-| Mobile LCP | 2.3 s |
+| Mobile LCP | 0.9 s |
 | Desktop LCP | 0.3 s |
 | CLS | 0 |
-| Transfer | 344 KiB mobile / 346 KiB desktop |
-| Reduced motion | CSS transitions collapse; content stays visible |
-| Mobile menu | Escape closes, focus trap works, background inert, focus returns |
-| Skip link | Focuses `<main>` |
+| Transfer | 321 KiB mobile / 340 KiB desktop |
+| Terminal | `help`, `whoami`, `clear` verified |
+| Mobile menu | Focus trap, Escape, inert background, focus return verified |
+| Reduced motion | content visible; smooth scrolling off |
 
-Full details and limitations are in `docs/TESTING.md`.
+Full details are in `docs/TESTING.md`; screenshots are in `docs/evidence/phase-2.1/`.
 
 ## Decisions made
 
-1. **Next.js migration:** implemented; static homepage, server components by default.
-2. **Dark-only:** no light theme shipped.
-3. **Five featured projects:** implemented as an editorial index, not a card wall.
-4. **Private/local work:** described without repository links; no private names or URLs.
-5. **AI Agent Workspace:** sanitized systems case study; no private paths, credentials, or transcripts.
-6. **Contact:** phone removed; email copy interaction added.
-7. **Motion:** used only for the mobile menu; all other motion is CSS.
-8. **Deployment:** no production changes.
+1. **Keep the terminal lightweight:** no external terminal package, a small local command set, no network requests.
+2. **No live GitHub data:** identity count is a checked public-only snapshot dated 2026-12-09.
+3. **Case-study pattern:** native `<details>` disclosures now hold evidence and publication notes. Full routes remain Phase 3.
+4. **Date correction:** Survive is 2026 based on its Git history, not 2025–2026.
+5. **No production changes:** `main`, V1, and the deployment remain untouched.
 
 ## Remaining limitations
 
-- Phase 2 has no project detail pages, All Projects filters, or GitHub dashboard.
-- Lighthouse was measured against a local production server, not Vercel.
-- Screenshots cover the hero and selected sections, not every route.
-- Mobile LCP is 2.3 s in the latest run; performance scored 98, above the 95 gate but below the V1 99 baseline.
-- Safari/Firefox, real phones, and 200% zoom were not tested.
-- No CV PDF, OG image, robots, sitemap, or JSON-LD yet.
-- Team contribution splits remain undocumented.
+- Final mobile performance is 100; LCP improved from 2.3 s to 0.9 s. Mobile TBT varied between 50 and 180 ms across runs because of terminal hydration; the final run measured 50 ms. Real-device performance remains untested.
+- No project detail routes, All Projects filter, or GitHub API yet.
+- No Safari/Firefox, physical phone, or 200% zoom verification.
 - Survive, PPM, and Canteen still have no public links.
-- Private repositories and third-party media remain out of scope.
+- Team contribution splits remain undocumented.
+- No CV PDF, OG image, robots, sitemap, or JSON-LD yet.
+- Lighthouse measured locally, not on Vercel.
 
 ## Next action
 
-Await Phase 3 approval. Phase 3 covers the full homepage content, All Projects with search/filter, project detail routes, and media/case-study completion. Do not begin Phase 3 or deploy.
+Await Phase 3 approval. Do not begin project detail routes, GitHub integration, or deployment.

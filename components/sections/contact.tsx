@@ -12,15 +12,15 @@ const links = [
 export function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="border-t border-line">
-      <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-8 lg:py-28">
+      <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
           index="05"
           label="Contact"
           title={<span id="contact-title">Start with a real problem.</span>}
-          lede="I am open to internships and freelance work across software, AI tooling, games, and creative technology."
+          lede="I'm open to internships and freelance work across software, AI tooling, games, and creative technology."
         />
 
-        <div className="mt-14 grid gap-10 border-t border-line pt-8 lg:mt-20 lg:grid-cols-12 lg:gap-12">
+        <div className="mt-10 grid gap-8 border-t border-line pt-8 lg:mt-14 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
             <a
               href={`mailto:${profile.email}`}

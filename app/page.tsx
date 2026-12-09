@@ -1,3 +1,4 @@
+import { IdentityStrip } from "@/components/identity-strip";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { About } from "@/components/sections/about";
@@ -13,6 +14,7 @@ export default function Home() {
       <SiteHeader />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <IdentityStrip />
         <SelectedWork />
         <About />
         <Currently />

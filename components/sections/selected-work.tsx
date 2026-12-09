@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Plus } from "lucide-react";
 import { ProjectMedia } from "@/components/project-media";
 import { SectionHeading } from "@/components/section-heading";
 import { StatusBadge } from "@/components/status-badge";
@@ -12,20 +12,16 @@ import {
 
 export function SelectedWork() {
   return (
-    <section id="work" aria-labelledby="work-title" className="border-t border-line">
-      <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-8 lg:py-28">
+    <section id="work" aria-labelledby="work-title" className="border-t-0 border-line">
+      <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
           index="01"
-          label="Selected work"
-          title={
-            <span id="work-title">
-              Five projects, built to be inspected.
-            </span>
-          }
-          lede="Games, AI tooling, web systems, and mobile. Each entry states what is public, what is private, and what still needs evidence."
+          label="Projects"
+          title={<span id="work-title">Selected work.</span>}
+          lede="Real-world ideas, built into software. A collection of projects across software engineering, AI automation, and creative technology."
         />
 
-        <div className="mt-14 border-t border-line lg:mt-20">
+        <div className="mt-10 border-t border-line lg:mt-14">
           {featuredProjects.map((project, index) => {
             const status = statusMeta[project.status];
             const repository = project.links.find(
@@ -36,10 +32,10 @@ export function SelectedWork() {
             return (
               <article
                 key={project.slug}
-                className="project-row border-b border-line py-10 lg:py-16"
+                className="project-row border-b border-line py-8 lg:py-14"
                 aria-labelledby={`${project.slug}-title`}
               >
-                <div className="grid gap-8 md:grid-cols-12 md:items-center md:gap-8 lg:gap-10">
+                <div className="grid gap-6 md:grid-cols-12 md:items-start md:gap-8 lg:gap-10">
                   <div
                     className={
                       mediaFirst
@@ -82,7 +78,7 @@ export function SelectedWork() {
                       {project.summary}
                     </p>
 
-                    <dl className="mt-6 grid grid-cols-2 gap-x-5 gap-y-4 border-t border-line pt-4">
+                    <dl className="mt-5 grid grid-cols-2 gap-x-5 gap-y-4 border-t border-line pt-4">
                       <div>
                         <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
                           Year
@@ -108,28 +104,19 @@ export function SelectedWork() {
                     </dl>
 
                     <div className="mt-5">
+                      <p className="mb-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
+                        Stack
+                      </p>
                       <TechList items={project.stack} />
                     </div>
 
-                    <ul className="mt-5 space-y-2 border-t border-line pt-4 text-sm leading-[1.55] text-muted">
-                      {project.evidence.map((item) => (
-                        <li key={item} className="flex gap-3">
-                          <span
-                            className="mt-[0.65em] h-px w-3 shrink-0 bg-line-strong"
-                            aria-hidden="true"
-                          />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-
-                    <div className="mt-6">
-                      {repository ? (
+                    {repository ? (
+                      <div className="mt-5">
                         <a
                           href={repository.href}
                           target="_blank"
                           rel="noreferrer noopener"
-                          className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
+                          className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
                         >
                           {repository.label}
                           <ArrowUpRight
@@ -137,12 +124,46 @@ export function SelectedWork() {
                             aria-hidden="true"
                           />
                         </a>
-                      ) : (
-                        <p className="max-w-[42ch] font-mono text-[11px] uppercase leading-[1.7] tracking-[0.1em] text-muted">
-                          {project.note}
-                        </p>
-                      )}
-                    </div>
+                      </div>
+                    ) : null}
+
+                    <details className="case-study mt-5 border-t border-line pt-4">
+                      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:text-paper">
+                        <span>Case study</span>
+                        <Plus
+                          className="case-study-icon h-3.5 w-3.5 transition-transform duration-200"
+                          aria-hidden="true"
+                        />
+                      </summary>
+                      <div className="mt-4 space-y-4">
+                        <div>
+                          <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                            Evidence
+                          </p>
+                          <ul className="mt-2 space-y-2 text-sm leading-[1.55] text-muted">
+                            {project.evidence.map((item) => (
+                              <li key={item} className="flex gap-3">
+                                <span
+                                  className="mt-[0.65em] h-px w-3 shrink-0 bg-line-strong"
+                                  aria-hidden="true"
+                                />
+                                {item}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                        {project.note ? (
+                          <div>
+                            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                              Publication note
+                            </p>
+                            <p className="mt-2 max-w-[46ch] text-sm leading-[1.55] text-muted">
+                              {project.note}
+                            </p>
+                          </div>
+                        ) : null}
+                      </div>
+                    </details>
                   </div>
                 </div>
               </article>

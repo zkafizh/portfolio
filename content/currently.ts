@@ -3,7 +3,7 @@ import type { CurrentlyBuildingEntry } from "./types";
 export const currentlyBuilding: CurrentlyBuildingEntry[] = [
   {
     project: "Survive the Random Chaos",
-    status: "Phase 4 · internal",
+    status: "Private prototype",
     tone: "warning",
     detail:
       "Two-wave survival loop, three disasters, shared wins, and server-authoritative progression.",

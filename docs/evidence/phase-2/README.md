@@ -1,5 +1,7 @@
 # Phase 2 evidence
 
+This records the Phase 2 visual state. It is superseded by the Phase 2.1 refinement in `docs/evidence/phase-2.1/`.
+
 Captured 2026-12-09 from the local production build at `http://127.0.0.1:3100`.
 
 The build was served with:

@@ -15,7 +15,7 @@ export function ProjectMedia({
   return (
     <figure className={className}>
       <div
-        className="project-media relative overflow-hidden bg-surface"
+        className="project-media relative overflow-hidden border border-line bg-surface"
         style={{ aspectRatio: media.aspect }}
       >
         <Image

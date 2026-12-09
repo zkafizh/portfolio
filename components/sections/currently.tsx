@@ -9,19 +9,19 @@ export function Currently() {
       aria-labelledby="currently-title"
       className="border-t border-line"
     >
-      <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-8 lg:py-28">
+      <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
           index="03"
           label="Currently"
-          title={<span id="currently-title">What is moving now.</span>}
-          lede="Active work and open gates. Nothing here is presented as finished if it is not."
+          title={<span id="currently-title">What I&apos;m building now.</span>}
+          lede="A few projects in motion, with the next real milestone for each."
         />
 
-        <div className="mt-14 border-b border-line lg:mt-20">
+        <div className="mt-10 border-b border-line lg:mt-14">
           {currentlyBuilding.map((entry, index) => (
             <article
               key={entry.project}
-              className="grid gap-5 border-t border-line py-8 lg:grid-cols-12 lg:gap-8 lg:py-10"
+              className="grid gap-5 border-t border-line py-7 lg:grid-cols-12 lg:gap-8 lg:py-9"
             >
               <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent lg:col-span-1">
                 {String(index + 1).padStart(2, "0")}

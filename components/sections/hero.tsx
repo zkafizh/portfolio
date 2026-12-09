@@ -1,66 +1,66 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import { ProjectMedia } from "@/components/project-media";
+import { HeroTerminal } from "@/components/hero-terminal";
 import { profile } from "@/content/profile";
-import { projects } from "@/content/projects";
-
-const cinematic = projects.find(
-  (project) => project.slug === "cinematic-code-lyrics",
-);
-
-const heroMedia = cinematic?.media
-  ? {
-      ...cinematic.media,
-      src: "/images/cinematic-hero.webp",
-      aspect: "4 / 5",
-      alt: "Code being typed in a dark editor with a mint caret, from the Cinematic Code Lyrics preview",
-      caption: "Cinematic Code Lyrics · v1.0.0",
-    }
-  : undefined;
 
 export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="border-b border-line">
-      <div className="mx-auto grid max-w-[1320px] gap-12 px-5 pb-16 pt-10 md:grid-cols-12 md:items-center md:gap-8 md:px-8 md:pb-20 md:pt-14 lg:min-h-[calc(100svh-72px)] lg:pb-24 lg:pt-16">
-        <div className="hero-reveal md:col-span-7 lg:col-span-8">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
-            Portfolio / 2026
-            <span className="px-2 text-line-strong" aria-hidden="true">
-              ·
-            </span>
-            Bekasi, Indonesia
+      <div className="mx-auto grid max-w-[1320px] gap-10 px-5 pb-12 pt-8 md:grid-cols-12 md:items-center md:gap-8 md:px-8 md:pb-16 md:pt-12 lg:min-h-[calc(100svh-72px)] lg:pb-16 lg:pt-12">
+        <div className="hero-reveal md:col-span-6 lg:col-span-7">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+            <p className="font-serif text-[1.6rem] leading-none tracking-[-0.02em] text-paper">
+              {profile.name}
+            </p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+              Portfolio 2026 · Bekasi
+            </p>
+          </div>
+          <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+            Computing student at President University
           </p>
 
           <h1
             id="hero-title"
-            className="mt-6 max-w-[13ch] font-serif text-[clamp(3.2rem,6.6vw,5.9rem)] leading-[0.92] tracking-[-0.035em] text-balance"
+            className="mt-7 max-w-[15ch] font-serif text-[clamp(3.2rem,6.6vw,5.9rem)] leading-[0.92] tracking-[-0.035em] text-balance"
           >
-            Building <span className="italic text-accent">software.</span>
-            <br />
-            Exploring <span className="italic">intelligence.</span>
+            <span className="block">
+              Building <span className="italic text-accent">software.</span>
+            </span>
+            <span className="block">
+              Exploring <span className="italic">intelligence.</span>
+            </span>
           </h1>
 
-          <p className="mt-7 max-w-[56ch] text-[17px] leading-[1.65] text-muted">
+          <p className="mt-6 max-w-[56ch] text-[17px] leading-[1.65] text-muted">
             {profile.intro}
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#work"
-              className="inline-flex min-h-11 items-center gap-2 bg-paper px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ink transition-colors duration-200 hover:bg-accent"
+              className="inline-flex min-h-11 items-center gap-2 bg-paper px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ink transition-colors duration-200 hover:bg-accent active:translate-y-px"
             >
-              See selected work
+              Explore my work
               <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
             <a
-              href="#about"
-              className="inline-flex min-h-11 items-center gap-2 border border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
+              href={profile.links.github}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="inline-flex min-h-11 items-center gap-2 border border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
             >
-              About
+              View GitHub
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+            <a
+              href="#about"
+              className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.12em] text-muted underline decoration-line-strong underline-offset-4 transition-colors duration-200 hover:text-paper"
+            >
+              About me
             </a>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
+          <div className="mt-8 flex flex-col gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
             <span className="inline-flex items-center gap-2">
               <span
                 className="h-1.5 w-1.5 rounded-full bg-success"
@@ -68,25 +68,12 @@ export function Hero() {
               />
               {profile.availability}
             </span>
-            <span className="text-line-strong" aria-hidden="true">
-              /
-            </span>
             <span>{profile.focus.join(" · ")}</span>
           </div>
         </div>
 
-        <div className="md:col-span-5 lg:col-span-4">
-          {heroMedia ? (
-            <ProjectMedia
-              media={heroMedia}
-              priority
-              sizes="(min-width: 1024px) 32vw, (min-width: 768px) 40vw, 100vw"
-            />
-          ) : null}
-          <div className="mt-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-            <span>Selected frame</span>
-            <span>Remotion / Shiki</span>
-          </div>
+        <div className="hero-reveal md:col-span-6 lg:col-span-5">
+          <HeroTerminal />
         </div>
       </div>
     </section>

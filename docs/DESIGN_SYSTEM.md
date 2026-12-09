@@ -1,6 +1,6 @@
 # Design System — Portfolio V2
 
-Status: implemented in Phase 2 on `portfolio-v2`. Dark-only; no light theme shipped.
+Status: implemented in Phase 2 and refined in Phase 2.1 on `portfolio-v2`. Dark-only; no light theme shipped.
 
 ## 1. Design concept
 
@@ -223,3 +223,16 @@ Deliberate omissions in Phase 2:
 - No custom cursor, glow, glass, gradient headline, or scroll-jacking.
 - No project detail pages or filter UI yet; those are Phase 3.
 - No autoplaying video; media is still imagery until a poster/video treatment is implemented.
+
+## 9. Phase 2.1 refinement
+
+- Hero now leads with Azka Hafizh, President University, and computing-student context; the headline remains unchanged.
+- The code image is replaced by a server-rendered technical terminal with a limited local command set. It uses native form semantics, a labelled input, a 44px input/button target, and a polite live log.
+- A 7/5 desktop and 6/6 tablet hero split replaces the previous 8/4 image split.
+- A compact technical identity strip adds verified counts and a GitHub profile link without a live API.
+- Selected-work uses `Selected work.` with the approved "Real-world ideas, built into software." lede; project dates are verified 2026 ranges.
+- Evidence and publication restrictions moved into native `<details>` case-study disclosures; full routes remain Phase 3.
+- Media uses a hairline border, top alignment, 44px summary/link targets, and reduced-scale hover/focus treatment.
+- Hero reveal is transform-only; all content is visible at first paint. Terminal interaction is the only new hydration surface.
+- Desktop page height dropped from 10,560 px to 10,135 px while adding content.
+- Phase 2.1 Lighthouse: 100 mobile / 100 desktop; mobile LCP improved from 2.3 s to 0.9 s; transfer 321 KiB mobile. Mobile TBT varied 50–180 ms across runs.

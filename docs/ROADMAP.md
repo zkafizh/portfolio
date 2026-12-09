@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1 and 2 are complete on branch `portfolio-v2`. Phases 3–6 are proposed and require approval before implementation.
+Phases 1, 2, and 2.1 are complete on branch `portfolio-v2`. Phases 3–6 are proposed and require approval before implementation.
 
 ## Phase summary
 
@@ -8,6 +8,7 @@ Phases 1 and 2 are complete on branch `portfolio-v2`. Phases 3–6 are proposed 
 |---|---|---|---|
 | 1 — Audit | Repository, GitHub, local projects, design/architecture review | Six Phase 1 docs committed; no site changes | `docs: complete phase 1 audit and inventory` |
 | 2 — System | Next.js scaffold, tokens, content schema, shell, responsive layout | **Met:** build/typecheck/lint pass; axe 0; 4-width screenshots; Lighthouse 98–100 | `feat: establish v2 design system and app shell` |
+| 2.1 — Refinement | Personal hero and terminal, identity strip, copy, dates, case-study disclosures | **Met:** build/typecheck/lint pass; axe 0; Lighthouse 100/100; 5 evidence captures | `feat: refine v2 hero and selected work` |
 | 3 — Homepage | Hero, selected work, about, currently, timeline, contact, All Projects filter, project detail template | Every route renders; filters work; no console errors; keyboard pass | `feat: build v2 homepage and project showcase` |
 | 4 — GitHub & case studies | Server-side GitHub route, cache/fallback, dashboard, detail content | API failure/rate-limit fallback tested; no token in client; data matches GitHub | `feat: add GitHub dashboard and project case studies` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
@@ -61,6 +62,17 @@ No phase may deploy to production. Vercel previews are allowed only after Phase 
 ### Commit
 
 `feat: establish v2 design system and app shell`
+
+## Phase 2.1 — Visual refinement
+
+**Status: complete (2026-12-09).**
+
+- Added a personal technical hero with name, President University, computing-student context, and a limited local terminal.
+- Added the verified identity strip and GitHub profile link.
+- Rewrote selected-work copy and moved evidence/publication notes into case-study disclosures.
+- Corrected project dates to verified 2026 ranges and switched the Survive preview to Barcode Sweep.
+- Reduced desktop page height to 10,135 px; added hover/focus and active feedback.
+- Lighthouse: 100 mobile / 100 desktop; axe: 0; no overflow or console errors.
 
 ## Phase 3 — Homepage and project showcase
 

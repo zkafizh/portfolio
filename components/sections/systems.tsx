@@ -8,7 +8,7 @@ export function Systems() {
 
   return (
     <section id="systems" aria-labelledby="systems-title" className="border-t border-line">
-      <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-8 lg:py-28">
+      <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
           index="04"
           label="Systems"
@@ -18,7 +18,7 @@ export function Systems() {
           lede={caseStudy.lede}
         />
 
-        <div className="mt-14 grid gap-10 md:grid-cols-12 md:gap-10 lg:mt-20 lg:gap-12">
+        <div className="mt-10 grid gap-8 md:grid-cols-12 md:gap-10 lg:mt-14 lg:gap-12">
           <div className="md:col-span-7">
             {caseStudy.sections.map((section) => (
               <section

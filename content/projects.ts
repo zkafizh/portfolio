@@ -6,7 +6,7 @@ export const projects = [
     title: "Survive the Random Chaos",
     summary:
       "A two-wave Roblox survival prototype set in a supermarket at closing time. Readable hazards, shared wins, and server-authoritative progression.",
-    year: "2025–2026",
+    year: "2026",
     status: "in-progress",
     visibility: "private",
     role: "Design and development",
@@ -14,12 +14,12 @@ export const projects = [
     categories: ["game"],
     stack: ["Luau", "Roblox Studio", "Rojo", "Blender"],
     media: {
-      src: "/images/survive.webp",
-      alt: "Aisle Nine checkout floor with hazard markings during a Soup Flood warning",
+      src: "/images/survive-barcode.webp",
+      alt: "Aisle Nine checkout floor during a Barcode Sweep, with a closed lane and a SAFE OPEN lane marked",
       width: 1362,
       height: 756,
       aspect: "16 / 9",
-      caption: "Soup Flood warning · isolated Studio test",
+      caption: "Barcode Sweep · isolated Studio test",
     },
     links: [],
     evidence: [

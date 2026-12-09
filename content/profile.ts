@@ -12,9 +12,9 @@ export const profile = {
   email: "hafizhziyad@gmail.com",
   availability: "Open to internships and freelance work",
   intro:
-    "I build software across AI automation, game development, and creative technology — with a preference for systems that are easy to inspect and honest about their limits.",
+    "I'm a computing student at President University, building software across AI automation, game development, and creative technology. I care about systems that are easy to inspect and honest about their limits.",
   about: [
-    "I am a computing student at President University, working across software, AI tooling, games, and creative technology. My projects tend to sit where a clear interface meets a defensible implementation.",
+    "I study Informatics at President University and build across software, AI tooling, games, and creative technology. My projects tend to sit where a clear interface meets a defensible implementation.",
     "That ranges from a two-wave Roblox survival prototype and a local-first agent workspace to a full-stack printing system and a native Android canteen app. I care about readable systems, real evidence, and shipping the unglamorous parts.",
   ],
   focus: ["AI automation", "Game systems", "Creative tooling"],

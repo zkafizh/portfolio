@@ -1,0 +1,39 @@
+{
+  "measuredAt": "2026-12-09",
+  "target": "http://127.0.0.1:3100",
+  "lighthouseVersion": "13.7.0",
+  "mobile": {
+    "categories": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "fcp": "0.9 s",
+      "lcp": "0.9 s",
+      "tbt": "50 ms",
+      "cls": "0",
+      "speedIndex": "0.9 s",
+      "interactive": "3.2 s",
+      "transfer": "Total size was 321 KiB"
+    }
+  },
+  "desktop": {
+    "categories": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "fcp": "0.2 s",
+      "lcp": "0.2 s",
+      "tbt": "0 ms",
+      "cls": "0",
+      "speedIndex": "0.2 s",
+      "interactive": "0.2 s",
+      "transfer": "Total size was 340 KiB"
+    }
+  }
+}

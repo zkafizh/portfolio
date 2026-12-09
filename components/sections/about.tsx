@@ -5,15 +5,15 @@ import { profile } from "@/content/profile";
 export function About() {
   return (
     <section id="about" aria-labelledby="about-title" className="border-t border-line">
-      <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-8 lg:py-28">
+      <div className="mx-auto max-w-[1320px] px-5 py-16 md:px-8 lg:py-24">
         <SectionHeading
           index="02"
           label="About"
           title={<span id="about-title">A builder with an editor&apos;s eye.</span>}
-          lede="The short version: I like systems that can be read, tested, and explained without a diagram full of hand-waving."
+          lede="I care about software that is readable, testable, and honest about its limits."
         />
 
-        <div className="mt-14 grid gap-10 md:grid-cols-12 md:gap-10 lg:mt-20 lg:gap-12">
+        <div className="mt-10 grid gap-8 md:grid-cols-12 md:gap-10 lg:mt-14 lg:gap-12">
           <div className="md:col-span-4">
             <div className="relative aspect-[3/4] overflow-hidden bg-surface">
               <Image
@@ -37,7 +37,7 @@ export function About() {
               {profile.about[1]}
             </p>
 
-            <div className="mt-10 grid gap-8 sm:grid-cols-2">
+            <div className="mt-8 grid gap-8 sm:grid-cols-2">
               {profile.skills.map((group) => (
                 <section key={group.label} aria-labelledby={`skill-${group.label}`}>
                   <h3
@@ -55,7 +55,7 @@ export function About() {
               ))}
             </div>
 
-            <div className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
+            <div className="mt-10 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
               <section aria-labelledby="education-title">
                 <h3
                   id="education-title"

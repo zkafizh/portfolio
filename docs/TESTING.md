@@ -1,8 +1,8 @@
-# Testing — Phase 1 Baseline and Phase 2 Verification
+# Testing — Phase 1 Baseline, Phase 2, and Phase 2.1
 
 Date: 2026-12-09  
 Target: `https://zkafizh-portfolio.vercel.app/`  
-Baseline: `main` production. Phase 2: local production build from `portfolio-v2` at `http://127.0.0.1:3100`.
+Baseline: `main` production. Phase 2 and 2.1: local production build from `portfolio-v2` at `http://127.0.0.1:3100`.
 
 ## 1. Lighthouse
 
@@ -229,3 +229,60 @@ Saved in `docs/evidence/phase-2/`:
 - Project detail routes and All Projects filters (Phase 3–4).
 - Team contribution splits and public links for Survive, PPM, and Canteen.
 - Form delivery (no form in Phase 2).
+
+## 9. Phase 2.1 verification — 2026-12-09
+
+Target: local production build at `http://127.0.0.1:3100`.  
+Commands: `npm run build`, `npm run start -- -p 3100`, Lighthouse 13.7.0, axe-core 4.10.2.
+
+### Build and checks
+
+| Check | Result |
+|---|---|
+| Build | Pass; `/`, `/_not-found`, `/icon.svg` |
+| TypeScript | 0 errors |
+| Lint | 0 warnings/errors |
+| axe at 1440 / 768 / 390 | 0 violations |
+| Console / uncaught errors | 0 |
+| Horizontal overflow | None at 1440, 1024, 768, 390 |
+| Terminal | `help`, `whoami`, `clear` verified |
+| Skip link | Focuses `<main>` |
+| Mobile menu | Focus trap, Escape, inert background, focus return |
+| Reduced motion | Hero animation collapses; smooth scrolling off |
+
+### Lighthouse
+
+| Category | Phase 2 mobile | Phase 2.1 mobile | Phase 2 desktop | Phase 2.1 desktop |
+|---|---:|---:|---:|---:|
+| Performance | 98 | **100** | 100 | **100** |
+| Accessibility | 100 | **100** | 100 | **100** |
+| Best practices | 100 | **100** | 100 | **100** |
+| SEO | 100 | **100** | 100 | **100** |
+
+| Metric | Phase 2 mobile | Phase 2.1 mobile | Phase 2.1 desktop |
+|---|---:|---:|---:|
+| FCP | 0.9 s | 0.9 s | 0.3 s |
+| LCP | 2.3 s | **0.9 s** | **0.3 s** |
+| TBT | 70 ms | 50 ms | 0 ms |
+| CLS | 0 | 0 | 0 |
+| Speed Index | 0.9 s | 0.9 s | 0.3 s |
+| Interactive | 3.4 s | 3.4 s | 0.8 s |
+| Transfer | 344 KiB | **321 KiB** | 340 KiB |
+
+The hero image removal improved LCP. The interactive terminal introduced hydration work; mobile TBT varied between 50 and 180 ms across runs. The final recorded run scored 100 with 50 ms TBT. Measurement is local, not Vercel.
+
+### Evidence
+
+- `docs/evidence/phase-2.1/desktop-hero-1440x900.png`
+- `docs/evidence/phase-2.1/mobile-hero-390x844.png`
+- `docs/evidence/phase-2.1/selected-work-1440x900.png`
+- `docs/evidence/phase-2.1/technical-identity-1440x900.png`
+- `docs/evidence/phase-2.1/full-homepage-1440.png` (1440×10,135)
+- `docs/evidence/phase-2.1/lighthouse-summary.json`
+
+### What remains unverified
+
+- Deployment, Safari/Firefox, physical phones, and 200% zoom.
+- Live GitHub API data (Phase 4).
+- Full project detail routes and filters (Phase 3).
+- Public links for Survive, PPM, and Canteen.

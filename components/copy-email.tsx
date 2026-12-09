@@ -41,7 +41,7 @@ export function CopyEmail({ email }: { email: string }) {
     <button
       type="button"
       onClick={copyEmail}
-      className="inline-flex min-h-11 items-center gap-2 border border-line px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
+      className="inline-flex min-h-11 items-center gap-2 border border-line px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
     >
       {copied ? (
         <Check className="h-3.5 w-3.5" aria-hidden="true" />
