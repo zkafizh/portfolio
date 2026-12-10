@@ -1,0 +1,14 @@
+CV privacy and verification report — Phase 5A (2026-12-09)
+
+PDF: public/cv/Muhammad-Azka-Hafizh-CV.pdf (1 page, A4, 5,832 bytes before final regen)
+Text extraction: verified selectable text (PyMuPDF); links: mailto, GitHub, LinkedIn, portfolio.
+Absent by design: Jababeka Scholarship (undocumented in existing records — owner confirmation required),
+GPA, phone number, residential address, ID numbers, credential IDs, skill bars, photo, invented metrics.
+
+Verified against: content/profile.ts (education, skills, experience, links),
+content/projects.ts + case studies (5 featured projects, statuses, stacks),
+content/credentials.ts (6 featured credentials with honest types).
+
+Publication gate: content/resume.ts pdfPublished=false. The web resume shows
+"PDF available on request" and no download link until the owner approves the PDF file itself.
+The PDF file is generated and committed for review; flipping pdfPublished exposes the download.

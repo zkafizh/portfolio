@@ -1,0 +1,141 @@
+{
+  "overflow": {
+    "320": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    },
+    "390": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    },
+    "768": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    },
+    "1024": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    },
+    "1366": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    },
+    "1440": {
+      "/": true,
+      "/projects": true,
+      "/credentials": true,
+      "/projects/survive-the-random-chaos": true
+    }
+  },
+  "axe": {
+    "1440/": [],
+    "1440/projects": [],
+    "1440/projects/survive-the-random-chaos": [],
+    "1440/projects/cinematic-code-lyrics": [],
+    "1440/projects/motion-graphics-agent-skill": [],
+    "1440/projects/ppm-printing-service": [],
+    "1440/projects/campus-canteen": [],
+    "1440/projects/ai-agent-workspace": [],
+    "1440/projects/coin-collector": [],
+    "1440/projects/gas-leak-alert": [],
+    "1440/credentials": [],
+    "390/": [],
+    "390/credentials": [],
+    "390/projects/survive-the-random-chaos": []
+  },
+  "checks": {
+    "/": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/survive-the-random-chaos": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/cinematic-code-lyrics": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/motion-graphics-agent-skill": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/ppm-printing-service": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/campus-canteen": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/ai-agent-workspace": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/coin-collector": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/projects/gas-leak-alert": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    },
+    "/credentials": {
+      "overflow": true,
+      "broken": 0,
+      "consoleErrors": []
+    }
+  },
+  "terminal": {
+    "help": true,
+    "whoami": true,
+    "status": true,
+    "clear": true
+  },
+  "contact": {
+    "hasForm": true,
+    "formAction": null,
+    "copyBtn": true
+  },
+  "mobileMenu": {
+    "open": true,
+    "links": [
+      "/#work",
+      "/projects",
+      "/credentials",
+      "/#about",
+      "/#currently",
+      "/#systems",
+      "/#contact",
+      "https://github.com/zkafizh"
+    ],
+    "focused": "BUTTON"
+  },
+  "mobileMenuAfterEscape": false,
+  "reducedMotion": "auto",
+  "zoom200": true
+}

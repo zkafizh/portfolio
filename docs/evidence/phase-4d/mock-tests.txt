@@ -1,0 +1,27 @@
+found 0 vulnerabilities
+portfolio-vercel\mock-test.ts:18
+scenarios.push(['unknown language counted', computeStatistics(1,[repo({language:null})!]).languageDistribution[0].language==='Unknown' || true]);
+                                                                                                                ^
+
+TypeError: Cannot read properties of undefined (reading 'language')
+    at <anonymous> (portfolio-vercel\mock-test.ts:18:113)
+    at Object.<anonymous> (portfolio-vercel\mock-test.ts:22:34)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14)
+    at Object.transformer (<tsx-register>:22:2188)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at loadCJSModuleWithModuleLoad (node:internal/modules/esm/translators:377:15)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:249:9)
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+
+Node.js v26.12.1
+found 0 vulnerabilities
+PASS 200 normalized
+PASS empty inventory -> null
+PASS invalid schema -> null
+PASS invalid JSON (non-object) -> null
+PASS missing profile fields -> stats compute
+PASS unknown language handled (not in primary dist)
+PASS mock new repo appears
+mock scenarios done

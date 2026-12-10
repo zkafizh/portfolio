@@ -1,0 +1,55 @@
+Muhammad Azka Hafizh
+Computing Undergraduate · Software Builder
+Bekasi, West Java, Indonesia · hafizhziyad@gmail.com · GitHub · LinkedIn · Portfolio
+Computing undergraduate at President University building software across web, mobile, AI-assisted workflows, game
+development, and creative technology. Projects emphasize readable systems, verified evidence, and honest limits.
+EDUCATION
+President University — Bekasi, West Java  |  Sep 2025 – Present
+Sarjana Komputer (S.Kom.) — Informatics. Coursework in software development, data structures, algorithms, and web
+technologies.
+MAS Darunnajah — Karawang, West Java  |  Jun 2021 – Jun 2024
+High School Diploma.
+TECHNICAL SKILLS
+Languages
+TypeScript, JavaScript, Java, Kotlin, PHP, Luau, Python, SQL
+Web & systems
+Next.js, React, Tailwind CSS, Node.js, Express, MySQL, SQLite
+Creative & game
+Remotion, FFmpeg, Roblox Studio, Rojo, Blender, UPBGE
+Tooling
+Git, Vercel, XAMPP, MCP, OMP / DSH
+SELECTED PROJECTS
+Survive the Random Chaos — In progress · Solo build
+Two-wave Roblox survival prototype with server-authoritative progression, three disasters, and Studio-tested multiplayer loops.
+Luau, Roblox Studio, Rojo, Blender · zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos
+Cinematic Code Lyrics — Released (public) · Solo build
+Config-driven Remotion pipeline turning a song and source file into a lyric video; Shiki tokenization and measured caret
+positioning. Public MIT release v1.0.0 (19/19 tests).
+Remotion, React, TypeScript, Shiki, FFmpeg · zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics
+Motion Graphics Agent Skill — Active · Solo build
+Full-canvas motion graphics system for AI agents with timeline contract, Remotion components, and automated QA gates.
+Remotion, TypeScript, Python, FFmpeg · zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill
+PPM Printing Service System — Academic project · Team of 2
+Locally installable PHP/MySQL printing service: customer ordering, uploads, payments, admin queue. 47 functional + 19
+guardrail checks passed.
+PHP, MySQL, PDO, Vanilla JS, XAMPP · zkafizh-portfolio.vercel.app/projects/ppm-printing-service
+Campus Canteen — Academic project · Team of 3
+Native Android canteen app with persistent cart, transactional checkout, SQLite, and PBKDF2 password migration.
+Java, Android, SQLite, Material Components · zkafizh-portfolio.vercel.app/projects/campus-canteen
+EXPERIENCE AND ORGANIZATIONS
+Entrepreneurship Member — Zahirul Ma'ala  |  2025 – 2026
+Cabinet role in the Entrepreneurship division at President University.
+Sponsorship Division — Muharram Fest 2026  |  2026
+Sponsorship work for the Muharram Fest 2026 event organized by Zahirul Ma'ala.
+PIC of Fundraising — Insightful Journey  |  Mar 2026
+Fundraising lead for the Insightful Journey event at Institut Pertanian Bogor, Cikarang.
+Teacher (Devotion) — Darul Ma'rifah Islamic Boarding School  |  Jul 2024 – May 2025
+Taught Islamic lessons and general education subjects during a year of service, Sawangan, Depok City.
+SELECTED CREDENTIALS
+• Introduction to Large Language Models — IBM SkillsBuild · Oct 2026
+• Lab: Troubleshoot Your Code Using IBM Bob — IBM SkillsBuild · Oct 2026
+• E-Learning Preparation for BNSP Certified Cyber Security Analyst — SUHU Training and Consulting · Oct 2026 –
+Oct 2027
+• Belajar Dasar Data Science — Dicoding Indonesia · May 2026
+• Web Recon 101: How to Map the Attack Surface — Linuxhackingid (webinar attendance) · Nov 2026
+• Global Entrepreneurship & Innovation Bootcamp — Thunderbird School of Global Management, ASU · Dec 2025

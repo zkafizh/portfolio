@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+
+# Local certificate staging; unapproved previews stay out of git
+.credentials-staging/
+
+# Local owner deliverables (editable CV source); never publish automatically
+local-deliverables/
+
+.vercel
+.env*

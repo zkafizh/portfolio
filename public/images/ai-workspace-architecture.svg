@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Workspace architecture</title>
+  <desc id="desc">Diagram: OMP and DSH connect to a shared agent workspace containing shared skills, MCP servers, the Obsidian memory index, and the session bridge. Backup and recovery procedures support the workspace. Solid lines are verified live; dashed lines are manifest-tracked.</desc>
+  <rect width="1200" height="675" fill="#0a0b0c"/>
+  <rect x="410" y="30" width="380" height="84" fill="#121316" stroke="#f26b3a" stroke-width="2"/>
+  <text x="600" y="66" fill="#f2efe7" font-family="Georgia, serif" font-size="28" text-anchor="middle">Shared Agent Workspace</text>
+  <text x="600" y="94" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">sanitized public view</text>
+  <rect x="70" y="190" width="240" height="92" fill="#121316" stroke="#3a3d43"/>
+  <text x="190" y="228" fill="#f2efe7" font-family="Georgia, serif" font-size="24" text-anchor="middle">OMP</text>
+  <text x="190" y="256" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">agent runtime · live</text>
+  <rect x="890" y="190" width="240" height="92" fill="#121316" stroke="#3a3d43"/>
+  <text x="1010" y="226" fill="#f2efe7" font-family="Georgia, serif" font-size="23" text-anchor="middle">DSH / DSH Clean</text>
+  <text x="1010" y="254" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">agent runtime · live</text>
+  <path d="M250 190 L470 114" stroke="#f26b3a" stroke-width="2" fill="none"/>
+  <path d="M950 190 L730 114" stroke="#f26b3a" stroke-width="2" fill="none"/>
+  <rect x="60" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="180" y="396" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Shared Skills</text>
+  <text x="180" y="424" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">49 manifest-tracked</text>
+  <text x="180" y="446" fill="#8a877f" font-family="monospace" font-size="12" text-anchor="middle">tracked, not all live</text>
+  <rect x="330" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="450" y="396" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">MCP Servers</text>
+  <text x="450" y="424" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">Context7 live · others</text>
+  <text x="450" y="446" fill="#8a877f" font-family="monospace" font-size="12" text-anchor="middle">registered in manifests</text>
+  <rect x="600" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="720" y="396" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Memory Index</text>
+  <text x="720" y="424" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">Obsidian vault · live</text>
+  <rect x="870" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="990" y="396" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Session Bridge</text>
+  <text x="990" y="424" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">reviewed checkpoints</text>
+  <path d="M180 360 L180 282" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <path d="M450 360 L450 282" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <path d="M720 360 L720 282" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <path d="M990 360 L990 282" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <rect x="360" y="530" width="480" height="76" fill="#121316" stroke="#3a3d43"/>
+  <text x="600" y="562" fill="#f2efe7" font-family="Georgia, serif" font-size="20" text-anchor="middle">Backup &amp; Recovery</text>
+  <text x="600" y="588" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">documented restore procedures</text>
+  <path d="M600 470 L600 530" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <text x="600" y="640" fill="#8a877f" font-family="monospace" font-size="13" text-anchor="middle">Based on verified workspace manifests · pending migrations not shown as complete</text>
+</svg>
