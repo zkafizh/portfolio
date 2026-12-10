@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/json-ld";
+
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CaseStudy } from "@/components/case-study";
@@ -88,8 +90,21 @@ export default async function ProjectPage({ params }: ProjectRouteProps) {
     }
   }
 
+  const creativeWorkJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: caseStudy.lede,
+    url: `https://zkafizh-portfolio.vercel.app/projects/${project.slug}`,
+    author: { "@type": "Person", name: "Muhammad Azka Hafizh" },
+    ...(project.media
+      ? { image: `https://zkafizh-portfolio.vercel.app${project.media.src}` }
+      : {}),
+  };
+
   return (
     <>
+      <JsonLd data={creativeWorkJsonLd} />
       <SiteHeader />
       <main id="main" tabIndex={-1}>
         <CaseStudy

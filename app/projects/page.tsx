@@ -8,6 +8,20 @@ export const metadata: Metadata = {
   title: "All projects",
   description:
     "Verified software, AI, game, mobile, and creative-technology projects by Muhammad Azka Hafizh, with search and discipline filters.",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    type: "website",
+    title: "All projects — Azka Hafizh",
+    description:
+      "Verified software, AI, game, mobile, and creative-technology projects with search and discipline filters.",
+    url: "/projects",
+  },
+  twitter: {
+    card: "summary",
+    title: "All projects — Azka Hafizh",
+    description:
+      "Verified software, AI, game, mobile, and creative-technology projects with search and discipline filters.",
+  },
 };
 
 export default function ProjectsPage() {

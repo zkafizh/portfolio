@@ -14,6 +14,32 @@ Remaining roadmap (preserved): 5A CV/resume → 5B SEO/OG/sitemap/robots → 5C 
 - [x] Publication gate: `pdfPublished=false` — PDF available on request until owner approves the file.
 - [x] Privacy review: extracted-text and metadata inspection; no phone/address/IDs/credential IDs.
 
+
+### 5A.1–5A.2 — Three-variant CVs and final polish
+
+- [x] Three one-page variants (ATS / Modern / Public) as PDF+DOCX in gitignored `local-deliverables/CV/`; generator `scripts/generate-cv-variants.py`.
+- [x] Owner-confirmed facts: GPA 3.63/4.00, Jababeka Scholarship, TOEFL Prediction 583.
+- [x] Recruiter polish: headline without implied employment, natural summary, 23pt name / 10pt body, 4 projects, concise links.
+- [x] Final corrections: Git & GitHub restored to skills; “Co-developed” for PPM/Campus Canteen; “Supported sponsorship outreach” for Muharram Fest 2026 (secured sponsorships unverified).
+- [x] Public CV approved and published: `public/cv/Muhammad-Azka-Hafizh-CV-Public.pdf`, `pdfPublished=true`, Download CV button on `/resume`. ATS/Modern/DOCX stay private/gitignored.
+
+## 5B — SEO and discoverability
+
+- [x] Dynamic `app/sitemap.ts` (home, projects, credentials, GitHub, resume + 8 case studies) and `app/robots.ts` (allow all, disallow `/api/`, sitemap + host).
+- [x] Default `app/opengraph-image.tsx` (1200×630 PNG, Field Notes dark) for home and routes without their own social image.
+- [x] Completed `/projects` metadata (canonical + OG/Twitter); case-study OG/Twitter with real media verified.
+- [x] JSON-LD: site-wide `Person` (layout) and per-project `CreativeWork` (case studies) via `components/json-ld.tsx`.
+- [x] Verified: sitemap/robots/OG-image 200; titles/canonicals/JSON-LD present on all key routes; no overflow; harness cleanup clean.
+
+### 5B verification — 2026-12-10
+
+| Check | Result |
+|---|---|
+| `npm run typecheck` / `lint` / `build` | Pass; `/sitemap.xml`, `/robots.txt`, `/opengraph-image` in route table |
+| HTTP | sitemap 200 with 13 URLs; robots 200; OG image 200 `image/png`; CV PDF 200 `application/pdf` |
+| Browser (single harness Edge) | Person JSON-LD on all routes; CreativeWork on case studies; canonicals correct; overflow none; no orphan Edge after batch |
+
+Deferred to 5C: visual polish. Deferred to 6: independent audit + approved deployment. No push/merge/deploy performed.
 ### 5A verification — 2026-12-09
 
 | Check | Result |

@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/json-ld";
+
 import type { Metadata, Viewport } from "next";
 import {
   Instrument_Serif,
@@ -59,6 +61,25 @@ export const metadata: Metadata = {
   },
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Muhammad Azka Hafizh",
+  alternateName: "Azka Hafizh",
+  url: "https://zkafizh-portfolio.vercel.app/",
+  email: "mailto:hafizhziyad@gmail.com",
+  jobTitle: "Informatics Undergraduate",
+  affiliation: {
+    "@type": "CollegeOrUniversity",
+    name: "President University",
+  },
+  sameAs: [
+    "https://github.com/zkafizh",
+    "https://www.linkedin.com/in/zkafizh/",
+    "https://instagram.com/zkafizh",
+  ],
+};
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -75,6 +96,7 @@ export default function RootLayout({
       className={`${instrumentSerif.variable} ${manrope.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-screen bg-ink text-paper antialiased">
+        <JsonLd data={personJsonLd} />
         {children}
       </body>
     </html>
