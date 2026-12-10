@@ -103,7 +103,7 @@ export function GitHubExplorer({
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Name, description, language, or topic"
                 autoComplete="off"
-                className="min-h-12 w-full border border-line bg-surface pl-11 pr-12 text-[15px] text-paper placeholder:text-muted/80 focus-visible:border-accent"
+                className="min-h-12 w-full border border-line bg-surface pl-11 pr-12 text-[15px] text-paper placeholder:text-muted focus-visible:border-accent"
               />
               {query ? (
                 <button

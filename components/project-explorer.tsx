@@ -63,7 +63,7 @@ export function ProjectExplorer({ projects }: { projects: readonly Project[] }) 
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Title, summary, or stack"
                 autoComplete="off"
-                className="min-h-12 w-full border border-line bg-surface pl-11 pr-12 text-[15px] text-paper placeholder:text-muted/80 focus-visible:border-accent"
+                className="min-h-12 w-full border border-line bg-surface pl-11 pr-12 text-[15px] text-paper placeholder:text-muted focus-visible:border-accent"
               />
               {query ? (
                 <button
@@ -100,14 +100,19 @@ export function ProjectExplorer({ projects }: { projects: readonly Project[] }) 
               </select>
             </div>
 
-            <p
-              role="status"
-              aria-live="polite"
-              aria-atomic="true"
-              className="min-h-12 border-b border-line pb-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted"
-            >
-              {resultLabel}
-            </p>
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+                Showing
+              </p>
+              <p
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                className="mt-2 flex min-h-12 items-center border-b border-line pb-1 font-mono text-[11px] uppercase tracking-[0.12em] text-paper"
+              >
+                {resultLabel}
+              </p>
+            </div>
           </div>
         </div>
 

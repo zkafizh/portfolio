@@ -7,16 +7,11 @@ export function Hero() {
     <section id="top" aria-labelledby="hero-title" className="border-b border-line">
       <div className="mx-auto grid max-w-[1320px] gap-10 px-5 pb-12 pt-8 md:grid-cols-12 md:items-center md:gap-8 md:px-8 md:pb-16 md:pt-12 lg:min-h-[calc(100svh-72px)] lg:pb-16 lg:pt-12">
         <div className="hero-reveal md:col-span-6 lg:col-span-7">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-            <p className="font-serif text-[1.6rem] leading-none tracking-[-0.02em] text-paper">
-              {profile.name}
-            </p>
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-              Portfolio 2026 · Bekasi
-            </p>
-          </div>
+          <p className="font-serif text-[1.6rem] leading-none tracking-[-0.02em] text-paper">
+            {profile.name}
+          </p>
           <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-            Computing student at President University
+            Computing student at President University · Portfolio 2026 · Bekasi
           </p>
 
           <h1
@@ -27,7 +22,7 @@ export function Hero() {
               Building <span className="italic text-accent">software.</span>
             </span>
             <span className="block">
-              Exploring <span className="italic">intelligence.</span>
+              Exploring <span className="italic text-accent">intelligence.</span>
             </span>
           </h1>
 
