@@ -54,7 +54,7 @@ export const profile = {
       institution: "MAS Darunnajah",
       program: "High School Diploma",
       period: "Jun 2021 — Jun 2024",
-      location: "Karawang, West Java",
+      location: "South Jakarta, Indonesia",
     },
   ] satisfies EducationEntry[],
   experience: [

@@ -44,7 +44,7 @@ EDUCATION = [
      "Informatics — Candidate for Sarjana Komputer (S.Kom.) · GPA 3.63/4.00. "
      "Active Jababeka Scholarship (Aug 2025 – Present). TOEFL Prediction Test — Score: 583. "
      "Coursework in software development, data structures, algorithms, and web technologies."),
-    ("MAS Darunnajah", "Karawang, West Java", "Jun 2021 – Jun 2024", "High School Diploma."),
+    ("MAS Darunnajah", "South Jakarta, Indonesia", "Jun 2021 – Jun 2024", "High School Diploma."),
 ]
 SKILLS = [
     ("Languages", "TypeScript, JavaScript, Java, Kotlin, PHP, Luau, Python, SQL"),

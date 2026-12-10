@@ -1,3 +1,5 @@
+import { ScrollToTop } from "@/components/scroll-to-top";
+
 import { JsonLd } from "@/components/json-ld";
 
 import type { Metadata, Viewport } from "next";
@@ -101,6 +103,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-ink text-paper antialiased">
         <JsonLd data={personJsonLd} />
+        <ScrollToTop />
         {children}
       </body>
     </html>

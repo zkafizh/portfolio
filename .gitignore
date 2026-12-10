@@ -12,3 +12,6 @@ out/
 
 # Local owner deliverables (editable CV source); never publish automatically
 local-deliverables/
+
+.vercel
+.env*
