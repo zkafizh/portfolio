@@ -59,6 +59,10 @@ export const metadata: Metadata = {
   icons: {
     icon: "/icon.svg",
   },
+  robots:
+    process.env.VERCEL_ENV === "production"
+      ? undefined
+      : { index: false, follow: false },
 };
 
 const personJsonLd = {

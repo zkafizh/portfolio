@@ -1,9 +1,11 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/content/projects";
+import { isProductionDeployment } from "./robots";
 
 const SITE_URL = "https://zkafizh-portfolio.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  if (!isProductionDeployment()) return [];
   const staticRoutes = [
     "",
     "/projects",
