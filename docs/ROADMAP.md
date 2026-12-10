@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, 2.1, 3, 4, 5A, 5B, and 5C are complete on branch `portfolio-v2`. Phases 5D and 6 require owner approval.
+Phases 1, 2, 2.1, 3, 4, 5A, 5B, 5C, and 5D are complete on branch `portfolio-v2`. Phases 5D and 6 require owner approval.
 
 ## Phase summary
 
@@ -22,7 +22,7 @@ Phases 1, 2, 2.1, 3, 4, 5A, 5B, and 5C are complete on branch `portfolio-v2`. Ph
 | 5A — CV and resume | Typed resume source, `/resume`, gated one-page PDF + DOCX | **Met:** 1-page ATS PDF; privacy reviewed; axe 0 | `feat: add professional resume and downloadable CV` |
 | 5B — SEO/OG | Metadata, OG images, sitemap, robots, JSON-LD | **Met:** sitemap/robots/OG 200; Person+CreativeWork JSON-LD; env-gated indexing | `feat: add SEO metadata, Open Graph, sitemap and structured data` |
 | 5C — Visual polish | Typed hierarchy, spacing, mobile polish, preflight | **Met:** preflight commit; baseline/final captures; Lighthouse P99–100 A100 BP100 local (SEO gated by env) | `style: refine portfolio visual hierarchy and responsive interactions` |
-| 5D — Media showcase | Authentic project media improvements | Pending approval | — |
+| 5D — Media showcase | Authentic project media improvements | **Met:** posters/videos/diagram from verified sources; Lighthouse P100 CLS0 | `feat: enhance portfolio with authentic project media and showcases` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
 | 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |
 

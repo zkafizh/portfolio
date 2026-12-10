@@ -122,6 +122,14 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
         aspect: "1200 / 666",
         caption: "Winner receipt · automated Studio client",
       },
+      {
+        src: "/images/survive-barcode.webp",
+        alt: "Aisle Nine checkout floor during a Barcode Sweep, with a closed lane and a SAFE OPEN lane marked",
+        width: 1362,
+        height: 756,
+        aspect: "16 / 9",
+        caption: "Barcode Sweep · isolated Studio test",
+      },
     ],
   },
 
@@ -222,6 +230,16 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
       "The demo audio is a synthesised pad, not a licensed song.",
     ],
     gallery: [
+      {
+        kind: "video",
+        src: "/media/cinematic-preview.mp4",
+        poster: "/images/cinematic-poster.webp",
+        alt: "Cinematic Code Lyrics 16-second preview: lyrics typed as code in a moving editor camera (muted)",
+        width: 540,
+        height: 960,
+        aspect: "9 / 16",
+        caption: "16s preview · muted · rendered from repository",
+      },
       {
         src: "/images/case-studies/cinematic-frame.webp",
         alt: "Later frame from the Cinematic Code Lyrics preview showing typed code and the mint caret",
@@ -325,6 +343,16 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
       "Only Windows 11, Node 26, Remotion 4.0.548, FFmpeg 9.1, and Python 3.12 were exercised.",
     ],
     gallery: [
+      {
+        kind: "video",
+        src: "/media/motion-hello-reel.mp4",
+        poster: "/images/motion-poster.webp",
+        alt: "Motion Graphics Agent Skill hello-reel demo: full-canvas vertical motion graphics (muted)",
+        width: 540,
+        height: 960,
+        aspect: "9 / 16",
+        caption: "hello-reel demo · muted · rendered from repository",
+      },
       {
         src: "/images/case-studies/motion-before-after.webp",
         alt: "Before-and-after comparison between the v3 dashboard composition and the approved full-canvas film",
@@ -471,6 +499,22 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
         height: 750,
         aspect: "8 / 5",
         caption: "Process Orders · printing queue",
+      },
+      {
+        src: "/images/case-studies/ppm-admin.webp",
+        alt: "Admin dashboard with customers, orders, payments to verify, revenue, and order-status tables using demo data",
+        width: 1440,
+        height: 900,
+        aspect: "8 / 5",
+        caption: "Admin Dashboard · demo data",
+      },
+      {
+        src: "/images/case-studies/ppm-mobile.webp",
+        alt: "Responsive mobile view of the Printing Service System in a phone-width layout",
+        width: 430,
+        height: 900,
+        aspect: "430 / 900",
+        caption: "Responsive mobile layout",
       },
     ],
   },
@@ -686,6 +730,16 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
         body: [
           "Private configs, credentials, raw logs, and recovery data stay outside the shared vault. Changes are scoped, backups are verified, and session handovers require review.",
         ],
+      },
+    ],
+    gallery: [
+      {
+        src: "/images/ai-workspace-architecture.svg",
+        alt: "Architecture diagram linking OMP and DSH through shared skills, MCP servers, memory index, and session bridge",
+        width: 1200,
+        height: 675,
+        aspect: "16 / 9",
+        caption: "Workspace architecture · diagram (not a screenshot)",
       },
     ],
   },

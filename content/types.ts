@@ -25,7 +25,8 @@ export interface ProjectLink {
   kind: ProjectLinkKind;
 }
 
-export interface ProjectMedia {
+export type ProjectImageMedia = {
+  kind?: "image";
   src: string;
   alt: string;
   width: number;
@@ -33,8 +34,20 @@ export interface ProjectMedia {
   aspect: string;
   objectPosition?: string;
   caption?: string;
-}
+};
 
+export type ProjectVideoMedia = {
+  kind: "video";
+  src: string;
+  poster: string;
+  alt: string;
+  width: number;
+  height: number;
+  aspect: string;
+  caption?: string;
+};
+
+export type ProjectMedia = ProjectImageMedia | ProjectVideoMedia;
 export interface CaseStudySection {
   title: string;
   body: string[];

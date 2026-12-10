@@ -36,7 +36,7 @@ export async function generateMetadata({
       title: `${project.title} — Azka Hafizh`,
       description: caseStudy.lede,
       url: `/projects/${project.slug}`,
-      images: project.media
+      images: project.media && !("poster" in project.media)
         ? [
             {
               url: project.media.src,
@@ -48,10 +48,10 @@ export async function generateMetadata({
         : undefined,
     },
     twitter: {
-      card: project.media ? "summary_large_image" : "summary",
+      card: project.media && !("poster" in project.media) ? "summary_large_image" : "summary",
       title: `${project.title} — Azka Hafizh`,
       description: caseStudy.lede,
-      images: project.media ? [project.media.src] : undefined,
+      images: project.media && !("poster" in project.media) ? [project.media.src] : undefined,
     },
   };
 }
@@ -97,7 +97,7 @@ export default async function ProjectPage({ params }: ProjectRouteProps) {
     description: caseStudy.lede,
     url: `https://zkafizh-portfolio.vercel.app/projects/${project.slug}`,
     author: { "@type": "Person", name: "Muhammad Azka Hafizh" },
-    ...(project.media
+    ...(project.media && !("poster" in project.media)
       ? { image: `https://zkafizh-portfolio.vercel.app${project.media.src}` }
       : {}),
   };

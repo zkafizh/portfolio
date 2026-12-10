@@ -244,7 +244,7 @@ export function ProjectExplorer({ projects }: { projects: readonly Project[] }) 
                         </div>
                       </div>
 
-                      {project.media ? (
+                      {project.media && !("poster" in project.media) ? (
                         <figure className="md:col-span-5 lg:col-span-4 md:order-last">
                           <div
                             className="project-media relative overflow-hidden border border-line bg-surface"

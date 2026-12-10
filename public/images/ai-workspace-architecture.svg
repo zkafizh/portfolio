@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Workspace architecture</title>
+  <desc id="desc">Diagram: OMP and DSH share skills, MCP servers, memory index, and session bridge through a shared workspace.</desc>
+  <rect width="1200" height="675" fill="#0a0b0c"/>
+  <rect x="430" y="36" width="340" height="86" fill="#121316" stroke="#f26b3a" stroke-width="2"/>
+  <text x="600" y="74" fill="#f2efe7" font-family="Georgia, serif" font-size="30" text-anchor="middle">Shared Agent Workspace</text>
+  <text x="600" y="102" fill="#a7a39a" font-family="monospace" font-size="15" text-anchor="middle">s sanitized public view</text>
+  <rect x="70" y="190" width="240" height="92" fill="#121316" stroke="#3a3d43"/>
+  <text x="190" y="228" fill="#f2efe7" font-family="Georgia, serif" font-size="24" text-anchor="middle">OMP</text>
+  <text x="190" y="256" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">agent runtime</text>
+  <rect x="890" y="190" width="240" height="92" fill="#121316" stroke="#3a3d43"/>
+  <text x="1010" y="228" fill="#f2efe7" font-family="Georgia, serif" font-size="24" text-anchor="middle">DSH / DSH Clean</text>
+  <text x="1010" y="256" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">agent runtime</text>
+  <path d="M190 282 L520 122" stroke="#f26b3a" stroke-width="2"/>
+  <path d="M1010 282 L680 122" stroke="#f26b3a" stroke-width="2"/>
+  <rect x="60" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="180" y="398" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Shared Skills</text>
+  <text x="180" y="426" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">manifest-tracked</text>
+  <rect x="330" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="450" y="398" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">MCP Servers</text>
+  <text x="450" y="426" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">Context7 · Blender · others</text>
+  <rect x="600" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="720" y="398" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Memory Index</text>
+  <text x="720" y="426" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">Obsidian vault</text>
+  <rect x="870" y="360" width="240" height="110" fill="#121316" stroke="#3a3d43"/>
+  <text x="990" y="398" fill="#f2efe7" font-family="Georgia, serif" font-size="22" text-anchor="middle">Session Bridge</text>
+  <text x="990" y="426" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">reviewed checkpoints</text>
+  <path d="M480 282 L480 360" stroke="#a7a39a" stroke-width="2"/>
+  <path d="M540 282 L520 360" stroke="#a7a39a" stroke-width="2"/>
+  <path d="M660 282 L680 360" stroke="#a7a39a" stroke-width="2"/>
+  <path d="M720 282 L760 360" stroke="#a7a39a" stroke-width="2"/>
+  <rect x="360" y="530" width="480" height="76" fill="#121316" stroke="#3a3d43"/>
+  <text x="600" y="562" fill="#f2efe7" font-family="Georgia, serif" font-size="20" text-anchor="middle">Backup &amp; Recovery</text>
+  <text x="600" y="588" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">documented restore procedures</text>
+  <path d="M600 470 L600 530" stroke="#a7a39a" stroke-width="2"/>
+  <text x="600" y="648" fill="#8a877f" font-family="monospace" font-size="13" text-anchor="middle">Diagram based on verified workspace manifests · no private paths or credentials shown</text>
+</svg>
