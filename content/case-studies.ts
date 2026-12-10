@@ -618,6 +618,22 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
     ],
     gallery: [
       {
+        src: "/images/case-studies/canteen-menu.webp",
+        alt: "Canteen menu grid with food items, prices in Rupiah, and category chips (Rice, Noodle, Snack, Drink)",
+        width: 720,
+        height: 1600,
+        aspect: "9 / 20",
+        caption: "Menu browsing · Android build",
+      },
+      {
+        src: "/images/case-studies/canteen-detail.webp",
+        alt: "Food detail screen in the Campus Canteen Android app",
+        width: 720,
+        height: 1600,
+        aspect: "9 / 20",
+        caption: "Item detail · Android build",
+      },
+      {
         src: "/images/case-studies/canteen-cart.webp",
         alt: "Canteen cart screen with quantity controls and order total",
         width: 720,

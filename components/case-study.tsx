@@ -116,6 +116,14 @@ export function CaseStudy({
                     No public link
                   </p>
                 ) : null}
+                {caseStudy.gallery?.length ? (
+                  <a
+                    href="#case-evidence"
+                    className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-accent transition-colors duration-200 hover:border-accent active:translate-y-px"
+                  >
+                    View gallery
+                  </a>
+                ) : null}
               </div>
             </div>
 

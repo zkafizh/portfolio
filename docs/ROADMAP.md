@@ -1,6 +1,6 @@
 # Roadmap — Portfolio V2
 
-Phases 1, 2, 2.1, 3, 4, 5A, 5B, 5C, and 5D are complete on branch `portfolio-v2`. Phases 5D and 6 require owner approval.
+Phases 1, 2, 2.1, 3, 4, 5A, 5B, 5C, 5D, and 6A are complete (release candidate) on branch `portfolio-v2`. Phases 5D and 6 require owner approval.
 
 ## Phase summary
 
@@ -24,7 +24,8 @@ Phases 1, 2, 2.1, 3, 4, 5A, 5B, 5C, and 5D are complete on branch `portfolio-v2`
 | 5C — Visual polish | Typed hierarchy, spacing, mobile polish, preflight | **Met:** preflight commit; baseline/final captures; Lighthouse P99–100 A100 BP100 local (SEO gated by env) | `style: refine portfolio visual hierarchy and responsive interactions` |
 | 5D — Media showcase | Authentic project media improvements | **Met:** posters/videos/diagram from verified sources; Lighthouse P100 CLS0 | `feat: enhance portfolio with authentic project media and showcases` |
 | 5 — Polish | Motion, responsive refinement, accessibility, performance, OG images | Lighthouse ≥ 95 all categories mobile/desktop; axe 0 serious/critical; reduced-motion pass | `polish: refine motion, accessibility, and performance` |
-| 6 — Release prep | Tests, SEO, docs, link check, production build, preview deployment | `next build` clean; Playwright smoke; sitemap/robots/OG verified; owner approval | `chore: prepare v2 for release` |
+| 6A — Release candidate | Final audit, corrections, evidence pack | **Met:** build/lint/typecheck pass; axe 0; Lighthouse P100; blockers none | `chore: finalize portfolio v2 release candidate` |
+| 6B/6C — Deploy | Vercel preview + approved production promotion | Pending owner approval (planning complete) | — |
 
 No phase may deploy to production. Vercel previews are allowed only after Phase 6 approval. `main` remains production throughout.
 
