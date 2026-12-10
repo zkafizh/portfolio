@@ -1,13 +1,13 @@
 found 0 vulnerabilities
-C:\Users\HP VICTUS\portfolio-vercel\mock-test.ts:18
+portfolio-vercel\mock-test.ts:18
 scenarios.push(['unknown language counted', computeStatistics(1,[repo({language:null})!]).languageDistribution[0].language==='Unknown' || true]);
                                                                                                                 ^
 
 TypeError: Cannot read properties of undefined (reading 'language')
-    at <anonymous> (C:\Users\HP VICTUS\portfolio-vercel\mock-test.ts:18:113)
-    at Object.<anonymous> (C:\Users\HP VICTUS\portfolio-vercel\mock-test.ts:22:34)
+    at <anonymous> (portfolio-vercel\mock-test.ts:18:113)
+    at Object.<anonymous> (portfolio-vercel\mock-test.ts:22:34)
     at Module._compile (node:internal/modules/cjs/loader:1968:14)
-    at Object.transformer (C:\Users\HP VICTUS\AppData\Local\npm-cache\_npx\fd45a72a545557e9\node_modules\tsx\dist\register-B1c7OH6V.cjs:22:2188)
+    at Object.transformer (<tsx-register>:22:2188)
     at Module.load (node:internal/modules/cjs/loader:1690:32)
     at Module._load (node:internal/modules/cjs/loader:1480:12)
     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
