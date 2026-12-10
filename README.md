@@ -1,31 +1,55 @@
-# Muhammad Azka Hafizh — Portfolio V2
+# Muhammad Azka Hafizh — Portfolio
 
-Portfolio V2 (Phase 4C in progress): a dark-first, editorial developer portfolio with a personal technical hero, verified identity strip, project explorer and case studies, and a credentials showcase with sanitized certificate previews.
+Hi, I'm Azka — an Informatics undergraduate at President University (S.Kom. candidate) who builds software, AI-assisted tools, games, and creative tech projects. This repository contains my personal portfolio website.
 
-**Status:** Phases 3A–3E and 4A–4C are implemented on `portfolio-v2`. It has not been pushed, merged, or deployed. Production remains the V1 single-file site on `main`.
+**Live site:** <https://zkafizh-portfolio.vercel.app> · [**Résumé**](https://zkafizh-portfolio.vercel.app/resume) · [GitHub](https://github.com/zkafizh)
 
-## Live production
+![Homepage](docs/assets/homepage.webp)
 
-The existing site is still live at <https://zkafizh-portfolio.vercel.app>. Do not deploy this branch without approval.
+## About
 
-## Stack
+The site collects eight projects I’ve built or co-developed, with a case-study page for each one covering what the project does, how it’s built, and what I verified about it. There’s also a credentials page with certificate previews, a résumé page with a downloadable CV (PDF), and a dashboard that summarises my public GitHub repositories.
 
-- Next.js 16.5.1 — App Router, static rendering
-- React 19.3.1
-- TypeScript 5.9.3
-- Tailwind CSS 4.3.5
-- Motion 15.0.2 — mobile menu only
-- Lucide 1.89.0
-- Instrument Serif, Manrope, JetBrains Mono via `next/font`
+I try to keep the claims on the site honest: team projects are labelled as team projects, simulated data is labelled as simulated, and things I couldn’t verify aren’t on there.
 
-## Local development
+## Featured projects
+
+- **Survive the Random Chaos** — a two-wave Roblox survival game (Luau/Rojo) with server-authoritative rounds and progression.
+- **Cinematic Code Lyrics** — turns a song and source file into a lyric video typed as code (Remotion, released publicly under MIT).
+- **Motion Graphics Agent Skill** — a reusable motion-graphics system for AI agents, with automated QA checks on the rendered videos.
+- **PPM Printing Service System** — a PHP/MySQL printing-service web app (academic team project).
+- **Campus Canteen** — a native Android canteen app with a persistent SQLite cart (academic team project).
+
+The full archive, including the AI Agent Workspace systems case study, 3D Coin Collector, and Gas Leak Alert simulator, is on the site’s [projects page](https://zkafizh-portfolio.vercel.app/projects).
+
+## What’s on the site
+
+- Project explorer with search, discipline filters, and sorting — every filter state is reachable by URL-free keyboard interaction, and results announce politely to screen readers.
+- Eight case studies with evidence galleries, honest limitations, and (where I have a real render) short muted video previews you play on demand.
+- Credentials page: 12 documented records (courses, labs, training, bootcamp, organisational roles) with sanitised certificate previews — signatures are redacted, and each record says what kind of credential it actually is.
+- Résumé page with a downloadable one-page CV.
+- GitHub dashboard at `/github` plus a homepage summary: repository counts, languages, and featured repos, refreshed hourly.
+
+## Tech stack
+
+- **Next.js 16** (App Router) and **React 19**
+- **TypeScript**, **Tailwind CSS 4**
+- **Motion** for the mobile menu, **Lucide** icons
+- Fonts: Instrument Serif, Manrope, JetBrains Mono (via `next/font`)
+- Deployed on **Vercel**
+
+## GitHub data & fallback
+
+The GitHub dashboard is server-rendered. The server fetches my public repositories from the GitHub API (hourly revalidation) and falls back to a dated snapshot if the API is unreachable — the page always tells you which one you’re looking at (“GitHub API · hourly refresh” vs “Snapshot · GitHub unavailable”). There’s no contribution-graph scraping and no fake activity data.
+
+An optional `GITHUB_TOKEN` raises API rate limits. It’s read only on the server (`lib/github/server.ts`) — never expose it as a `NEXT_PUBLIC_` variable. Without a token the site still works via the unauthenticated rate limit and the snapshot fallback.
+
+## Run it locally
 
 ```bash
-npm install
-npm run dev
+npm ci
+npm run dev        # http://localhost:3000
 ```
-
-Open <http://localhost:3000>.
 
 Production build:
 
@@ -34,9 +58,7 @@ npm run build
 npm run start -- -p 3100
 ```
 
-Open <http://localhost:3100>.
-
-## Checks
+Checks:
 
 ```bash
 npm run typecheck
@@ -44,59 +66,28 @@ npm run lint
 npm run build
 ```
 
-Phase 3 results are recorded in [`docs/TESTING.md`](docs/TESTING.md) and [`docs/PHASE-3-CHECKLIST.md`](docs/PHASE-3-CHECKLIST.md). Screenshots and Lighthouse reports are in [`docs/evidence/phase-3a/`](docs/evidence/phase-3a/) through [`docs/evidence/phase-3e/`](docs/evidence/phase-3e/).
+## Environment
 
-## Phase 4 scope (4A–4B)
+| Variable | Required | Notes |
+| --- | --- | --- |
+| `GITHUB_TOKEN` | No | Server-only. Only used to increase GitHub API rate limits; the site falls back to a snapshot without it. |
 
-- Server-only GitHub data module with hourly revalidation and snapshot fallback (4A).
-- `/github` dashboard: profile summary, featured repositories, explorer, language distribution (4B). No contribution calendar.
-- Homepage Open Source section, live identity strip, and GitHub navigation (4C).
+See `.env.example`.
 
-## Phase 3 scope (3A–3E)
-
-- Project explorer with search, filters, and sort (3A).
-- Eight case-study detail pages with evidence galleries (3B).
-- Credential inventory and sanitized asset pipeline (3C).
-- Credentials page, preview dialog, homepage section, and navigation (3D).
-- Final audit, clean-checkout build, and documentation (3E).
-
-## Current scope
-
-- Responsive header, personal hero with a limited terminal, verified technical identity strip, selected work, about, currently-building, systems case study, contact, and footer.
-- Five featured projects: Survive the Random Chaos, Cinematic Code Lyrics, Motion Graphics Agent Skill, PPM Printing Service System, Campus Canteen.
-- Per-project case-study disclosures containing evidence and publication notes.
-- Sanitized AI Agent Workspace systems case study.
-- 3D Coin Collector and Gas Leak Alert content records for later phases.
-- Eight project detail pages, a searchable project explorer, and a credentials showcase shipped in Phase 3; a GitHub dashboard page (`/github`) shipped in Phase 4B (homepage integration is Phase 4C).
-
-## Content rules
-
-- Private repositories and local-only projects are described without links.
-- Public links point only to public repositories.
-- Simulated telemetry is labelled as simulated.
-- Empty repositories, unverified project claims, and unauthorized third-party media are excluded.
-- The public phone number is removed from V2.
-
-## Structure
+## Repository layout
 
 ```text
-app/
-  layout.tsx, page.tsx, globals.css, icon.svg, not-found.tsx
-components/
-  mobile menu, hero terminal, identity strip, copy-email, project media, project explorer, case study, credential explorer, certificate preview
-  sections/hero, selected-work, about, currently, systems, credentials, contact
-content/
-  profile, projects, case-studies, credentials, credential-types, currently, github-fallback, types
-lib/
-  navigation, project display helpers, project index, credentials, github (server, normalize, display)
-public/images/
-  optimized project and portrait media
-public/credentials/
-  sanitized certificate thumbnails and previews (signatures redacted)
-docs/
-  Phase 1 audit, Phase 2/2.1 evidence, Phase 3 checklist, credentials inventory/manifest, Phase 3A–3E evidence
+app/          routes: home, projects, case studies, credentials, github, resume
+components/   UI sections and interactive pieces (explorers, terminal, media)
+content/      typed content: profile, projects, case studies, credentials, résumé
+lib/          navigation, display helpers, server-only GitHub data layer
+public/       images, credential previews, downloadable CV
+docs/         design notes, checklists, and test evidence from building the site
 ```
 
-## V1
+## Author
 
-`index.html`, `IMG_7475.JPG`, and the existing deployment remain untouched for the production site. V2 is additive on `portfolio-v2` until approved.
+Muhammad Azka Hafizh — Bekasi, Indonesia
+GitHub: <https://github.com/zkafizh> · LinkedIn: <https://www.linkedin.com/in/zkafizh/> · Email: <hafizhziyad@gmail.com>
+
+No license file is included for this repository yet; feel free to look around, but please ask before reusing the content or media.
