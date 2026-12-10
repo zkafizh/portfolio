@@ -37,8 +37,8 @@ export const profile = {
       items: ["Remotion", "FFmpeg", "Roblox Studio", "Rojo", "Blender", "UPBGE"],
     },
     {
-      label: "Tooling",
-      items: ["Git", "Vercel", "XAMPP", "MCP", "OMP / DSH"],
+      label: "Version control & AI tooling",
+      items: ["Git & GitHub", "Vercel", "XAMPP", "OMP", "DSH", "MCP"],
     },
   ] satisfies SkillGroup[],
   education: [
@@ -72,7 +72,7 @@ export const profile = {
       period: "2026",
       location: "President University",
       detail:
-        "Sponsorship work for the Muharram Fest 2026 event organized by Zahirul Ma'ala.",
+        "Supported sponsorship outreach for the Muharram Fest 2026 event organized by Zahirul Ma'ala.",
     },
     {
       organization: "Insightful Journey",

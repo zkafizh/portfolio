@@ -35,9 +35,9 @@ const projectBullets: Record<string, string> = {
   "motion-graphics-agent-skill":
     "Created a reusable motion-graphics system for producing full-canvas vertical videos with AI agents. Defined the timeline contract and Remotion components, with automated QA checks (coverage, loudness, black-frame) and a rendered demo.",
   "ppm-printing-service":
-    "Built a local printing-service web app: customers upload files, order, and track jobs; admins manage services, payments, and the print queue. PHP/MySQL modules with CSRF and role checks; 47 functional + 19 guardrail checks passed.",
+    "Co-developed a local printing-service web app: customers upload files, order, and track jobs; admins manage services, payments, and the print queue. PHP/MySQL modules with CSRF and role checks; 47 functional + 19 guardrail checks passed.",
   "campus-canteen":
-    "Built a native Android canteen app with browsing, cart, checkout, and order history on SQLite. Added per-user carts, transactional checkout, and a PBKDF2 password migration; unit and emulator tests pass.",
+    "Co-developed a native Android canteen app with browsing, cart, checkout, and order history on SQLite. Added per-user carts, transactional checkout, and a PBKDF2 password migration; unit and emulator tests pass.",
   "ai-agent-workspace":
     "Design and maintain a shared agent workspace (49 tracked skills, 4 MCP servers, memory index, session bridge) with documented privacy boundaries.",
   "gas-leak-alert":
@@ -103,7 +103,7 @@ export const resume = {
   experience: profile.experience,
   projects: resumeProjects,
   credentials: resumeCredentials,
-  /** Publication gate: keep false until the owner approves public PDF downloads. */
-  pdfPublished: false,
+  /** Publication gate: enabled after owner approval of the Public CV (Phase 5A final). */
+  pdfPublished: true,
   pdfFileName: "Muhammad-Azka-Hafizh-CV-Public.pdf",
 } as const;
