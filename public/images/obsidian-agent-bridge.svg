@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Obsidian Agent Bridge architecture</title>
+  <desc id="desc">Diagram: two AI agents connect through reviewed checkpoint handovers to a shared Obsidian Markdown vault containing the memory index, session bridge, skill index, and MCP registry. Installer, backup, and validator tools operate on the vault through a single shared lock. Native agent sessions stay private.</desc>
+  <rect width="1200" height="675" fill="#0a0b0c"/>
+
+  <rect x="410" y="28" width="380" height="84" fill="#121316" stroke="#f26b3a" stroke-width="2"/>
+  <text x="600" y="62" fill="#f2efe7" font-family="Georgia, serif" font-size="27" text-anchor="middle">Obsidian Agent Bridge</text>
+  <text x="600" y="90" fill="#a7a39a" font-family="monospace" font-size="14" text-anchor="middle">local-first · reviewed handover · MIT</text>
+
+  <rect x="60" y="168" width="230" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="175" y="204" fill="#f2efe7" font-family="Georgia, serif" font-size="23" text-anchor="middle">Agent A</text>
+  <text x="175" y="230" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">native session stays private</text>
+
+  <rect x="60" y="316" width="230" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="175" y="352" fill="#f2efe7" font-family="Georgia, serif" font-size="23" text-anchor="middle">Agent B</text>
+  <text x="175" y="378" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">native session stays private</text>
+
+  <rect x="352" y="150" width="496" height="392" fill="#0f1013" stroke="#f26b3a" stroke-width="2"/>
+  <text x="600" y="184" fill="#f2efe7" font-family="Georgia, serif" font-size="24" text-anchor="middle">Shared vault · Obsidian Markdown</text>
+
+  <rect x="378" y="210" width="212" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="484" y="246" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Memory index</text>
+  <text x="484" y="272" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">read one note at a time</text>
+
+  <rect x="610" y="210" width="212" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="716" y="246" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Session bridge</text>
+  <text x="716" y="272" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">reviewed checkpoints</text>
+
+  <rect x="378" y="330" width="212" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="484" y="366" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Skill index</text>
+  <text x="484" y="392" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">bodies load on demand</text>
+
+  <rect x="610" y="330" width="212" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="716" y="366" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">MCP registry</text>
+  <text x="716" y="392" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">credential-free templates</text>
+
+  <text x="600" y="474" fill="#8a877f" font-family="monospace" font-size="13" text-anchor="middle">journaled install · sha-256 backups · one shared operation lock</text>
+  <text x="600" y="504" fill="#8a877f" font-family="monospace" font-size="13" text-anchor="middle">nothing runs in the background</text>
+
+  <rect x="910" y="168" width="230" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="1025" y="204" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Installer</text>
+  <text x="1025" y="230" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">plan → apply → verify</text>
+
+  <rect x="910" y="316" width="230" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="1025" y="352" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Backup / restore</text>
+  <text x="1025" y="378" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">isolated staging</text>
+
+  <rect x="910" y="464" width="230" height="96" fill="#121316" stroke="#3a3d43"/>
+  <text x="1025" y="500" fill="#f2efe7" font-family="Georgia, serif" font-size="21" text-anchor="middle">Validator</text>
+  <text x="1025" y="526" fill="#a7a39a" font-family="monospace" font-size="13" text-anchor="middle">ok: true</text>
+
+  <path d="M290 216 L352 250" stroke="#f26b3a" stroke-width="2" fill="none"/>
+  <path d="M290 364 L352 330" stroke="#f26b3a" stroke-width="2" fill="none"/>
+  <text x="300" y="242" fill="#f26b3a" font-family="monospace" font-size="12">checkpoint</text>
+
+  <path d="M848 240 L910 216" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <path d="M848 340 L910 364" stroke="#a7a39a" stroke-width="2" fill="none"/>
+  <path d="M848 470 L910 512" stroke="#a7a39a" stroke-width="2" fill="none"/>
+
+  <path d="M175 412 L175 560 L600 560" stroke="#3a3d43" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+  <text x="380" y="584" fill="#8a877f" font-family="monospace" font-size="12">cross-agent handoff stays explicit and human-reviewed</text>
+</svg>

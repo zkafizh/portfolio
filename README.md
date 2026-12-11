@@ -8,24 +8,25 @@ Hi, I'm Azka — an Informatics undergraduate at President University (S.Kom. ca
 
 ## About
 
-The site collects eight projects I’ve built or co-developed, with a case-study page for each one covering what the project does, how it’s built, and what I verified about it. There’s also a credentials page with certificate previews, a résumé page with a downloadable CV (PDF), and a dashboard that summarises my public GitHub repositories.
+The site collects nine projects I’ve built or co-developed, with a case-study page for each one covering what the project does, how it’s built, and what I verified about it. There’s also a credentials page with certificate previews, a résumé page with a downloadable CV (PDF), and a dashboard that summarises my public GitHub repositories.
 
 I try to keep the claims on the site honest: team projects are labelled as team projects, simulated data is labelled as simulated, and things I couldn’t verify aren’t on there.
 
 ## Featured projects
 
+- **Obsidian Agent Bridge** — an open-source, Windows-first toolkit that lets AI coding agents share project memory, skills, and reviewed session checkpoints through an Obsidian workspace (MIT, v0.1.0).
 - **Survive the Random Chaos** — a two-wave Roblox survival game (Luau/Rojo) with server-authoritative rounds and progression.
 - **Cinematic Code Lyrics** — turns a song and source file into a lyric video typed as code (Remotion, released publicly under MIT).
 - **Motion Graphics Agent Skill** — a reusable motion-graphics system for AI agents, with automated QA checks on the rendered videos.
 - **PPM Printing Service System** — a PHP/MySQL printing-service web app (academic team project).
 - **Campus Canteen** — a native Android canteen app with a persistent SQLite cart (academic team project).
 
-The full archive, including the AI Agent Workspace systems case study, 3D Coin Collector, and Gas Leak Alert simulator, is on the site’s [projects page](https://zkafizh-portfolio.vercel.app/projects).
+The full archive, including the AI Agent Workspace case study (the origin of Obsidian Agent Bridge), 3D Coin Collector, and Gas Leak Alert simulator, is on the site’s [projects page](https://zkafizh-portfolio.vercel.app/projects).
 
 ## What’s on the site
 
 - Project explorer with search, discipline filters, and sorting — every filter state is reachable by URL-free keyboard interaction, and results announce politely to screen readers.
-- Eight case studies with evidence galleries, honest limitations, and (where I have a real render) short muted video previews you play on demand.
+- Nine case studies with evidence galleries, honest limitations, and (where I have a real render) short muted video previews you play on demand.
 - Credentials page: 12 documented records (courses, labs, training, bootcamp, organisational roles) with sanitised certificate previews — signatures are redacted, and each record says what kind of credential it actually is.
 - Résumé page with a downloadable one-page CV.
 - GitHub dashboard at `/github` plus a homepage summary: repository counts, languages, and featured repos, refreshed hourly.

@@ -11,6 +11,7 @@ export type RepoSort = "recent" | "stars" | "name";
 export const FEATURED_REPOSITORY_NAMES: Record<string, true> = {
   "cinematic-code-lyrics": true,
   "motion-graphics-agent-skill": true,
+  "obsidian-agent-bridge": true,
 };
 
 const caseStudyByRepo: Record<string, string> = Object.fromEntries(

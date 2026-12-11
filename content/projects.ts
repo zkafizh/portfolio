@@ -2,6 +2,43 @@ import type { Project } from "./types";
 
 export const projects = [
   {
+    slug: "obsidian-agent-bridge",
+    title: "Obsidian Agent Bridge",
+    summary:
+      "A Windows-first, local-first toolkit that lets AI coding agents share project memory, reusable skills, and reviewed session checkpoints through an Obsidian workspace.",
+    year: "2026",
+    status: "released",
+    visibility: "public",
+    role: "Design, implementation, and security review",
+    attribution: "Solo build",
+    categories: ["ai", "systems"],
+    stack: ["Python", "PowerShell", "Markdown", "Obsidian", "GitHub Actions"],
+    media: {
+      src: "/images/obsidian-agent-bridge.svg",
+      alt: "Architecture diagram: two AI agents connect through reviewed checkpoints to a shared Obsidian vault holding the memory index, skill index, and MCP registry, with installer, backup, and validator tools alongside",
+      width: 1200,
+      height: 675,
+      aspect: "16 / 9",
+      caption: "Shared vault and reviewed checkpoint handover",
+    },
+    links: [
+      {
+        label: "Repository",
+        href: "https://github.com/zkafizh/obsidian-agent-bridge",
+        kind: "repository",
+      },
+    ],
+    evidence: [
+      "101-test suite with an exact test-inventory guard (99 passed, 2 host-capability skips locally)",
+      "Five GitHub Actions jobs green on Windows: Python 3.10, 3.12, 3.13 and PowerShell 5.1, 7",
+      "Transactional install, rollback, and recovery with one shared operation lock",
+      "Filesystem containment for journals, manifests, and snapshots",
+    ],
+    note: "Open source, MIT licensed. Checkpoint handovers are reviewed and explicit — not automatic session synchronization.",
+    featured: true,
+    order: 1,
+  },
+  {
     slug: "survive-the-random-chaos",
     title: "Survive the Random Chaos",
     summary:
@@ -29,7 +66,7 @@ export const projects = [
     ],
     note: "Private staging build. No public link or gameplay video is published.",
     featured: true,
-    order: 1,
+    order: 2,
   },
   {
     slug: "cinematic-code-lyrics",
@@ -65,7 +102,7 @@ export const projects = [
     ],
     note: "Open source. The preview uses original sample text and a synthesised audio bed.",
     featured: true,
-    order: 2,
+    order: 3,
   },
   {
     slug: "motion-graphics-agent-skill",
@@ -101,7 +138,7 @@ export const projects = [
     ],
     note: "Open source. Reference-film audio and third-party assets are not redistributed.",
     featured: true,
-    order: 3,
+    order: 4,
   },
   {
     slug: "ppm-printing-service",
@@ -131,7 +168,7 @@ export const projects = [
     ],
     note: "Local course build. No public demo or repository is published.",
     featured: true,
-    order: 4,
+    order: 5,
   },
   {
     slug: "campus-canteen",
@@ -162,13 +199,13 @@ export const projects = [
     ],
     note: "Private course repository. Screens and a debug APK are kept locally.",
     featured: true,
-    order: 5,
+    order: 6,
   },
   {
     slug: "ai-agent-workspace",
     title: "AI Agent Workspace",
     summary:
-      "A sanitized view of the shared workspace that keeps agent skills, MCP tools, memory, and recovery procedures inspectable.",
+      "The personal multi-agent workspace that became Obsidian Agent Bridge — shared skills, MCP tools, memory, and session handover in one sanitized view.",
     year: "2026",
     status: "active",
     visibility: "private",
@@ -192,7 +229,7 @@ export const projects = [
     ],
     note: "Sanitized systems case study. Private paths, credentials, and transcripts are excluded.",
     featured: false,
-    order: 6,
+    order: 7,
   },
   {
     slug: "coin-collector",
@@ -222,7 +259,7 @@ export const projects = [
     ],
     note: "Local course build. No public repository, executable, or store listing is published.",
     featured: false,
-    order: 7,
+    order: 8,
   },
   {
     slug: "gas-leak-alert",
@@ -244,7 +281,7 @@ export const projects = [
     ],
     note: "Simulated sensor data. Not a hardware-verified system.",
     featured: false,
-    order: 8,
+    order: 9,
   },
 ] satisfies Project[];
 

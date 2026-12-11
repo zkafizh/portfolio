@@ -1,6 +1,115 @@
 import type { ProjectCaseStudy } from "./types";
 
 export const caseStudies: Record<string, ProjectCaseStudy> = {
+  "obsidian-agent-bridge": {
+    lede:
+      "A portable, open-source toolkit that gives AI coding agents one shared Markdown workspace with reviewed checkpoints instead of copied conversation logs.",
+    objectives: [
+      "Let agents share project memory, a skill index, and MCP configuration without opening each other's native session stores.",
+      "Keep credentials, raw transcripts, and native configs out of the shared vault by construction.",
+      "Make installation, handover, and recovery explicit, reviewed, and reversible.",
+    ],
+    features: [
+      "Session Bridge with save / list / resume / export behind an explicit review gate, secret-pattern rejection, and immutable checkpoint files.",
+      "Index-first memory convention so agents read one note instead of loading the whole vault.",
+      "Generated one-line-per-skill index; skill bodies load on demand from a single canonical root.",
+      "Credential-free MCP registry templates with separate per-agent transports.",
+      "Plan-first installer (read-only preview, hash-verified backups, ownership manifest, rollback) and a transactional uninstaller.",
+      "Allowlist-driven release export with a redacting scanner so private files cannot ship by accident.",
+    ],
+    architecture: {
+      summary:
+        "Each agent keeps its own native sessions and configuration. Handover happens as reviewed checkpoint JSON through a shared Obsidian-compatible vault; ordinary commands — never background services — do the rest.",
+      steps: [
+        "Agent A (native session)",
+        "Reviewed checkpoint JSON",
+        "Shared vault (Markdown)",
+        "Agent B resumes explicitly",
+        "Installer · backup · validator",
+      ],
+      notes: [
+        "Nothing runs in the background: no hooks, daemons, watchers, or databases.",
+        "Checkpoints are untrusted input; the receiving agent confirms project and working directory before acting.",
+      ],
+    },
+    challenges: [
+      {
+        title: "Filesystem containment",
+        problem:
+          "Journals, ownership manifests, and snapshots are metadata that could name paths outside the workspace if taken at face value.",
+        resolution:
+          "Every metadata path is relative and resolved against caller-authorized roots; absolute paths, dot segments, and junctions are rejected before any write.",
+      },
+      {
+        title: "Journaled recovery",
+        problem:
+          "An interrupted replace could leave a missing or half-updated configuration file.",
+        resolution:
+          "A fsynced transaction journal plus a retained rollback copy lets the next run complete or undo the change; previews never mutate.",
+      },
+      {
+        title: "Concurrent operations",
+        problem:
+          "Install, uninstall, and backup racing each other could corrupt managed files.",
+        resolution:
+          "One canonical vault-scoped lock serializes all three, with stale-lock takeover only after an exclusive-open proof.",
+      },
+      {
+        title: "Safe publication boundary",
+        problem:
+          "Internal reports and personal data live next to release files in development.",
+        resolution:
+          "An explicit allowlist defines the release; an export tool proves the published set matches it and a scanner re-checks the result.",
+      },
+      {
+        title: "Windows short paths",
+        problem:
+          "CI runners reference temp directories through 8.3 aliases, which broke a strict path-equality check.",
+        resolution:
+          "Containment compares canonical forms on both sides while absolute-drive, traversal, and reparse checks stay enforced per component.",
+      },
+      {
+        title: "Cross-version CI",
+        problem:
+          "PowerShell 5.1 and 7, plus three Python minors, behave differently in edge cases.",
+        resolution:
+          "Five Windows CI jobs run the suite and fixtures on every push; an exact test-inventory guard fails the build if a test disappears.",
+      },
+    ],
+    testing: [
+      {
+        label: "Full suite",
+        result:
+          "101 tests collected; 99 passed with 2 host-capability skips locally (Python 3.12, Windows).",
+      },
+      {
+        label: "Remote CI",
+        result:
+          "Five Windows jobs green on the release commit: Python 3.10, 3.12, 3.13 and PowerShell 5.1, 7 — github.com/zkafizh/obsidian-agent-bridge/actions/runs/48647415169",
+      },
+      {
+        label: "Review process",
+        result:
+          "Independent AI-assisted security review with iterative remediation before release; findings tracked to closure. Not a human-led security certification.",
+      },
+    ],
+    limitations: [
+      "Windows-first: Linux and macOS are untested.",
+      "Checkpoint handovers are reviewed and explicit, not automatic native session synchronization.",
+      "Checkpoint IDs do not authenticate content; directory permissions and human review are the control.",
+      "No GUI, daemon, or Obsidian plugin — plain files and ordinary commands only.",
+    ],
+    gallery: [
+      {
+        src: "/images/obsidian-agent-bridge.svg",
+        alt: "Architecture diagram: two AI agents connect through reviewed checkpoints to a shared Obsidian vault holding the memory index, session bridge, skill index, and MCP registry, with installer, backup, and validator tools alongside",
+        width: 1200,
+        height: 675,
+        aspect: "16 / 9",
+        caption: "Shared vault and reviewed checkpoint handover",
+      },
+    ],
+  },
   "survive-the-random-chaos": {
     lede:
       "A two-wave Roblox survival prototype where three readable disasters, a locked roster, and server-owned verdicts decide who reaches the receipt.",
@@ -719,9 +828,9 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
       },
     ],
     limitations: [
-      "Internal systems work, not a product with a UI or public repository.",
+      "The personal predecessor of Obsidian Agent Bridge, now published as a portable open-source toolkit at github.com/zkafizh/obsidian-agent-bridge.",
       "Counts are a dated snapshot and will drift.",
-      "No automated end-to-end test surface exists for the workspace itself.",
+      "No automated end-to-end test surface exists for the workspace itself; the portable toolkit added its own suite.",
     ],
     metrics: [
       { value: "49", label: "skill entries tracked" },
@@ -745,6 +854,12 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
         title: "Safeguards",
         body: [
           "Private configs, credentials, raw logs, and recovery data stay outside the shared vault. Changes are scoped, backups are verified, and session handovers require review.",
+        ],
+      },
+      {
+        title: "Progression",
+        body: [
+          "This workspace started as a personal fix for cross-agent continuity, then hardened into a portable implementation with its own installer, tests, and security review — released as Obsidian Agent Bridge (MIT) at github.com/zkafizh/obsidian-agent-bridge.",
         ],
       },
     ],
