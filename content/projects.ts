@@ -27,6 +27,11 @@ export const projects = [
         href: "https://github.com/zkafizh/obsidian-agent-bridge",
         kind: "repository",
       },
+      {
+        label: "Release",
+        href: "https://github.com/zkafizh/obsidian-agent-bridge/releases/tag/v0.1.0",
+        kind: "demo",
+      },
     ],
     evidence: [
       "101-test suite with an exact test-inventory guard (99 passed, 2 host-capability skips locally)",

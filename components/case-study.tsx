@@ -253,13 +253,22 @@ export function CaseStudy({
             <CaseSection id="case-evidence" index="06" label="Evidence">
               {caseStudy.gallery?.length ? (
                 <div className="grid gap-6 sm:grid-cols-2">
-                  {caseStudy.gallery.map((media) => (
-                    <ProjectMedia
-                      key={media.src}
-                      media={media}
-                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    />
-                  ))}
+                  {caseStudy.gallery.map((media) => {
+                    const landscapeVideo =
+                      media.kind === "video" && media.width > media.height;
+                    return (
+                      <ProjectMedia
+                        key={media.src}
+                        media={media}
+                        className={landscapeVideo ? "sm:col-span-2" : undefined}
+                        sizes={
+                          landscapeVideo
+                            ? "(min-width: 1320px) 1232px, 94vw"
+                            : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        }
+                      />
+                    );
+                  })}
                 </div>
               ) : (
                 <p className="max-w-[62ch] text-[15px] leading-[1.65] text-muted">

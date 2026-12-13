@@ -101,6 +101,17 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
     ],
     gallery: [
       {
+        kind: "video",
+        src: "/media/oab-review-cut-v31-primary.mp4",
+        poster: "/media/oab-launch-poster.jpg",
+        alt: "The Review Cut launch film: two AI agents pass a reviewed checkpoint through a shared local vault as a synthetic Python task moves from one agent to the other",
+        width: 1920,
+        height: 1080,
+        aspect: "16 / 9",
+        caption:
+          "The Review Cut · 38 s · reviewed checkpoint handover, not session sync",
+      },
+      {
         src: "/images/obsidian-agent-bridge.svg",
         alt: "Architecture diagram: two AI agents connect through reviewed checkpoints to a shared Obsidian vault holding the memory index, session bridge, skill index, and MCP registry, with installer, backup, and validator tools alongside",
         width: 1200,
