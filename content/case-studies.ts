@@ -734,7 +734,7 @@ export const caseStudies: Record<string, ProjectCaseStudy> = {
       "Order status is simulated locally as Pending or Completed.",
       "Data is device-only; uninstalling or clearing app data removes accounts and orders.",
       "No server sync, multi-device support, or account recovery.",
-      "Team of three; the contribution split is not documented, and the repository remains private.",
+      "Team of three; the contribution split is not documented.",
     ],
     gallery: [
       {

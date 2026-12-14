@@ -20,7 +20,7 @@ Profile bio/name/location: empty (`name: "zkafizh"`, no bio, no blog)
 | [`portfolio`](https://github.com/zkafizh/portfolio) | Public | Original | HTML | Live; single-page V1 | 0 / 0 | 2026-12-07 | Meta project / source link |
 | [`StudentApp`](https://github.com/zkafizh/StudentApp) | Public | Original | Java | Small Android exercise | 0 / 0 | 2026-10-27 | No — academic exercise |
 | [`FinSpace`](https://github.com/zkafizh/FinSpace) | Public | Original | — | Empty repository | 0 / 0 | 2026-04-04 | No — exclude |
-| Private Canteen repository | Private | Original | Java | Complete course prototype | — | 2026-12-08 | Only after publication approval |
+| [`CanteenApp`](https://github.com/zkafizh/CanteenApp) | Public | Original | Java | Complete course prototype | 0 / 0 | 2026-12-08 | Yes — featured with repository link |
 | Private motion pipeline repository | Private | Original | Python | Active private pipeline | — | 2026-12-03 | No — private/client-style work |
 
 ### Notes
@@ -28,7 +28,7 @@ Profile bio/name/location: empty (`name: "zkafizh"`, no bio, no blog)
 - No public open-source contributions were verified. Do not claim "open-source contributor" on the site.
 - `FinSpace` is empty and must not be presented as a project.
 - `StudentApp` is a small two-source-file Android/SQLite CRUD exercise. It is real but too thin for a featured slot.
-- The private Canteen repository is readable by the authenticated owner, but a public portfolio cannot link it until visibility changes.
+- The Canteen repository is now public and linked from the project entry; the public report PDF is included in the repository.
 - The private motion pipeline repository has no public media or repository link. It can only be described generically, with owner approval, or omitted.
 
 ## 2. Local project inventory
