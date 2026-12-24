@@ -1,8 +1,8 @@
 # Muhammad Azka Hafizh — Portfolio
 
-Portfolio V3 is the production personal website of Muhammad Azka Hafizh, an Informatics undergraduate at President University (S.Kom. candidate) in Bekasi, Indonesia. It presents nine software, AI, game, and creative-technology projects with evidence-backed case studies, a documented credentials record, a web résumé with a downloadable CV, and a live GitHub repository dashboard.
+Personal portfolio showcasing my work in software engineering, AI automation, game development, and creative technology. I'm an Informatics undergraduate at President University, Indonesia, with a focus on building practical, reliable, and well-documented systems.
 
-**Live:** <https://zkafizh-portfolio.vercel.app> · **Projects:** <https://zkafizh-portfolio.vercel.app/projects> · **Résumé:** <https://zkafizh-portfolio.vercel.app/resume> · **GitHub:** <https://github.com/zkafizh>
+[Live Portfolio](https://zkafizh-portfolio.vercel.app) · [Projects](https://zkafizh-portfolio.vercel.app/projects) · [Résumé](https://zkafizh-portfolio.vercel.app/resume) · [GitHub](https://github.com/zkafizh)
 
 [![Production](https://img.shields.io/badge/production-live%20on%20Vercel-2563EB)](https://zkafizh-portfolio.vercel.app) [![Next.js](https://img.shields.io/badge/Next.js-16.5.1-11100D)](https://nextjs.org/) [![React](https://img.shields.io/badge/React-19.3.1-087EA4)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-3178C6)](https://www.typescriptlang.org/)
 
@@ -14,7 +14,7 @@ The site uses the **Hybrid Editorial** design system documented in [`DESIGN.md`]
 
 The content is written as a working record rather than a static brochure. Project claims come from typed content modules with verified metrics, links, evidence, and limitations. Team projects are labelled as team projects, simulated data is labelled as simulated, and projects without real media use an honest empty state.
 
-![Mobile homepage preview in the Hybrid Editorial light theme](docs/assets/portfolio-home-mobile.webp)
+<p align="center"><img src="docs/assets/portfolio-home-mobile.webp" alt="Mobile homepage preview in the Hybrid Editorial light theme" width="260"></p>
 
 ## Selected projects
 
@@ -48,7 +48,20 @@ The full archive adds the [AI Agent Workspace](https://zkafizh-portfolio.vercel.
 
 ## Verification
 
-Final production verification ran against <https://zkafizh-portfolio.vercel.app> on 2026-12-24, except cross-browser checks which ran against the identical local release tree. Results:
+Final production verification ran against <https://zkafizh-portfolio.vercel.app> on 2026-12-24, except cross-browser checks, which ran against the identical local release tree. Headline results:
+
+| Check | Result |
+| --- | --- |
+| Functional, privacy, security, and SEO suite | **109/109 passed** |
+| Automated accessibility | **74/74 axe runs, 0 violations** |
+| Responsive and zoom | **261/261 runs, 0 issues** |
+| Production homepage Lighthouse median | **94/100/100/100** (documented lower-host-benchmark exception) |
+| Dependency audit | **0 reported vulnerabilities** |
+
+<details>
+<summary>Detailed verification results, performance tables, and limitations</summary>
+
+Detailed results:
 
 | Check | Result | Notes |
 | --- | --- | --- |
@@ -75,6 +88,8 @@ Production mobile Lighthouse medians (Lighthouse 13.8.0, headless Edge 159, thre
 The production homepage Lighthouse median is **94/100/100/100** (LCP 1.10 s, TBT 275 ms, CLS 0, transfer 373.3 KiB). The controlled run took place on a host with a lower Lighthouse benchmarkIndex than the earlier release baseline; homepage Performance and TBT miss the internal ≥95 and ≤200 ms targets and are recorded as an accepted, documented exception. Lighthouse results are synthetic lab data, not field measurements.
 
 These checks do not establish full WCAG certification, native Safari compatibility, physical-device or spoken screen-reader behavior, or real-world INP. Playwright WebKit is an emulation engine, not native Safari.
+
+</details>
 
 ## Getting started
 
