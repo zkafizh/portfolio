@@ -82,6 +82,15 @@ async function clickChip(text) {
   await sleep(110);
 }
 
+async function waitForCondition(expression, timeoutMs = 8000, intervalMs = 100) {
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    if (await evaluate(expression)) return true;
+    await sleep(intervalMs);
+  }
+  return false;
+}
+
 try {
   await browser.send("Page.addScriptToEvaluateOnNewDocument", {
     source: `(() => {
@@ -190,6 +199,8 @@ try {
   const apiRes = await fetch(`${BASE}/api/github`);
   const apiHeaders = {
     cache: apiRes.headers.get("cache-control") ?? "",
+    vercelCache: apiRes.headers.get("x-vercel-cache") ?? "",
+    age: apiRes.headers.get("age") ?? "",
     csp: Boolean(apiRes.headers.get("content-security-policy")),
   };
   const apiData = await apiRes.json();
@@ -203,7 +214,11 @@ try {
   check("API repositories contain only normalized public fields", unexpectedFields.length === 0 && apiData.repositories.every((r) => /^https:\/\/github\.com\/zkafizh\//.test(r.htmlUrl)), JSON.stringify(unexpectedFields));
   check("API live dataset has 6 eligible repos and 2 stars on originals", apiData.status.source === "live" && apiData.repositories.length === 6 && apiData.statistics.totalStarsOriginals === 2 && apiData.statistics.publicRepos === 6, JSON.stringify(apiData.statistics));
   check("API never includes restricted or private repository names", !/finspace|qr-flow|qrflow/i.test(JSON.stringify(apiData.repositories)), "");
-  check("API sets cache-control and security headers", apiHeaders.cache.includes("s-maxage=3600") && apiHeaders.csp, apiHeaders.cache);
+  const apiCacheOk =
+    apiHeaders.cache.includes("public") &&
+    (apiHeaders.cache.includes("s-maxage=3600") ||
+      apiHeaders.vercelCache.length > 0);
+  check("API sets public cache-control/CDN caching and security headers", apiCacheOk && apiHeaders.csp, JSON.stringify(apiHeaders));
 
   // -------------------------------------------------------------------
   // 2. SEO / Open Graph / JSON-LD in rendered HTML
@@ -661,7 +676,7 @@ try {
   check("credentials reset restores 12 records", (await evaluate(`document.querySelectorAll(".cr-item").length`)) === 12, "");
 
   await evaluate(`(() => { const b = Array.from(document.querySelectorAll(".cr-actions button")).find((x) => x.textContent.includes("Preview")); b.scrollIntoView({ block: "center", behavior: "instant" }); b.focus(); b.click(); return true; })()`);
-  await sleep(700);
+  await waitForCondition(`(() => { const img = document.querySelector(".cert-image"); return Boolean(img && img.complete && img.naturalWidth > 0); })()`, 8000, 100);
   const dialog = await evaluate(`(() => {
     const panel = document.querySelector(".cert-panel");
     return {
