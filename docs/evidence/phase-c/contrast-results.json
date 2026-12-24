@@ -1,0 +1,1017 @@
+{
+  "output": {
+    "light": [
+      {
+        "label": "hero name",
+        "selector": "#top p.text-\\[15px\\].font-semibold",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 15,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero role",
+        "selector": "#top p.text-\\[13px\\].text-fg-muted",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero h1",
+        "selector": "#hero-title",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 61.92,
+        "ratio": 17.69,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "hero italic accent",
+        "selector": "#hero-title span.font-serif",
+        "color": "rgb(37, 99, 235)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 66.8736,
+        "ratio": 4.95,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "hero intro",
+        "selector": "#top p.max-w-\\[58ch\\]",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 18,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "primary button",
+        "selector": "#top a.btn-primary",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(37, 99, 235)",
+        "size": 14,
+        "ratio": 5.17,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "secondary button",
+        "selector": "#top a.btn-secondary",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 14,
+        "ratio": 18.47,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "quiet link",
+        "selector": "#top a.link-quiet",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "availability status",
+        "selector": "#top div.border-t > span.inline-flex",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero strip focus",
+        "selector": "#top div.border-t > span:last-child",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "section index",
+        "selector": "#work header p",
+        "color": "rgb(37, 99, 235)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 4.95,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "section h2",
+        "selector": "#work h2",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 52,
+        "ratio": 17.69,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "section lede",
+        "selector": "#work header p.max-w-\\[62ch\\]",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 17,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project title",
+        "selector": "#work article h3 a",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 35.2,
+        "ratio": 17.69,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "project category",
+        "selector": "#work article p.font-mono",
+        "color": "rgb(37, 99, 235)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 4.95,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status success",
+        "selector": "#work article span.text-success",
+        "color": "rgb(21, 128, 61)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 4.81,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status warning",
+        "selector": "#work article span.text-warning",
+        "color": "rgb(180, 83, 9)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 4.81,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status muted",
+        "selector": "#work article span.text-fg-muted",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project summary",
+        "selector": "#work article p.text-\\[16px\\]",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 16,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project meta label",
+        "selector": "#work article dt",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 5.73,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project meta value",
+        "selector": "#work article dd",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "stack list",
+        "selector": "#work article ul.tech-list",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 5.73,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "case study link",
+        "selector": "#work article a.link-accent",
+        "color": "rgb(37, 99, 235)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 4.95,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "evidence summary",
+        "selector": "#work article summary",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "browse all button",
+        "selector": "#work a.btn-secondary",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 14,
+        "ratio": 18.47,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "identity number",
+        "selector": "section[aria-labelledby=identity-title] dd.tabular-nums",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 44,
+        "ratio": 17.69,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "identity label",
+        "selector": "section[aria-labelledby=identity-title] dt",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "identity detail",
+        "selector": "section[aria-labelledby=identity-title] dd.text-fg-subtle",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 5.73,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about pull quote",
+        "selector": "#about p.font-serif",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 34.4,
+        "ratio": 18.47,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "about body",
+        "selector": "#about p.text-\\[16px\\]",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 16,
+        "ratio": 7.56,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about skill heading",
+        "selector": "#about h3.text-\\[13px\\]",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 13,
+        "ratio": 18.47,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about skill item",
+        "selector": "#about ul li",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 14,
+        "ratio": 7.56,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about edu heading",
+        "selector": "#about h3.font-mono",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 12,
+        "ratio": 5.98,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently title",
+        "selector": "#currently h3",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 21.6,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently detail",
+        "selector": "#currently p.text-\\[16px\\]",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 16,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently next",
+        "selector": "#currently p.text-sm.text-fg",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems body",
+        "selector": "#systems section p",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 16,
+        "ratio": 7.56,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems metric label",
+        "selector": "#systems dl dt",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 13,
+        "ratio": 5.98,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems metric value",
+        "selector": "#systems dl dd",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 24,
+        "ratio": 18.47,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "credentials title",
+        "selector": "#credentials h3 a",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 16.8,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "credentials verify link",
+        "selector": "#credentials a.link-accent",
+        "color": "rgb(37, 99, 235)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 12,
+        "ratio": 4.95,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "open source link",
+        "selector": "#open-source a.link-quiet",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 14,
+        "ratio": 7.56,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "open source stat",
+        "selector": "#open-source dd.tabular-nums",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "size": 40,
+        "ratio": 18.47,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "contact email",
+        "selector": "#contact a[href^=mailto]",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 36,
+        "ratio": 17.69,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "contact social link",
+        "selector": "#contact ul a",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer tagline",
+        "selector": "#site-footer .grid > div:first-child p:last-child",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 21.6,
+        "ratio": 17.69,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer link",
+        "selector": "#site-footer a.link-quiet",
+        "color": "rgb(75, 85, 99)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 14,
+        "ratio": 7.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer meta",
+        "selector": "#site-footer p.text-\\[13px\\]",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(250, 250, 250)",
+        "size": 13,
+        "ratio": 5.73,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal input text",
+        "color": "rgb(17, 20, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.47,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal input placeholder",
+        "color": "rgb(91, 100, 114)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.98,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal border vs surface",
+        "color": "rgb(228, 231, 236)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 1.24,
+        "required": 1,
+        "pass": true
+      }
+    ],
+    "dark": [
+      {
+        "label": "hero name",
+        "selector": "#top p.text-\\[15px\\].font-semibold",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 15,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero role",
+        "selector": "#top p.text-\\[13px\\].text-fg-muted",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero h1",
+        "selector": "#hero-title",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 61.92,
+        "ratio": 18.35,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "hero italic accent",
+        "selector": "#hero-title span.font-serif",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 66.8736,
+        "ratio": 5.36,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "hero intro",
+        "selector": "#top p.max-w-\\[58ch\\]",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 18,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "primary button",
+        "selector": "#top a.btn-primary",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(37, 99, 235)",
+        "size": 14,
+        "ratio": 5.17,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "secondary button",
+        "selector": "#top a.btn-secondary",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 14,
+        "ratio": 17.31,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "quiet link",
+        "selector": "#top a.link-quiet",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "availability status",
+        "selector": "#top div.border-t > span.inline-flex",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "hero strip focus",
+        "selector": "#top div.border-t > span:last-child",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "section index",
+        "selector": "#work header p",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 5.36,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "section h2",
+        "selector": "#work h2",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 52,
+        "ratio": 18.35,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "section lede",
+        "selector": "#work header p.max-w-\\[62ch\\]",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 17,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project title",
+        "selector": "#work article h3 a",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 35.2,
+        "ratio": 18.35,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "project category",
+        "selector": "#work article p.font-mono",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 5.36,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status success",
+        "selector": "#work article span.text-success",
+        "color": "rgb(125, 211, 160)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 10.97,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status warning",
+        "selector": "#work article span.text-warning",
+        "color": "rgb(243, 201, 105)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 12.54,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project status muted",
+        "selector": "#work article span.text-fg-muted",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project summary",
+        "selector": "#work article p.text-\\[16px\\]",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 16,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project meta label",
+        "selector": "#work article dt",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 6.37,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "project meta value",
+        "selector": "#work article dd",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "stack list",
+        "selector": "#work article ul.tech-list",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 6.37,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "case study link",
+        "selector": "#work article a.link-accent",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 5.36,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "evidence summary",
+        "selector": "#work article summary",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "browse all button",
+        "selector": "#work a.btn-secondary",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 14,
+        "ratio": 17.31,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "identity number",
+        "selector": "section[aria-labelledby=identity-title] dd.tabular-nums",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 44,
+        "ratio": 18.35,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "identity label",
+        "selector": "section[aria-labelledby=identity-title] dt",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "identity detail",
+        "selector": "section[aria-labelledby=identity-title] dd.text-fg-subtle",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 6.37,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about pull quote",
+        "selector": "#about p.font-serif",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 34.4,
+        "ratio": 17.31,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "about body",
+        "selector": "#about p.text-\\[16px\\]",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 16,
+        "ratio": 8.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about skill heading",
+        "selector": "#about h3.text-\\[13px\\]",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 13,
+        "ratio": 17.31,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about skill item",
+        "selector": "#about ul li",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 14,
+        "ratio": 8.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "about edu heading",
+        "selector": "#about h3.font-mono",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 12,
+        "ratio": 6,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently title",
+        "selector": "#currently h3",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 21.6,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently detail",
+        "selector": "#currently p.text-\\[16px\\]",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 16,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "currently next",
+        "selector": "#currently p.text-sm.text-fg",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems body",
+        "selector": "#systems section p",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 16,
+        "ratio": 8.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems metric label",
+        "selector": "#systems dl dt",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 13,
+        "ratio": 6,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "systems metric value",
+        "selector": "#systems dl dd",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 24,
+        "ratio": 17.31,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "credentials title",
+        "selector": "#credentials h3 a",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 16.8,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "credentials verify link",
+        "selector": "#credentials a.link-accent",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 12,
+        "ratio": 5.36,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "open source link",
+        "selector": "#open-source a.link-quiet",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 14,
+        "ratio": 8.24,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "open source stat",
+        "selector": "#open-source dd.tabular-nums",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "size": 40,
+        "ratio": 17.31,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "contact email",
+        "selector": "#contact a[href^=mailto]",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 36,
+        "ratio": 18.35,
+        "required": 3,
+        "pass": true
+      },
+      {
+        "label": "contact social link",
+        "selector": "#contact ul a",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer tagline",
+        "selector": "#site-footer .grid > div:first-child p:last-child",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 21.6,
+        "ratio": 18.35,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer link",
+        "selector": "#site-footer a.link-quiet",
+        "color": "rgb(167, 173, 184)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 14,
+        "ratio": 8.74,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "footer meta",
+        "selector": "#site-footer p.text-\\[13px\\]",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(10, 11, 12)",
+        "size": 13,
+        "ratio": 6.37,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal input text",
+        "color": "rgb(245, 247, 250)",
+        "bg": "rgb(18, 19, 22)",
+        "ratio": 17.31,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal input placeholder",
+        "color": "rgb(139, 147, 161)",
+        "bg": "rgb(18, 19, 22)",
+        "ratio": 6,
+        "required": 4.5,
+        "pass": true
+      },
+      {
+        "label": "terminal border vs surface",
+        "color": "rgb(42, 44, 49)",
+        "bg": "rgb(18, 19, 22)",
+        "ratio": 1.33,
+        "required": 1,
+        "pass": true
+      }
+    ]
+  },
+  "failures": 0
+}

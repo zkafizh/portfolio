@@ -1,0 +1,6081 @@
+{
+  "generatedAt": "2026-12-23T11:08:58.617Z",
+  "base": "http://localhost:3100",
+  "note": "Edge launched without --hide-scrollbars so clientWidth reflects real vertical scrollbar width. Zoom is simulated as the layout viewport equal to physical window divided by zoom factor at matching devicePixelRatio.",
+  "runs": [
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-320",
+      "width": 320,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 320,
+      "clientWidth": 320,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 320,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 320,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 320,
+      "rootClientWidth": 320,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 31,
+      "clippedText": [
+        {
+          "tag": "DIV",
+          "cls": "pb-stage",
+          "text": "zkafizh / showcaseLive previewPress / to",
+          "clientWidth": 278,
+          "scrollWidth": 280
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-stage-path",
+          "text": "zkafizh / showcase",
+          "clientWidth": 102,
+          "scrollWidth": 128
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "DIV",
+          "cls": "pb-deck",
+          "text": "identity.shLocal · real command setTermi",
+          "clientWidth": 278,
+          "scrollWidth": 324
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 254,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-360",
+      "width": 360,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 360,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 360,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 360,
+      "rootClientWidth": 360,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 30,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "DIV",
+          "cls": "pb-deck",
+          "text": "identity.shLocal · real command setTermi",
+          "clientWidth": 318,
+          "scrollWidth": 324
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 294,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-375",
+      "width": 375,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 375,
+      "clientWidth": 375,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 375,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 375,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 375,
+      "rootClientWidth": 375,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 30,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 309,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-390",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 390,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 390,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 390,
+      "rootClientWidth": 390,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 30,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 324,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-414",
+      "width": 414,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 414,
+      "clientWidth": 414,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 414,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 414,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 414,
+      "rootClientWidth": 414,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 30,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 348,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-768",
+      "width": 768,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 753,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 753,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 753,
+      "rootClientWidth": 753,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 687,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-820",
+      "width": 820,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 820,
+      "clientWidth": 805,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 805,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 805,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 805,
+      "rootClientWidth": 805,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 716,
+          "right": 959,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 772,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 963,
+          "right": 1215,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 975,
+          "right": 997,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1004,
+          "right": 1011,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1019,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1219,
+          "right": 1395,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1231,
+          "right": 1253,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1260,
+          "right": 1267,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1275,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1399,
+          "right": 1595,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1411,
+          "right": 1433,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1440,
+          "right": 1447,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1455,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1599,
+          "right": 1779,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1611,
+          "right": 1633,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1640,
+          "right": 1647,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1655,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1783,
+          "right": 1943,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1795,
+          "right": 1817,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1824,
+          "right": 1831,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1839,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 715,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1024",
+      "width": 1024,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1024,
+      "clientWidth": 1009,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1009,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1009,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1009,
+      "rootClientWidth": 1009,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 963,
+          "right": 1215,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1004,
+          "right": 1011,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1019,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1219,
+          "right": 1395,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1231,
+          "right": 1253,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1260,
+          "right": 1267,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1275,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1399,
+          "right": 1595,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1411,
+          "right": 1433,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1440,
+          "right": 1447,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1455,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1599,
+          "right": 1779,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1611,
+          "right": 1633,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1640,
+          "right": 1647,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1655,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1783,
+          "right": 1943,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1795,
+          "right": 1817,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1824,
+          "right": 1831,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1839,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 19,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 919,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1180",
+      "width": 1180,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1180,
+      "clientWidth": 1165,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1165,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1165,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1165,
+      "rootClientWidth": 1165,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1280",
+      "width": 1280,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1280,
+      "clientWidth": 1265,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1265,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1265,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1265,
+      "rootClientWidth": 1265,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1366",
+      "width": 1366,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1366,
+      "clientWidth": 1351,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1351,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1351,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1351,
+      "rootClientWidth": 1351,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1440",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1425,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1425,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1425,
+      "rootClientWidth": 1425,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1536",
+      "width": 1536,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1536,
+      "clientWidth": 1521,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1521,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1521,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1521,
+      "rootClientWidth": 1521,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "width-1920",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1905,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1905,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1905,
+      "rootClientWidth": 1905,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "label": "width-390",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 390,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 390,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 390,
+      "rootClientWidth": 390,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "02Survive the Random Chaos",
+          "left": 250,
+          "right": 488,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Survive the Random Chaos",
+          "left": 306,
+          "right": 476,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "03",
+          "left": 504,
+          "right": 526,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 533,
+          "right": 540,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 30,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 324,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "label": "width-768",
+      "width": 768,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 753,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 753,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 753,
+      "rootClientWidth": 753,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 687,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "label": "width-1440",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1425,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1425,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1425,
+      "rootClientWidth": 1425,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-125%-on-1440x900",
+      "width": 1152,
+      "height": 720,
+      "dpr": 1.25,
+      "mobile": false,
+      "innerWidth": 1152,
+      "clientWidth": 1137,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1137,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1137,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1137,
+      "rootClientWidth": 1137,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-150%-on-1440x900",
+      "width": 960,
+      "height": 600,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 960,
+      "clientWidth": 945,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 945,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 945,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 945,
+      "rootClientWidth": 945,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 716,
+          "right": 959,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 772,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 963,
+          "right": 1215,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 975,
+          "right": 997,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1004,
+          "right": 1011,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1019,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1219,
+          "right": 1395,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1231,
+          "right": 1253,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1260,
+          "right": 1267,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1275,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1399,
+          "right": 1595,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1411,
+          "right": 1433,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1440,
+          "right": 1447,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1455,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1599,
+          "right": 1779,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1611,
+          "right": 1633,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1640,
+          "right": 1647,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1655,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1783,
+          "right": 1943,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1795,
+          "right": 1817,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1824,
+          "right": 1831,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1839,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 855,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-175%-on-1440x900",
+      "width": 823,
+      "height": 514,
+      "dpr": 1.75,
+      "mobile": false,
+      "innerWidth": 823,
+      "clientWidth": 808,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 808,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 808,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 808,
+      "rootClientWidth": 808,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 716,
+          "right": 959,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 772,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 963,
+          "right": 1215,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 975,
+          "right": 997,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1004,
+          "right": 1011,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1019,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1219,
+          "right": 1395,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1231,
+          "right": 1253,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1260,
+          "right": 1267,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1275,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1399,
+          "right": 1595,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1411,
+          "right": 1433,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1440,
+          "right": 1447,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1455,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1599,
+          "right": 1779,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1611,
+          "right": 1633,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1640,
+          "right": 1647,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1655,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1783,
+          "right": 1943,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1795,
+          "right": 1817,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1824,
+          "right": 1831,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1839,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 718,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-200%-on-1440x900",
+      "width": 720,
+      "height": 450,
+      "dpr": 2,
+      "mobile": false,
+      "innerWidth": 720,
+      "clientWidth": 705,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 705,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 705,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 705,
+      "rootClientWidth": 705,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 24,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 639,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-125%-on-1366x768",
+      "width": 1093,
+      "height": 614,
+      "dpr": 1.25,
+      "mobile": false,
+      "innerWidth": 1093,
+      "clientWidth": 1078,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1078,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1078,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1078,
+      "rootClientWidth": 1078,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-deck-cmd-hint",
+          "text": "Degree and campus",
+          "clientWidth": 99,
+          "scrollWidth": 110
+        }
+      ],
+      "clippedTextCount": 6,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-150%-on-1366x768",
+      "width": 911,
+      "height": 512,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 911,
+      "clientWidth": 896,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 896,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 896,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 896,
+      "rootClientWidth": 896,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 716,
+          "right": 959,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 772,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 963,
+          "right": 1215,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 975,
+          "right": 997,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1004,
+          "right": 1011,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1019,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1219,
+          "right": 1395,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1231,
+          "right": 1253,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1260,
+          "right": 1267,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1275,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1399,
+          "right": 1595,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1411,
+          "right": 1433,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1440,
+          "right": 1447,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1455,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1599,
+          "right": 1779,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1611,
+          "right": 1633,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1640,
+          "right": 1647,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1655,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1783,
+          "right": 1943,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1795,
+          "right": 1817,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1824,
+          "right": 1831,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1839,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 22,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 806,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-200%-on-1366x768",
+      "width": 683,
+      "height": 384,
+      "dpr": 2,
+      "mobile": false,
+      "innerWidth": 683,
+      "clientWidth": 668,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 668,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 668,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 668,
+      "rootClientWidth": 668,
+      "beyond": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "03Cinematic Code Lyrics",
+          "left": 492,
+          "right": 700,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Cinematic Code Lyrics",
+          "left": 548,
+          "right": 688,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "04Motion Graphics Agent Skill",
+          "left": 704,
+          "right": 947,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "04",
+          "left": 716,
+          "right": 738,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 745,
+          "right": 752,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Motion Graphics Agent Skill",
+          "left": 760,
+          "right": 935,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "05PPM Printing Service System",
+          "left": 951,
+          "right": 1203,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "05",
+          "left": 963,
+          "right": 985,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 992,
+          "right": 999,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "PPM Printing Service System",
+          "left": 1007,
+          "right": 1191,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "06Campus Canteen",
+          "left": 1207,
+          "right": 1383,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "06",
+          "left": 1219,
+          "right": 1241,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1248,
+          "right": 1255,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Campus Canteen",
+          "left": 1263,
+          "right": 1371,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "07AI Agent Workspace",
+          "left": 1387,
+          "right": 1583,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "07",
+          "left": 1399,
+          "right": 1421,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "text": "",
+          "left": 1428,
+          "right": 1435,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "AI Agent Workspace",
+          "left": 1443,
+          "right": 1571,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "083D Coin Collector",
+          "left": 1587,
+          "right": 1767,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "08",
+          "left": 1599,
+          "right": 1621,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "text": "",
+          "left": 1628,
+          "right": 1635,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "3D Coin Collector",
+          "left": 1643,
+          "right": 1755,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "text": "09Gas Leak Alert",
+          "left": 1771,
+          "right": 1931,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "text": "09",
+          "left": 1783,
+          "right": 1805,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-warning",
+          "text": "",
+          "left": 1812,
+          "right": 1819,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "text": "Gas Leak Alert",
+          "left": 1827,
+          "right": 1919,
+          "clip": {
+            "kind": "scrollable-ancestor",
+            "cls": "pb-tabs",
+            "ox": "auto"
+          }
+        }
+      ],
+      "beyondCount": 26,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 2,
+      "xScrollers": [
+        {
+          "tag": "DIV",
+          "cls": "pb-tabs",
+          "clientWidth": 602,
+          "scrollWidth": 1900,
+          "overflowX": "auto"
+        }
+      ],
+      "h1": 1
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "label": "zoom-150%-on-1920x1080",
+      "width": 1280,
+      "height": 720,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 1280,
+      "clientWidth": 1265,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1265,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1265,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1265,
+      "rootClientWidth": 1265,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Auto",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Light",
+          "clientWidth": 1,
+          "scrollWidth": 28
+        },
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Dark",
+          "clientWidth": 1,
+          "scrollWidth": 27
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Filter projects",
+          "clientWidth": 1,
+          "scrollWidth": 100
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 138
+        }
+      ],
+      "clippedTextCount": 5,
+      "xScrollers": [],
+      "h1": 1
+    }
+  ]
+}

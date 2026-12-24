@@ -1,0 +1,5462 @@
+{
+  "generatedAt": "2026-12-24T06:23:01.512Z",
+  "base": "http://localhost:3100",
+  "notes": "Axe-core 4.x in headless Edge on production build; rendered contrast sampled from computed colors; target-size and heading checks are supplementary; automated results are not a claim of full WCAG compliance.",
+  "axe": [
+    {
+      "label": "home|light|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "projects|light|desktop",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "credentials|light|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "github|light|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "resume|light|desktop",
+      "violations": [],
+      "passes": 39,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "not-found|light|desktop",
+      "violations": [],
+      "passes": 38,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "label": "case-obsidian-agent-bridge|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-survive-the-random-chaos|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-cinematic-code-lyrics|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-motion-graphics-agent-skill|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ppm-printing-service|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-campus-canteen|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ai-agent-workspace|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-coin-collector|light|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-gas-leak-alert|light|desktop",
+      "violations": [],
+      "passes": 41,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "home|light|mobile",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "projects|light|mobile",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "credentials|light|mobile",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "github|light|mobile",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "resume|light|mobile",
+      "violations": [],
+      "passes": 39,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "not-found|light|mobile",
+      "violations": [],
+      "passes": 38,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "label": "case-obsidian-agent-bridge|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-survive-the-random-chaos|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-cinematic-code-lyrics|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-motion-graphics-agent-skill|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ppm-printing-service|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-campus-canteen|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ai-agent-workspace|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-coin-collector|light|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-gas-leak-alert|light|mobile",
+      "violations": [],
+      "passes": 41,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "home|dark|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "projects|dark|desktop",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "credentials|dark|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "github|dark|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "resume|dark|desktop",
+      "violations": [],
+      "passes": 39,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "not-found|dark|desktop",
+      "violations": [],
+      "passes": 38,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "label": "case-obsidian-agent-bridge|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-survive-the-random-chaos|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-cinematic-code-lyrics|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-motion-graphics-agent-skill|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ppm-printing-service|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-campus-canteen|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ai-agent-workspace|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-coin-collector|dark|desktop",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-gas-leak-alert|dark|desktop",
+      "violations": [],
+      "passes": 41,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "home|dark|mobile",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "projects|dark|mobile",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "credentials|dark|mobile",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "github|dark|mobile",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "resume|dark|mobile",
+      "violations": [],
+      "passes": 39,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "not-found|dark|mobile",
+      "violations": [],
+      "passes": 38,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "label": "case-obsidian-agent-bridge|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-survive-the-random-chaos|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-cinematic-code-lyrics|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-motion-graphics-agent-skill|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ppm-printing-service|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-campus-canteen|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-ai-agent-workspace|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-coin-collector|dark|mobile",
+      "violations": [],
+      "passes": 43,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "case-gas-leak-alert|dark|mobile",
+      "violations": [],
+      "passes": 41,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "certificate-dialog|light|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "mobile-menu|light|mobile",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "certificate-dialog|dark|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "mobile-menu|dark|mobile",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "certificate-dialog|dark|mobile",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "projects-empty|light|desktop",
+      "violations": [],
+      "passes": 42,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "credentials-empty|light|desktop",
+      "violations": [],
+      "passes": 41,
+      "incomplete": 0,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "github-empty|light|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "home-stage-search|light|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "home-stage-empty|light|desktop",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 2,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "reduced-motion|light|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "reduced-motion|light|mobile",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "reduced-motion|dark|desktop",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    },
+    {
+      "label": "reduced-motion|dark|mobile",
+      "violations": [],
+      "passes": 49,
+      "incomplete": 1,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "bodyOverflow": 0,
+      "consoleErrors": []
+    }
+  ],
+  "contrast": [
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 339,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Explore selected work",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Project index",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "9",
+          "cls": "ph-index-count",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "02",
+          "cls": "ph-tab-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Game development",
+          "cls": "ph-tab-meta",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "03",
+          "cls": "ph-tab-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        }
+      ]
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 218,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ]
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 159,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "12",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Credentials",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "03",
+          "cls": "ph-folio",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "with records attached.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 56,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Verify credential",
+          "cls": "ph-link-strong",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 600,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Webinar attendance",
+          "cls": "ph-badge ph-badge--accent",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 181,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "6",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "GitHub API · hourly refresh",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Original",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Original",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Original",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Original",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 151,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Download Public CV (PDF)",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Resume",
+          "cls": "ph-folio",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Hafizh.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 56,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "01",
+          "cls": "res-project-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "02",
+          "cls": "res-project-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "03",
+          "cls": "res-project-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "04",
+          "cls": "res-project-num",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 34,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Back to home",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "404",
+          "cls": "ph-folio",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "isn't here.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 64,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Software builder",
+          "cls": "ph-brand-role",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.06,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Auto",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.06,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Dark",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.06,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Useful pages",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 6.06,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 154,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Released",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Released",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 152,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "In progress",
+          "cls": "ph-badge ph-badge--warning",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.65,
+          "threshold": 4.5,
+          "fg": "rgb(154, 74, 8)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "In progress",
+          "cls": "ph-badge ph-badge--warning",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.65,
+          "threshold": 4.5,
+          "fg": "rgb(154, 74, 8)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 149,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Released",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Released",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 148,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Active",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Active",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 159,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Fig.",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "01",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 153,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Fig.",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "01",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 141,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Active",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Active",
+          "cls": "ph-badge ph-badge--success",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.57,
+          "threshold": 4.5,
+          "fg": "rgb(18, 112, 58)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 146,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "08",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Fig.",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "01",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 127,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "07",
+          "cls": "cs-section-index",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.54,
+          "threshold": 4.5,
+          "fg": "rgb(99, 91, 76)",
+          "bg": "rgb(239,233,220)"
+        },
+        {
+          "text": "Prototype",
+          "cls": "ph-badge ph-badge--warning",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.65,
+          "threshold": 4.5,
+          "fg": "rgb(154, 74, 8)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Prototype",
+          "cls": "ph-badge ph-badge--warning",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.65,
+          "threshold": 4.5,
+          "fg": "rgb(154, 74, 8)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Projects",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-year",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 313,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Explore selected work",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Project index",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "9",
+          "cls": "ph-index-count",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Languages",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Web & systems",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Creative & game",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        }
+      ]
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 208,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Read case study",
+          "cls": "ph-btn ph-btn-primary ph-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ]
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 149,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "12",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "12",
+          "cls": "page-sub",
+          "tag": "P",
+          "fontSize": 13,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Search credentials",
+          "cls": "field-label",
+          "tag": "LABEL",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "12 of 12 credentials",
+          "cls": "result-count toolbar-result",
+          "tag": "P",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Category",
+          "cls": "filter-label",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "10 Nov 2026",
+          "cls": "cr-date",
+          "tag": "TIME",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 171,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "6",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Profile",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Public repositories",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "All eligible shown here",
+          "cls": "gh-stat-sub",
+          "tag": "DD",
+          "fontSize": 11.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Originals",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "0",
+          "cls": "gh-stat-sub",
+          "tag": "DD",
+          "fontSize": 11.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 141,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Download Public CV (PDF)",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Informatics Undergraduate | Software Development",
+          "cls": "page-sub resume-role",
+          "tag": "P",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "01",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Education",
+          "cls": "sec-head-label",
+          "tag": "SPAN",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Sep 2025 — Present",
+          "cls": "",
+          "tag": "TIME",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Jun 2021 — Jun 2024",
+          "cls": "",
+          "tag": "TIME",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "02",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 24,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Back to home",
+          "cls": "ph-btn ph-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Useful pages",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Colophon",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Portfolio V3: 55% Editorial Developer, 40% Engin",
+          "cls": "",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Elsewhere",
+          "cls": "ph-label",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Projects",
+          "cls": "",
+          "tag": "A",
+          "fontSize": 11.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "·",
+          "cls": "",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 144,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "AI & automation · Systems",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Shared vault and reviewed checkpoint handover",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Status",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 142,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Game development",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "No public link",
+          "cls": "cs-nolink",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Staff canteen lobby · gameplay render",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 139,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "AI & automation · Creative coding",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Frame from the 16-second preview",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Status",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 138,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "AI & automation · Creative coding",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Still from the MIT-licensed hello-reel demo",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Status",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 149,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Academic",
+          "cls": "ph-badge ph-badge--muted",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Web development · Academic",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "No public link",
+          "cls": "cs-nolink",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Services & Prices · local XAMPP build",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 143,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Academic",
+          "cls": "ph-badge ph-badge--muted",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Mobile development · Academic",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Menu screen · Android build",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 131,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Systems · AI & automation",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "No public link",
+          "cls": "cs-nolink",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Workspace architecture · diagram from verified m",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "skill entries tracked",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "MCP servers registered",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 136,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "Academic",
+          "cls": "ph-badge ph-badge--muted",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Game development · Academic",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "No public link",
+          "cls": "cs-nolink",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Gameplay camera render · UPBGE 0.50",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 117,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "2026",
+          "cls": "cs-related-meta",
+          "tag": "P",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 7.14,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(24,22,17)"
+        },
+        {
+          "text": "IoT · Mobile development",
+          "cls": "cs-cats",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "No public link",
+          "cls": "cs-nolink",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Project record",
+          "cls": "ph-label cs-record-heading",
+          "tag": "H2",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Year",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Status",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 9.5,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "certificate-dialog",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 163,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "12",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Credentials",
+          "cls": "ph-nav-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "03",
+          "cls": "ph-folio",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "with records attached.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 56,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Verify credential",
+          "cls": "ph-link-strong",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 600,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "Webinar attendance",
+          "cls": "ph-badge ph-badge--accent",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "mobile-menu",
+      "theme": "light",
+      "viewport": "mobile",
+      "samples": 30,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "01",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "02",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "03",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "04",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "05",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "06",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        },
+        {
+          "text": "07",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 6.05,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(247,243,234)"
+        }
+      ]
+    },
+    {
+      "route": "certificate-dialog",
+      "theme": "dark",
+      "viewport": "desktop",
+      "samples": 163,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "All",
+          "cls": "chip",
+          "tag": "BUTTON",
+          "fontSize": 12.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "12",
+          "cls": "chip-count",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Software builder",
+          "cls": "ph-brand-role",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Auto",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Light",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "12",
+          "cls": "page-sub",
+          "tag": "P",
+          "fontSize": 13,
+          "weight": 400,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Search credentials",
+          "cls": "field-label",
+          "tag": "LABEL",
+          "fontSize": 10,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    },
+    {
+      "route": "mobile-menu",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 30,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Azka Hafizh · Portfolio menu",
+          "cls": "ph-kicker",
+          "tag": "P",
+          "fontSize": 11,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Appearance",
+          "cls": "ph-kicker",
+          "tag": "P",
+          "fontSize": 11,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Auto",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "Light",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 7.52,
+          "threshold": 4.5,
+          "fg": "rgb(170, 162, 147)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "01",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 9.25,
+          "threshold": 4.5,
+          "fg": "rgb(147, 180, 255)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "02",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 9.25,
+          "threshold": 4.5,
+          "fg": "rgb(147, 180, 255)",
+          "bg": "rgb(17,16,13)"
+        },
+        {
+          "text": "03",
+          "cls": "ph-sheet-num",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 9.25,
+          "threshold": 4.5,
+          "fg": "rgb(147, 180, 255)",
+          "bg": "rgb(17,16,13)"
+        }
+      ]
+    }
+  ],
+  "targetSizes": [
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 64,
+      "smallTargets": []
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 47,
+      "smallTargets": []
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 35,
+      "smallTargets": []
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 47,
+      "smallTargets": []
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 26,
+      "smallTargets": []
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 20,
+      "smallTargets": []
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 26,
+      "smallTargets": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 22,
+      "smallTargets": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 24,
+      "smallTargets": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 24,
+      "smallTargets": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 22,
+      "smallTargets": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 24,
+      "smallTargets": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 21,
+      "smallTargets": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 22,
+      "smallTargets": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "desktop",
+      "controls": 21,
+      "smallTargets": []
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 55,
+      "smallTargets": []
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 38,
+      "smallTargets": []
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 26,
+      "smallTargets": []
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 38,
+      "smallTargets": []
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 17,
+      "smallTargets": []
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 11,
+      "smallTargets": []
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 17,
+      "smallTargets": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 13,
+      "smallTargets": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 15,
+      "smallTargets": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 15,
+      "smallTargets": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 13,
+      "smallTargets": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 15,
+      "smallTargets": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 12,
+      "smallTargets": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 13,
+      "smallTargets": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "mobile",
+      "controls": 12,
+      "smallTargets": []
+    }
+  ],
+  "headings": [
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 7,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 11,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "All projects — Azka Hafizh"
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 14,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Credentials — Azka Hafizh"
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 4,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 3,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "GitHub — Azka Hafizh"
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 6,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Resume — Azka Hafizh"
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 1,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 19,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Obsidian Agent Bridge — Azka Hafizh"
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Survive the Random Chaos — Azka Hafizh"
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Cinematic Code Lyrics — Azka Hafizh"
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Motion Graphics Agent Skill — Azka Hafizh"
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "PPM Printing Service System — Azka Hafizh"
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Campus Canteen — Azka Hafizh"
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 20,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "AI Agent Workspace — Azka Hafizh"
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "3D Coin Collector — Azka Hafizh"
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "desktop",
+      "count": 15,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Gas Leak Alert — Azka Hafizh"
+    },
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 7,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 11,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "All projects — Azka Hafizh"
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 14,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Credentials — Azka Hafizh"
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 4,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 3,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "GitHub — Azka Hafizh"
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 6,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Resume — Azka Hafizh"
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 1,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 19,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Obsidian Agent Bridge — Azka Hafizh"
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Survive the Random Chaos — Azka Hafizh"
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Cinematic Code Lyrics — Azka Hafizh"
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Motion Graphics Agent Skill — Azka Hafizh"
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "PPM Printing Service System — Azka Hafizh"
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Campus Canteen — Azka Hafizh"
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 20,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "AI Agent Workspace — Azka Hafizh"
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "3D Coin Collector — Azka Hafizh"
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "mobile",
+      "count": 15,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Gas Leak Alert — Azka Hafizh"
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 7,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 11,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "All projects — Azka Hafizh"
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 14,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Credentials — Azka Hafizh"
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 4,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 3,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "GitHub — Azka Hafizh"
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 6,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Resume — Azka Hafizh"
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 1,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 19,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Obsidian Agent Bridge — Azka Hafizh"
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Survive the Random Chaos — Azka Hafizh"
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Cinematic Code Lyrics — Azka Hafizh"
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Motion Graphics Agent Skill — Azka Hafizh"
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "PPM Printing Service System — Azka Hafizh"
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Campus Canteen — Azka Hafizh"
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 20,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "AI Agent Workspace — Azka Hafizh"
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "3D Coin Collector — Azka Hafizh"
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "desktop",
+      "count": 15,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Gas Leak Alert — Azka Hafizh"
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 7,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 11,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "All projects — Azka Hafizh"
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 14,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Credentials — Azka Hafizh"
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 4,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 3,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "GitHub — Azka Hafizh"
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 28,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 6,
+        "nav": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Resume — Azka Hafizh"
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 1,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Azka Hafizh — Software, AI, and creative technology"
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 19,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Obsidian Agent Bridge — Azka Hafizh"
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Survive the Random Chaos — Azka Hafizh"
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Cinematic Code Lyrics — Azka Hafizh"
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Motion Graphics Agent Skill — Azka Hafizh"
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "PPM Printing Service System — Azka Hafizh"
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Campus Canteen — Azka Hafizh"
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 20,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "AI Agent Workspace — Azka Hafizh"
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 17,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "3D Coin Collector — Azka Hafizh"
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "mobile",
+      "count": 15,
+      "h1": 1,
+      "first": 1,
+      "jumps": [],
+      "landmarks": {
+        "header": 2,
+        "nav": 3,
+        "main": 1,
+        "footer": 1
+      },
+      "lang": "en",
+      "title": "Gas Leak Alert — Azka Hafizh"
+    }
+  ],
+  "focusVisible": [
+    {
+      "element": "skip-link",
+      "text": "Skip to content",
+      "outlineStyle": "solid",
+      "outlineWidth": 2,
+      "outlineColor": "rgb(37, 99, 235)",
+      "rect": {
+        "x": 12,
+        "y": 7.704648017883301,
+        "width": 126.796875,
+        "height": 43.59375,
+        "top": 7.704648017883301,
+        "right": 138.796875,
+        "bottom": 51.2983980178833,
+        "left": 12
+      }
+    },
+    {
+      "element": "tab-2",
+      "tag": "A",
+      "text": "AHAzka HafizhSoftware builde",
+      "outlineStyle": "solid",
+      "outlineWidth": 2,
+      "outlineOffset": "3px"
+    },
+    {
+      "element": "tab-3",
+      "tag": "A",
+      "text": "Work",
+      "outlineStyle": "solid",
+      "outlineWidth": 2,
+      "outlineOffset": "3px"
+    },
+    {
+      "element": "tab-4",
+      "tag": "A",
+      "text": "Projects",
+      "outlineStyle": "solid",
+      "outlineWidth": 2,
+      "outlineOffset": "3px"
+    },
+    {
+      "element": "tab-5",
+      "tag": "A",
+      "text": "GitHub",
+      "outlineStyle": "solid",
+      "outlineWidth": 2,
+      "outlineOffset": "3px"
+    }
+  ],
+  "reducedMotion": [
+    {
+      "theme": "light",
+      "viewport": "desktop",
+      "active": [],
+      "scroll": "auto",
+      "visible": true,
+      "overflow": 0
+    },
+    {
+      "theme": "light",
+      "viewport": "mobile",
+      "active": [],
+      "scroll": "auto",
+      "visible": true,
+      "overflow": 0
+    },
+    {
+      "theme": "dark",
+      "viewport": "desktop",
+      "active": [],
+      "scroll": "auto",
+      "visible": true,
+      "overflow": 0
+    },
+    {
+      "theme": "dark",
+      "viewport": "mobile",
+      "active": [],
+      "scroll": "auto",
+      "visible": true,
+      "overflow": 0
+    }
+  ],
+  "interactiveStates": [
+    {
+      "state": "/projects-empty",
+      "checked": true
+    },
+    {
+      "state": "/credentials-empty",
+      "checked": true
+    },
+    {
+      "state": "/github-empty",
+      "checked": true
+    }
+  ]
+}

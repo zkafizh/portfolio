@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-12-24T04:54:29.823Z",
+  "base": "http://localhost:3100",
+  "playwrightVersion": "1.66.0-alpha-2026-11-18",
+  "browsers": {
+    "chromium": {
+      "available": true,
+      "version": "159.0.8154.6"
+    },
+    "firefox": {
+      "available": false,
+      "error": "browserType.launch: Executable doesn't exist at home:\\AppData\\Local\\ms-playwright\\firefox-1578\\firefox\\firefox.exe",
+      "estimatedInstallDownloadMiB": 90
+    },
+    "webkit": {
+      "available": false,
+      "error": "browserType.launch: Executable doesn't exist at home:\\AppData\\Local\\ms-playwright\\webkit-2395\\Playwright.exe",
+      "estimatedInstallDownloadMiB": 95
+    }
+  },
+  "chromium": {
+    "checks": [
+      {
+        "name": "Chromium desktop light: all 15 routes have 1 h1/main, theme, title, no overflow and no console errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "Chromium desktop dark: all 15 routes have 1 h1/main, theme, title, no overflow and no console errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "Chromium mobile light: all 15 routes have 1 h1/main, theme, title, no overflow and no console errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "Chromium mobile dark: all 15 routes have 1 h1/main, theme, title, no overflow and no console errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "Chromium terminal help works and retains focus",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Chromium stage `/` shortcut and game filter yield 2 tabs",
+        "pass": true,
+        "detail": "2"
+      },
+      {
+        "name": "Chromium stage empty state clear restores 9 tabs and focus",
+        "pass": true,
+        "detail": "{\"tabs\":9,\"focus\":\"ph-stage-search\"}"
+      },
+      {
+        "name": "Chromium stage ArrowDown selects Survive the Random Chaos",
+        "pass": true,
+        "detail": "{\"selected\":\"ph-tab-survive-the-random-chaos\",\"title\":\"Survive the Random Chaos\"}"
+      },
+      {
+        "name": "Chromium theme switch to dark persists after reload",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Chromium certificate dialog opens, focuses inside and loads the image",
+        "pass": true,
+        "detail": "{\"open\":true,\"focusInside\":true,\"image\":true}"
+      },
+      {
+        "name": "Chromium Escape closes certificate dialog and restores focus",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Chromium mobile menu opens with focus trap state, inert main and scroll lock",
+        "pass": true,
+        "detail": "{\"open\":true,\"focusInside\":true,\"inert\":true,\"overflow\":\"hidden\"}"
+      },
+      {
+        "name": "Chromium Escape closes mobile menu and restores trigger focus",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Chromium reduced-motion collapses animation and smooth scroll",
+        "pass": true,
+        "detail": "{\"duration\":\"1e-05s\",\"scroll\":\"auto\"}"
+      },
+      {
+        "name": "Chromium flow produced no console or page errors",
+        "pass": true,
+        "detail": "[]"
+      }
+    ],
+    "summary": {
+      "total": 15,
+      "passed": 15,
+      "failed": 0
+    }
+  },
+  "notes": "Chromium is Playwright-bundled Chromium, separate from Edge CDP runs. WebKit is not native Safari; Firefox/WebKit binaries were not installed. Browser emulation is not physical-device testing."
+}

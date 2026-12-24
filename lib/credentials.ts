@@ -5,9 +5,9 @@ import type {
 } from "@/content/credential-types";
 
 export const credentialCategoryMeta: Record<CredentialCategory, string> = {
-  "technical-learning": "Technical Learning",
-  "business-professional": "Business & Professional Development",
-  "organization-community": "Organization & Community",
+  "technical-learning": "Technical learning",
+  "business-professional": "Business & professional development",
+  "organization-community": "Organization & community",
 };
 
 export const credentialTypeMeta: Record<CredentialType, string> = {

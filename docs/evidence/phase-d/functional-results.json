@@ -1,0 +1,2335 @@
+{
+  "generatedAt": "2026-12-18T13:16:19.938Z",
+  "total": 454,
+  "passed": 454,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "route /",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/obsidian-agent-bridge",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/survive-the-random-chaos",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/cinematic-code-lyrics",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/motion-graphics-agent-skill",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/ppm-printing-service",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/campus-canteen",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/ai-agent-workspace",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/coin-collector",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /projects/gas-leak-alert",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /credentials",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /github",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /resume",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "14 sitemap routes",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "name": "sitemap contains all 14 routes",
+      "pass": true,
+      "detail": "14 paths"
+    },
+    {
+      "name": "invalid route /projects/not-a-real-project returns 404",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "invalid route /projects/unknown-slug returns 404",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "invalid route /this-route-does-not-exist returns 404",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "public CV accessible",
+      "pass": true,
+      "detail": "200 application/pdf"
+    },
+    {
+      "name": "private CV inaccessible /cv/Muhammad-Azka-Hafizh-CV.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV inaccessible /cv/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV inaccessible /cv/Muhammad-Azka-Hafizh-CV-Modern.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV inaccessible /cv/Muhammad-Azka-Hafizh-CV-Private.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV inaccessible /cv/Muhammad-Azka-Hafizh-CV-ATS.docx",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV inaccessible /local-deliverables/CV/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "GitHub API normalized",
+      "pass": true,
+      "detail": "{\"status\":200,\"repos\":6,\"publicRepos\":6,\"source\":\"live\"}"
+    },
+    {
+      "name": "projects h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "projects primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "projects canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects"
+    },
+    {
+      "name": "all nine projects rendered",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "name": "projects featured order preserved",
+      "pass": true,
+      "detail": "[\"Obsidian Agent Bridge\",\"Survive the Random Chaos\",\"Cinematic Code Lyrics\",\"Motion Graphics Agent Skill\",\"PPM Printing Service System\",\"Campus Canteen\",\"AI Agent Workspace\",\"3D Coin Collector\",\"Gas Leak Alert\"]"
+    },
+    {
+      "name": "initial result count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "result count live region",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "eight discipline filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "three sort options",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filter All",
+      "pass": true,
+      "detail": "9 of 9 projects"
+    },
+    {
+      "name": "filter All aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter Web",
+      "pass": true,
+      "detail": "1 of 9 projects"
+    },
+    {
+      "name": "filter Web aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter Mobile",
+      "pass": true,
+      "detail": "2 of 9 projects"
+    },
+    {
+      "name": "filter Mobile aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter AI & automation",
+      "pass": true,
+      "detail": "4 of 9 projects"
+    },
+    {
+      "name": "filter AI & automation aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter Game",
+      "pass": true,
+      "detail": "2 of 9 projects"
+    },
+    {
+      "name": "filter Game aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter Creative coding",
+      "pass": true,
+      "detail": "2 of 9 projects"
+    },
+    {
+      "name": "filter Creative coding aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter IoT",
+      "pass": true,
+      "detail": "1 of 9 projects"
+    },
+    {
+      "name": "filter IoT aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "filter Academic",
+      "pass": true,
+      "detail": "3 of 9 projects"
+    },
+    {
+      "name": "filter Academic aria-pressed",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "AI filter titles",
+      "pass": true,
+      "detail": "[\"Obsidian Agent Bridge\",\"Cinematic Code Lyrics\",\"Motion Graphics Agent Skill\",\"AI Agent Workspace\"]"
+    },
+    {
+      "name": "search android count",
+      "pass": true,
+      "detail": "2 of 9 projects"
+    },
+    {
+      "name": "search android titles",
+      "pass": true,
+      "detail": "[\"Campus Canteen\",\"Gas Leak Alert\"]"
+    },
+    {
+      "name": "clear search empties query",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clear search keeps input focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search sqlite count",
+      "pass": true,
+      "detail": "1 of 9 projects"
+    },
+    {
+      "name": "filter + search combination",
+      "pass": true,
+      "detail": "{\"count\":\"2 of 9 projects\",\"titles\":[\"Cinematic Code Lyrics\",\"Motion Graphics Agent Skill\"]}"
+    },
+    {
+      "name": "sort name A-Z",
+      "pass": true,
+      "detail": "3D Coin Collector ... Survive the Random Chaos"
+    },
+    {
+      "name": "sort newest preserves order ties",
+      "pass": true,
+      "detail": "Obsidian Agent Bridge ... Gas Leak Alert"
+    },
+    {
+      "name": "empty state count",
+      "pass": true,
+      "detail": "0 of 9 projects"
+    },
+    {
+      "name": "empty state message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset empty state",
+      "pass": true,
+      "detail": "9 of 9 projects"
+    },
+    {
+      "name": "reset returns focus to search",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "obsidian-agent-bridge: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: h1 title",
+      "pass": true,
+      "detail": "Obsidian Agent Bridge"
+    },
+    {
+      "name": "obsidian-agent-bridge: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Obsidian Agent Bridge"
+    },
+    {
+      "name": "obsidian-agent-bridge: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/obsidian-agent-bridge"
+    },
+    {
+      "name": "obsidian-agent-bridge: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: Open Graph title",
+      "pass": true,
+      "detail": "Obsidian Agent Bridge — Azka Hafizh"
+    },
+    {
+      "name": "obsidian-agent-bridge: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "obsidian-agent-bridge: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: gallery image count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "obsidian-agent-bridge: gallery video count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "obsidian-agent-bridge: video 1 controls/preload/poster",
+      "pass": true,
+      "detail": "{\"controls\":true,\"preload\":\"none\",\"poster\":\"/media/oab-launch-poster.jpg\",\"src\":\"/media/oab-review-cut-v31-primary.mp4\",\"width\":\"1920\",\"height\":\"1080\"}"
+    },
+    {
+      "name": "obsidian-agent-bridge: project links count",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "obsidian-agent-bridge: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: rail links count",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "obsidian-agent-bridge: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "obsidian-agent-bridge: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "obsidian-agent-bridge: previous/next",
+      "pass": true,
+      "detail": "PreviousGas Leak Alert | NextSurvive the Random Chaos"
+    },
+    {
+      "name": "obsidian-agent-bridge: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/gas-leak-alert | /projects/survive-the-random-chaos"
+    },
+    {
+      "name": "obsidian-agent-bridge: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "sticky metadata rail usable at desktop",
+      "pass": true,
+      "detail": "{\"headerBottom\":73,\"railTop\":96,\"railBottom\":760.953125,\"railLeft\":966.65625,\"contentRight\":910.65625,\"viewportHeight\":900,\"position\":\"sticky\"}"
+    },
+    {
+      "name": "survive-the-random-chaos: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "survive-the-random-chaos: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: h1 title",
+      "pass": true,
+      "detail": "Survive the Random Chaos"
+    },
+    {
+      "name": "survive-the-random-chaos: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Survive the Random Chaos"
+    },
+    {
+      "name": "survive-the-random-chaos: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos"
+    },
+    {
+      "name": "survive-the-random-chaos: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: Open Graph title",
+      "pass": true,
+      "detail": "Survive the Random Chaos — Azka Hafizh"
+    },
+    {
+      "name": "survive-the-random-chaos: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "survive-the-random-chaos: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: gallery image count",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "survive-the-random-chaos: gallery video count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "survive-the-random-chaos: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: gallery image 2 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: gallery image 3 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: gallery image 4 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: project links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "survive-the-random-chaos: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: rail links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "survive-the-random-chaos: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "survive-the-random-chaos: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "survive-the-random-chaos: previous/next",
+      "pass": true,
+      "detail": "PreviousObsidian Agent Bridge | NextCinematic Code Lyrics"
+    },
+    {
+      "name": "survive-the-random-chaos: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/obsidian-agent-bridge | /projects/cinematic-code-lyrics"
+    },
+    {
+      "name": "survive-the-random-chaos: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "cinematic-code-lyrics: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: h1 title",
+      "pass": true,
+      "detail": "Cinematic Code Lyrics"
+    },
+    {
+      "name": "cinematic-code-lyrics: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Cinematic Code Lyrics"
+    },
+    {
+      "name": "cinematic-code-lyrics: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics"
+    },
+    {
+      "name": "cinematic-code-lyrics: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: Open Graph title",
+      "pass": true,
+      "detail": "Cinematic Code Lyrics — Azka Hafizh"
+    },
+    {
+      "name": "cinematic-code-lyrics: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: gallery image count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: gallery video count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: video 1 controls/preload/poster",
+      "pass": true,
+      "detail": "{\"controls\":true,\"preload\":\"none\",\"poster\":\"/images/cinematic-poster.webp\",\"src\":\"/media/cinematic-preview.mp4\",\"width\":\"540\",\"height\":\"960\"}"
+    },
+    {
+      "name": "cinematic-code-lyrics: project links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: rail links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "cinematic-code-lyrics: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "cinematic-code-lyrics: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cinematic-code-lyrics: previous/next",
+      "pass": true,
+      "detail": "PreviousSurvive the Random Chaos | NextMotion Graphics Agent Skill"
+    },
+    {
+      "name": "cinematic-code-lyrics: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/survive-the-random-chaos | /projects/motion-graphics-agent-skill"
+    },
+    {
+      "name": "cinematic-code-lyrics: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "motion-graphics-agent-skill: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "motion-graphics-agent-skill: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: h1 title",
+      "pass": true,
+      "detail": "Motion Graphics Agent Skill"
+    },
+    {
+      "name": "motion-graphics-agent-skill: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Motion Graphics Agent Skill"
+    },
+    {
+      "name": "motion-graphics-agent-skill: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill"
+    },
+    {
+      "name": "motion-graphics-agent-skill: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: Open Graph title",
+      "pass": true,
+      "detail": "Motion Graphics Agent Skill — Azka Hafizh"
+    },
+    {
+      "name": "motion-graphics-agent-skill: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "motion-graphics-agent-skill: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: gallery image count",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "motion-graphics-agent-skill: gallery video count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "motion-graphics-agent-skill: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: gallery image 2 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: video 1 controls/preload/poster",
+      "pass": true,
+      "detail": "{\"controls\":true,\"preload\":\"none\",\"poster\":\"/images/motion-poster.webp\",\"src\":\"/media/motion-hello-reel.mp4\",\"width\":\"540\",\"height\":\"960\"}"
+    },
+    {
+      "name": "motion-graphics-agent-skill: project links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "motion-graphics-agent-skill: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: rail links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "motion-graphics-agent-skill: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "motion-graphics-agent-skill: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "motion-graphics-agent-skill: previous/next",
+      "pass": true,
+      "detail": "PreviousCinematic Code Lyrics | NextPPM Printing Service System"
+    },
+    {
+      "name": "motion-graphics-agent-skill: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/cinematic-code-lyrics | /projects/ppm-printing-service"
+    },
+    {
+      "name": "motion-graphics-agent-skill: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "ppm-printing-service: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "ppm-printing-service: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: h1 title",
+      "pass": true,
+      "detail": "PPM Printing Service System"
+    },
+    {
+      "name": "ppm-printing-service: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/PPM Printing Service System"
+    },
+    {
+      "name": "ppm-printing-service: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/ppm-printing-service"
+    },
+    {
+      "name": "ppm-printing-service: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: Open Graph title",
+      "pass": true,
+      "detail": "PPM Printing Service System — Azka Hafizh"
+    },
+    {
+      "name": "ppm-printing-service: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "ppm-printing-service: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: gallery image count",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "ppm-printing-service: gallery video count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "ppm-printing-service: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: gallery image 2 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: gallery image 3 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: gallery image 4 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: gallery image 5 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: project links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "ppm-printing-service: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: rail links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "ppm-printing-service: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "ppm-printing-service: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ppm-printing-service: previous/next",
+      "pass": true,
+      "detail": "PreviousMotion Graphics Agent Skill | NextCampus Canteen"
+    },
+    {
+      "name": "ppm-printing-service: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/motion-graphics-agent-skill | /projects/campus-canteen"
+    },
+    {
+      "name": "ppm-printing-service: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "campus-canteen: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "campus-canteen: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: h1 title",
+      "pass": true,
+      "detail": "Campus Canteen"
+    },
+    {
+      "name": "campus-canteen: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Campus Canteen"
+    },
+    {
+      "name": "campus-canteen: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/campus-canteen"
+    },
+    {
+      "name": "campus-canteen: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: Open Graph title",
+      "pass": true,
+      "detail": "Campus Canteen — Azka Hafizh"
+    },
+    {
+      "name": "campus-canteen: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "campus-canteen: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: gallery image count",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "campus-canteen: gallery video count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "campus-canteen: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: gallery image 2 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: gallery image 3 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: gallery image 4 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: project links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "campus-canteen: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: rail links count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "campus-canteen: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "campus-canteen: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "campus-canteen: previous/next",
+      "pass": true,
+      "detail": "PreviousPPM Printing Service System | NextAI Agent Workspace"
+    },
+    {
+      "name": "campus-canteen: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/ppm-printing-service | /projects/ai-agent-workspace"
+    },
+    {
+      "name": "campus-canteen: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "ai-agent-workspace: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "ai-agent-workspace: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: h1 title",
+      "pass": true,
+      "detail": "AI Agent Workspace"
+    },
+    {
+      "name": "ai-agent-workspace: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/AI Agent Workspace"
+    },
+    {
+      "name": "ai-agent-workspace: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/ai-agent-workspace"
+    },
+    {
+      "name": "ai-agent-workspace: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: Open Graph title",
+      "pass": true,
+      "detail": "AI Agent Workspace — Azka Hafizh"
+    },
+    {
+      "name": "ai-agent-workspace: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: overview headings",
+      "pass": true,
+      "detail": "[\"Problem\",\"System\",\"Safeguards\",\"Progression\"]"
+    },
+    {
+      "name": "ai-agent-workspace: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "ai-agent-workspace: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: project links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "ai-agent-workspace: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: rail links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "ai-agent-workspace: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "ai-agent-workspace: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ai-agent-workspace: previous/next",
+      "pass": true,
+      "detail": "PreviousCampus Canteen | Next3D Coin Collector"
+    },
+    {
+      "name": "ai-agent-workspace: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/campus-canteen | /projects/coin-collector"
+    },
+    {
+      "name": "ai-agent-workspace: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Overview\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Limitations\"]"
+    },
+    {
+      "name": "coin-collector: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "coin-collector: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: h1 title",
+      "pass": true,
+      "detail": "3D Coin Collector"
+    },
+    {
+      "name": "coin-collector: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/3D Coin Collector"
+    },
+    {
+      "name": "coin-collector: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/coin-collector"
+    },
+    {
+      "name": "coin-collector: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: Open Graph title",
+      "pass": true,
+      "detail": "3D Coin Collector — Azka Hafizh"
+    },
+    {
+      "name": "coin-collector: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: hero media presence",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "coin-collector: hero image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: gallery image count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "coin-collector: gallery video count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "coin-collector: gallery image 1 loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: project links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "coin-collector: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: rail links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "coin-collector: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "coin-collector: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coin-collector: previous/next",
+      "pass": true,
+      "detail": "PreviousAI Agent Workspace | NextGas Leak Alert"
+    },
+    {
+      "name": "coin-collector: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/ai-agent-workspace | /projects/gas-leak-alert"
+    },
+    {
+      "name": "coin-collector: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Evidence\",\"Limitations\"]"
+    },
+    {
+      "name": "gas-leak-alert: one h1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "gas-leak-alert: one main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: h1 title",
+      "pass": true,
+      "detail": "Gas Leak Alert"
+    },
+    {
+      "name": "gas-leak-alert: primary nav current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: breadcrumb",
+      "pass": true,
+      "detail": "Home/All projects/Gas Leak Alert"
+    },
+    {
+      "name": "gas-leak-alert: canonical",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/projects/gas-leak-alert"
+    },
+    {
+      "name": "gas-leak-alert: CreativeWork JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: Open Graph title",
+      "pass": true,
+      "detail": "Gas Leak Alert — Azka Hafizh"
+    },
+    {
+      "name": "gas-leak-alert: metadata rail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: metadata note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: mobile-order-safe DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-objectives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-challenges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-testing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: section case-limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: overview section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: metrics count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: hero media presence",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "gas-leak-alert: no-media placeholder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: evidence section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: view gallery action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: project links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "gas-leak-alert: no public link label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: rail links count",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "gas-leak-alert: related projects",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "gas-leak-alert: pagination links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gas-leak-alert: previous/next",
+      "pass": true,
+      "detail": "Previous3D Coin Collector | NextObsidian Agent Bridge"
+    },
+    {
+      "name": "gas-leak-alert: previous/next hrefs",
+      "pass": true,
+      "detail": "/projects/coin-collector | /projects/obsidian-agent-bridge"
+    },
+    {
+      "name": "gas-leak-alert: sentence-case section headings",
+      "pass": true,
+      "detail": "[\"Project record\",\"Objectives\",\"Implemented\",\"Architecture\",\"Technical decisions\",\"Verification\",\"Limitations\",\"Related projects\"]"
+    },
+    {
+      "name": "internal link /",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /github",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /credentials",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/obsidian-agent-bridge",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/survive-the-random-chaos",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/cinematic-code-lyrics",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/motion-graphics-agent-skill",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/ppm-printing-service",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/campus-canteen",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/ai-agent-workspace",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/coin-collector",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/gas-leak-alert",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /resume",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "external link https://github.com/zkafizh/obsidian-agent-bridge",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "external link https://github.com/zkafizh/obsidian-agent-bridge/releases/tag/v0.1.0",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "external link https://github.com/zkafizh/cinematic-code-lyrics",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "external link https://github.com/zkafizh/motion-graphics-agent-skill",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "external link https://github.com/zkafizh/CanteenApp",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /images/obsidian-agent-bridge.svg",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /media/oab-launch-poster.jpg",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /media/oab-review-cut-v31-primary.mp4",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fsurvive-lobby.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-soup.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-duck.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-receipt.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fsurvive-barcode.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcinematic-poster.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcinematic-frame.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /images/cinematic-poster.webp",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /media/cinematic-preview.mp4",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fmotion-poster.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fmotion-before-after.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fmotion-demo.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /images/motion-poster.webp",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /media/motion-hello-reel.mp4",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fppm.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fppm-order.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fppm-payment.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fppm-queue.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fppm-admin.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fppm-mobile.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcanteen.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-menu.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-detail.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-cart.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-orders.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /images/ai-workspace-architecture.svg",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcoin-final.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "media asset /_next/image?url=%2Fimages%2Fcase-studies%2Fcoin-win.webp&w=3840&q=75",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "homepage terminal help",
+      "pass": true,
+      "detail": "$helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "homepage terminal contact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage terminal clear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage six evidence disclosures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage evidence disclosure opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage copy email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "single theme-color meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark persists after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark persists across navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme light persists after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme system follows OS change",
+      "pass": true,
+      "detail": "dark -> light"
+    },
+    {
+      "name": "mobile menu trigger visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile header hides desktop nav",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu sets inert background",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu locks body scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu contains focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu eight links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu Escape closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu returns focus to trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu removes inert",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile metadata reads before objectives",
+      "pass": true,
+      "detail": "{\"asideTop\":858.953125,\"objTop\":1563.90625}"
+    },
+    {
+      "name": "no console errors or hydration warnings",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "consoleMessages": [],
+  "mediaUrls": [
+    "/_next/image?url=%2Fimages%2Fcanteen.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-cart.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-detail.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-menu.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcanteen-orders.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcinematic-frame.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fcoin-win.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fmotion-before-after.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fmotion-demo.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fppm-admin.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fppm-mobile.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fppm-order.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fppm-payment.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fppm-queue.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-duck.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-receipt.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcase-studies%2Fsurvive-soup.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcinematic-poster.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fcoin-final.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fmotion-poster.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fppm.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fsurvive-barcode.webp&w=3840&q=75",
+    "/_next/image?url=%2Fimages%2Fsurvive-lobby.webp&w=3840&q=75",
+    "/images/ai-workspace-architecture.svg",
+    "/images/cinematic-poster.webp",
+    "/images/motion-poster.webp",
+    "/images/obsidian-agent-bridge.svg",
+    "/media/cinematic-preview.mp4",
+    "/media/motion-hello-reel.mp4",
+    "/media/oab-launch-poster.jpg",
+    "/media/oab-review-cut-v31-primary.mp4"
+  ],
+  "internalLinks": [
+    "/",
+    "/credentials",
+    "/github",
+    "/projects",
+    "/projects/ai-agent-workspace",
+    "/projects/campus-canteen",
+    "/projects/cinematic-code-lyrics",
+    "/projects/coin-collector",
+    "/projects/gas-leak-alert",
+    "/projects/motion-graphics-agent-skill",
+    "/projects/obsidian-agent-bridge",
+    "/projects/ppm-printing-service",
+    "/projects/survive-the-random-chaos",
+    "/resume"
+  ],
+  "externalLinks": [
+    "https://github.com/zkafizh/CanteenApp",
+    "https://github.com/zkafizh/cinematic-code-lyrics",
+    "https://github.com/zkafizh/motion-graphics-agent-skill",
+    "https://github.com/zkafizh/obsidian-agent-bridge",
+    "https://github.com/zkafizh/obsidian-agent-bridge/releases/tag/v0.1.0"
+  ]
+}

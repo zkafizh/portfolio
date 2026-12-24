@@ -1,0 +1,434 @@
+{
+  "results": {
+    "responsive": [
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "innerWidth": 320,
+        "navVisible": false,
+        "navRect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "logoRect": {
+          "x": 20,
+          "y": 14,
+          "width": 120.78125,
+          "height": 44,
+          "top": 14,
+          "right": 140.78125,
+          "bottom": 58,
+          "left": 20
+        },
+        "controlsRect": {
+          "x": 256,
+          "y": 14,
+          "width": 44,
+          "height": 44,
+          "top": 14,
+          "right": 300,
+          "bottom": 58,
+          "left": 256
+        }
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "navVisible": false,
+        "navRect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "logoRect": {
+          "x": 20,
+          "y": 14,
+          "width": 120.78125,
+          "height": 44,
+          "top": 14,
+          "right": 140.78125,
+          "bottom": 58,
+          "left": 20
+        },
+        "controlsRect": {
+          "x": 326,
+          "y": 14,
+          "width": 44,
+          "height": 44,
+          "top": 14,
+          "right": 370,
+          "bottom": 58,
+          "left": 326
+        }
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "navVisible": false,
+        "navRect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "logoRect": {
+          "x": 32,
+          "y": 14,
+          "width": 147.5625,
+          "height": 44,
+          "top": 14,
+          "right": 179.5625,
+          "bottom": 58,
+          "left": 32
+        },
+        "controlsRect": {
+          "x": 692,
+          "y": 14,
+          "width": 44,
+          "height": 44,
+          "top": 14,
+          "right": 736,
+          "bottom": 58,
+          "left": 692
+        }
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "navVisible": true,
+        "navRect": {
+          "x": 242.796875,
+          "y": 14,
+          "width": 543.96875,
+          "height": 44,
+          "top": 14,
+          "right": 786.765625,
+          "bottom": 58,
+          "left": 242.796875
+        },
+        "logoRect": {
+          "x": 32,
+          "y": 14,
+          "width": 147.5625,
+          "height": 44,
+          "top": 14,
+          "right": 179.5625,
+          "bottom": 58,
+          "left": 32
+        },
+        "controlsRect": {
+          "x": 850,
+          "y": 11,
+          "width": 142,
+          "height": 50,
+          "top": 11,
+          "right": 992,
+          "bottom": 61,
+          "left": 850
+        }
+      },
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "navVisible": true,
+        "navRect": {
+          "x": 450.796875,
+          "y": 14,
+          "width": 543.96875,
+          "height": 44,
+          "top": 14,
+          "right": 994.765625,
+          "bottom": 58,
+          "left": 450.796875
+        },
+        "logoRect": {
+          "x": 92,
+          "y": 14,
+          "width": 147.5625,
+          "height": 44,
+          "top": 14,
+          "right": 239.5625,
+          "bottom": 58,
+          "left": 92
+        },
+        "controlsRect": {
+          "x": 1206,
+          "y": 11,
+          "width": 142,
+          "height": 50,
+          "top": 11,
+          "right": 1348,
+          "bottom": 61,
+          "left": 1206
+        }
+      }
+    ],
+    "routes": {
+      "sitemapUrls": [
+        "https://zkafizh-portfolio.vercel.app",
+        "https://zkafizh-portfolio.vercel.app/projects",
+        "https://zkafizh-portfolio.vercel.app/credentials",
+        "https://zkafizh-portfolio.vercel.app/github",
+        "https://zkafizh-portfolio.vercel.app/resume",
+        "https://zkafizh-portfolio.vercel.app/projects/obsidian-agent-bridge",
+        "https://zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos",
+        "https://zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics",
+        "https://zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill",
+        "https://zkafizh-portfolio.vercel.app/projects/ppm-printing-service",
+        "https://zkafizh-portfolio.vercel.app/projects/campus-canteen",
+        "https://zkafizh-portfolio.vercel.app/projects/ai-agent-workspace",
+        "https://zkafizh-portfolio.vercel.app/projects/coin-collector",
+        "https://zkafizh-portfolio.vercel.app/projects/gas-leak-alert"
+      ],
+      "routeStatuses": [
+        {
+          "url": "https://zkafizh-portfolio.vercel.app",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/credentials",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/github",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/resume",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/obsidian-agent-bridge",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/survive-the-random-chaos",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/cinematic-code-lyrics",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/motion-graphics-agent-skill",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/ppm-printing-service",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/campus-canteen",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/ai-agent-workspace",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/coin-collector",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://zkafizh-portfolio.vercel.app/projects/gas-leak-alert",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        }
+      ],
+      "privateStatuses": [
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+          "status": 404
+        },
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV-ATS.docx",
+          "status": 404
+        },
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV-Modern.pdf",
+          "status": 404
+        },
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV-Modern.docx",
+          "status": 404
+        },
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV.docx",
+          "status": 404
+        },
+        {
+          "path": "/cv/Muhammad-Azka-Hafizh-CV-Public.docx",
+          "status": 404
+        }
+      ]
+    },
+    "contrast": {
+      "light": {
+        "theme": "light",
+        "brand": 17.69,
+        "role": 7.24,
+        "navActive": 4.95,
+        "navInactive": 7.24,
+        "themeActive": 6,
+        "themeInactive": 7.56,
+        "footerName": 4.95,
+        "footerTagline": 17.69,
+        "footerLink": 7.24,
+        "footerMeta": 5.73,
+        "inputBorder": {
+          "inner": 3.78,
+          "outer": 3.62
+        },
+        "activeChipText": 5.76,
+        "activeChipBorder": {
+          "inner": 4.44,
+          "outer": 4.95
+        },
+        "inactiveChipText": 7.24,
+        "inactiveChipBorder": {
+          "inner": 3.62,
+          "outer": 3.62
+        },
+        "mobile": {
+          "activeText": 6,
+          "inactiveText": 7.56,
+          "link": 17.69
+        }
+      },
+      "dark": {
+        "theme": "dark",
+        "brand": 18.35,
+        "role": 8.74,
+        "navActive": 5.36,
+        "navInactive": 8.74,
+        "themeActive": 6.23,
+        "themeInactive": 8.24,
+        "footerName": 5.36,
+        "footerTagline": 18.35,
+        "footerLink": 8.74,
+        "footerMeta": 6.37,
+        "inputBorder": {
+          "inner": 3.03,
+          "outer": 3.21
+        },
+        "activeChipText": 6.75,
+        "activeChipBorder": {
+          "inner": 4.66,
+          "outer": 5.36
+        },
+        "inactiveChipText": 8.74,
+        "inactiveChipBorder": {
+          "inner": 3.21,
+          "outer": 3.21
+        },
+        "mobile": {
+          "activeText": 6.23,
+          "inactiveText": 8.24,
+          "link": 18.35
+        }
+      }
+    },
+    "consoleMessages": [],
+    "consoleErrors": [],
+    "themes": {
+      "initial-system-light": {
+        "theme": "light",
+        "mode": "system",
+        "colorScheme": "light",
+        "meta": "#FAFAFA",
+        "stored": null,
+        "bodyBg": "rgb(250, 250, 250)"
+      },
+      "initial-system-dark": {
+        "theme": "dark",
+        "mode": "system",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": null,
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "select-dark": {
+        "theme": "dark",
+        "mode": "dark",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": "dark",
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "dark-after-reload": {
+        "theme": "dark",
+        "mode": "dark",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": "dark",
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "dark-after-navigation": {
+        "theme": "dark",
+        "mode": "dark",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": "dark",
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "system-change-to-dark": {
+        "theme": "dark",
+        "mode": "system",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": "system",
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "storage-blocked-initial": {
+        "theme": "dark",
+        "mode": "system",
+        "colorScheme": "dark",
+        "meta": "#0A0B0C",
+        "stored": "blocked",
+        "bodyBg": "rgb(10, 11, 12)"
+      },
+      "no-js-dark": {
+        "theme": null,
+        "bg": "rgb(10, 11, 12)",
+        "scheme": "dark"
+      }
+    }
+  },
+  "failures": []
+}

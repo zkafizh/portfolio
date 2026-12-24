@@ -1,0 +1,93 @@
+{
+  "totalRuns": 6,
+  "zeroViolationRuns": 6,
+  "totalViolations": 0,
+  "animatedElements": 0,
+  "transformedMotionElements": 0,
+  "overflowRuns": 0,
+  "badSemantics": 0,
+  "consoleErrors": [],
+  "results": [
+    {
+      "label": "home-desktop-light",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    },
+    {
+      "label": "home-mobile-dark",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    },
+    {
+      "label": "projects-desktop-dark",
+      "route": "/projects",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    },
+    {
+      "label": "credentials-mobile-light",
+      "route": "/credentials",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "action": "menu",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    },
+    {
+      "label": "dialog-desktop-light",
+      "route": "/credentials",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "action": "dialog",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    },
+    {
+      "label": "dialog-mobile-dark",
+      "route": "/credentials",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "action": "dialog",
+      "activeAnimations": [],
+      "transformedMotionEls": 0,
+      "overflow": false,
+      "h1": 1,
+      "main": 1,
+      "violations": []
+    }
+  ]
+}

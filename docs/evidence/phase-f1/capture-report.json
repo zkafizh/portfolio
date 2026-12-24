@@ -1,0 +1,1112 @@
+{
+  "generatedAt": "2026-12-23T10:26:35.759Z",
+  "base": "http://localhost:3100",
+  "screens": [
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "viewport": "desktop",
+      "hero": "editorial-desktop-light-hero.webp",
+      "full": [
+        "editorial-desktop-light-full.webp"
+      ],
+      "fullCssHeight": 11920,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "viewport": "mobile",
+      "hero": "editorial-mobile-light-hero.webp",
+      "full": [
+        "editorial-mobile-light-full-1.webp",
+        "editorial-mobile-light-full-2.webp",
+        "editorial-mobile-light-full-3.webp",
+        "editorial-mobile-light-full-4.webp",
+        "editorial-mobile-light-full-5.webp",
+        "editorial-mobile-light-full-6.webp",
+        "editorial-mobile-light-full-7.webp"
+      ],
+      "fullCssHeight": 19463,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "viewport": "desktop",
+      "hero": "editorial-desktop-dark-hero.webp",
+      "full": [
+        "editorial-desktop-dark-full.webp"
+      ],
+      "fullCssHeight": 11920,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "viewport": "mobile",
+      "hero": "editorial-mobile-dark-hero.webp",
+      "full": [
+        "editorial-mobile-dark-full-1.webp",
+        "editorial-mobile-dark-full-2.webp",
+        "editorial-mobile-dark-full-3.webp",
+        "editorial-mobile-dark-full-4.webp",
+        "editorial-mobile-dark-full-5.webp",
+        "editorial-mobile-dark-full-6.webp",
+        "editorial-mobile-dark-full-7.webp"
+      ],
+      "fullCssHeight": 19463,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "viewport": "desktop",
+      "hero": "showcase-desktop-light-hero.webp",
+      "full": [
+        "showcase-desktop-light-full.webp"
+      ],
+      "fullCssHeight": 7254,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "viewport": "mobile",
+      "hero": "showcase-mobile-light-hero.webp",
+      "full": [
+        "showcase-mobile-light-full-1.webp",
+        "showcase-mobile-light-full-2.webp",
+        "showcase-mobile-light-full-3.webp",
+        "showcase-mobile-light-full-4.webp"
+      ],
+      "fullCssHeight": 12756,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "viewport": "desktop",
+      "hero": "showcase-desktop-dark-hero.webp",
+      "full": [
+        "showcase-desktop-dark-full.webp"
+      ],
+      "fullCssHeight": 7254,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "viewport": "mobile",
+      "hero": "showcase-mobile-dark-hero.webp",
+      "full": [
+        "showcase-mobile-dark-full-1.webp",
+        "showcase-mobile-dark-full-2.webp",
+        "showcase-mobile-dark-full-3.webp",
+        "showcase-mobile-dark-full-4.webp"
+      ],
+      "fullCssHeight": 12756,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "viewport": "desktop",
+      "hero": "minimal-desktop-light-hero.webp",
+      "full": [
+        "minimal-desktop-light-full.webp"
+      ],
+      "fullCssHeight": 7159,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "viewport": "mobile",
+      "hero": "minimal-mobile-light-hero.webp",
+      "full": [
+        "minimal-mobile-light-full-1.webp",
+        "minimal-mobile-light-full-2.webp",
+        "minimal-mobile-light-full-3.webp",
+        "minimal-mobile-light-full-4.webp"
+      ],
+      "fullCssHeight": 10245,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "viewport": "desktop",
+      "hero": "minimal-desktop-dark-hero.webp",
+      "full": [
+        "minimal-desktop-dark-full.webp"
+      ],
+      "fullCssHeight": 7159,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "viewport": "mobile",
+      "hero": "minimal-mobile-dark-hero.webp",
+      "full": [
+        "minimal-mobile-dark-full-1.webp",
+        "minimal-mobile-dark-full-2.webp",
+        "minimal-mobile-dark-full-3.webp",
+        "minimal-mobile-dark-full-4.webp"
+      ],
+      "fullCssHeight": 10245,
+      "consoleErrors": []
+    }
+  ],
+  "checks": [
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "width": 320,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 21204,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 19463,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "width": 768,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 17397,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 15523,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 11920,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "width": 320,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 21204,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 19463,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "width": 768,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 17397,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 15523,
+      "consoleErrors": []
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept A · Editorial Developer — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 11920,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "width": 320,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 488
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 476
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 700
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 526
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "right": 540
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 688
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 13551,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 488
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 476
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 700
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 526
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "right": 540
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 688
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 12756,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "width": 768,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 947
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 935
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1203
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 985
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "right": 999
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1191
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10850,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1215
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1203
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1395
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 1253
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "right": 1267
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1383
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 9837,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7254,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "width": 320,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 488
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 476
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 700
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 526
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "right": 540
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 688
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 13551,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 488
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 476
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 700
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 526
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-success",
+          "right": 540
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 688
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 12756,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "width": 768,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 947
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 935
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1203
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 985
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "right": 999
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1191
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10850,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1215
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1203
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pb-tab",
+          "right": 1395
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-num",
+          "right": 1253
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-dot pb-tone-muted",
+          "right": 1267
+        },
+        {
+          "tag": "SPAN",
+          "cls": "pb-tab-title",
+          "right": 1383
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 9837,
+      "consoleErrors": []
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept B · Engineering Showcase — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7254,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "width": 320,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4162
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 1986
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 494
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 730
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 966
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1232
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10904,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4151
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 1974
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 483
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 718
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 954
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1221
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10245,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "width": 768,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4138
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 1962
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 941
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1208
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1467
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1726
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 9177,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4125
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 1949
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1195
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1454
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1713
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1949
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7001,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4113
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 1937
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1442
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1701
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1937
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 4113
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7159,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "width": 320,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4297
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 2121
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 393
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 629
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 865
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1101
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10904,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4287
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 2110
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 619
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 854
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1090
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1357
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 10245,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "width": 768,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4274
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 2098
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 842
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1077
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1344
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1603
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 9177,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "width": 1024,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4263
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 2086
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1066
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1333
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1592
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1851
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7001,
+      "consoleErrors": []
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "wide": [
+        {
+          "tag": "DIV",
+          "cls": "pc-ticker-track",
+          "right": 4250
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 2074
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1579
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 1838
+        },
+        {
+          "tag": "LI",
+          "cls": "",
+          "right": 2074
+        },
+        {
+          "tag": "UL",
+          "cls": "",
+          "right": 4250
+        }
+      ],
+      "h1": 1,
+      "main": 1,
+      "title": "Concept C · Experimental Minimalism — Phase F.1 prototype",
+      "lang": "en",
+      "scrollHeight": 7159,
+      "consoleErrors": []
+    }
+  ]
+}

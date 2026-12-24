@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { caseStudies } from "@/content/case-studies";
 import { projects } from "@/content/projects";
+import { defaultOgImage } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -27,6 +28,13 @@ export async function generateMetadata({
 
   if (!project || !caseStudy) return {};
 
+  const rasterMedia =
+    project.media &&
+    !("poster" in project.media) &&
+    /\.(png|jpe?g|webp|avif)$/i.test(project.media.src)
+      ? project.media
+      : null;
+
   return {
     title: project.title,
     description: caseStudy.lede,
@@ -36,22 +44,22 @@ export async function generateMetadata({
       title: `${project.title} — Azka Hafizh`,
       description: caseStudy.lede,
       url: `/projects/${project.slug}`,
-      images: project.media && !("poster" in project.media)
+      images: rasterMedia
         ? [
             {
-              url: project.media.src,
-              width: project.media.width,
-              height: project.media.height,
-              alt: project.media.alt,
+              url: rasterMedia.src,
+              width: rasterMedia.width,
+              height: rasterMedia.height,
+              alt: rasterMedia.alt,
             },
           ]
-        : undefined,
+        : [defaultOgImage],
     },
     twitter: {
-      card: project.media && !("poster" in project.media) ? "summary_large_image" : "summary",
+      card: rasterMedia ? "summary_large_image" : "summary",
       title: `${project.title} — Azka Hafizh`,
       description: caseStudy.lede,
-      images: project.media && !("poster" in project.media) ? [project.media.src] : undefined,
+      images: rasterMedia ? [rasterMedia.src] : [defaultOgImage.url],
     },
   };
 }

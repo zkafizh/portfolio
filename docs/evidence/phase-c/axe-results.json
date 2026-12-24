@@ -1,0 +1,412 @@
+{
+  "totalRuns": 28,
+  "totalViolations": 0,
+  "overflowCount": 0,
+  "badConsole": 0,
+  "results": [
+    {
+      "page": "home",
+      "route": "/",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "home",
+      "route": "/",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "home",
+      "route": "/",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "home",
+      "route": "/",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "projects",
+      "route": "/projects",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "projects",
+      "route": "/projects",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "projects",
+      "route": "/projects",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "projects",
+      "route": "/projects",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "case-study",
+      "route": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "case-study",
+      "route": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "case-study",
+      "route": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "case-study",
+      "route": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "credentials",
+      "route": "/credentials",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "credentials",
+      "route": "/credentials",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "credentials",
+      "route": "/credentials",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "credentials",
+      "route": "/credentials",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "github",
+      "route": "/github",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "github",
+      "route": "/github",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "github",
+      "route": "/github",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "github",
+      "route": "/github",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "resume",
+      "route": "/resume",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "resume",
+      "route": "/resume",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "resume",
+      "route": "/resume",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "resume",
+      "route": "/resume",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {
+        "overflow": false,
+        "h1": 1,
+        "main": 1
+      },
+      "consoleErrors": []
+    },
+    {
+      "page": "home-details-open",
+      "route": "/",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "violations": [],
+      "layout": {},
+      "consoleErrors": []
+    },
+    {
+      "page": "home-details-open",
+      "route": "/",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "violations": [],
+      "layout": {},
+      "consoleErrors": []
+    },
+    {
+      "page": "home-details-open",
+      "route": "/",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "violations": [],
+      "layout": {},
+      "consoleErrors": []
+    },
+    {
+      "page": "home-details-open",
+      "route": "/",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "violations": [],
+      "layout": {},
+      "consoleErrors": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-24T06:46:25.259Z",
+  "base": "http://localhost:3101",
+  "kind": "fallback",
+  "label": "network-failure",
+  "apiStatus": {
+    "source": "fallback",
+    "fetchedAt": null,
+    "snapshotAt": "2026-12-24",
+    "message": "GitHub profile request failed; showing the latest snapshot."
+  },
+  "repoCount": 6,
+  "starsOnOriginals": 2,
+  "repositoryNames": [
+    "CanteenApp",
+    "portfolio",
+    "obsidian-agent-bridge",
+    "cinematic-code-lyrics",
+    "motion-graphics-agent-skill",
+    "StudentApp"
+  ],
+  "githubFreshnessText": "Snapshot · GitHub unavailable Verified snapshot 2026-12-24 · GitHub profile request failed; showing the latest snapshot.",
+  "githubRepoRows": 6,
+  "githubFeaturedItems": 3,
+  "homepageUsesSnapshot": true,
+  "problems": [],
+  "passed": true
+}

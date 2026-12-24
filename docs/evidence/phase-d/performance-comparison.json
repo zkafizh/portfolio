@@ -1,0 +1,476 @@
+{
+  "generatedAt": "2026-12-18T13:23:43.599Z",
+  "method": "Lighthouse 13.8.0, local production server, mobile emulation, Edge headless; medians of three runs",
+  "baselinePhaseBProjects": {
+    "perf": 100,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "lcpMs": 900,
+    "tbtMs": 20,
+    "cls": 0,
+    "transferKiB": 350
+  },
+  "baselinePhaseCHome": {
+    "perf": 100,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "lcpMs": 900,
+    "tbtMs": 40,
+    "cls": 0,
+    "transferKiB": 344
+  },
+  "groups": {
+    "projects": {
+      "before": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 908,
+        "tbtMs": 89,
+        "cls": 0,
+        "transferBytes": 359019,
+        "transferKiB": 350.6,
+        "transferDeltaBytes": 0,
+        "individual": [
+          {
+            "perf": 88,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 908,
+            "tbt": 478,
+            "cls": 0,
+            "transfer": 359021
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 909,
+            "tbt": 26,
+            "cls": 0,
+            "transfer": 359019
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 906,
+            "tbt": 89,
+            "cls": 0,
+            "transfer": 359019
+          }
+        ]
+      },
+      "after": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 918,
+        "tbtMs": 87,
+        "cls": 0,
+        "transferBytes": 360324,
+        "transferKiB": 351.9,
+        "transferDeltaBytes": 1305,
+        "individual": [
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1053,
+            "tbt": 96,
+            "cls": 0,
+            "transfer": 360324
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 911,
+            "tbt": 54,
+            "cls": 0,
+            "transfer": 360324
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 918,
+            "tbt": 87,
+            "cls": 0,
+            "transfer": 360324
+          }
+        ]
+      }
+    },
+    "ai-agent-workspace": {
+      "before": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 908,
+        "tbtMs": 69,
+        "cls": 0,
+        "transferBytes": 339546,
+        "transferKiB": 331.6,
+        "transferDeltaBytes": 0,
+        "individual": [
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 907,
+            "tbt": 100,
+            "cls": 0,
+            "transfer": 339546
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 908,
+            "tbt": 67,
+            "cls": 0,
+            "transfer": 339546
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 908,
+            "tbt": 69,
+            "cls": 0,
+            "transfer": 339546
+          }
+        ]
+      },
+      "after": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1064,
+        "tbtMs": 114,
+        "cls": 0,
+        "transferBytes": 341892,
+        "transferKiB": 333.9,
+        "transferDeltaBytes": 2346,
+        "individual": [
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1059,
+            "tbt": 92,
+            "cls": 0,
+            "transfer": 341892
+          },
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1064,
+            "tbt": 241,
+            "cls": 0,
+            "transfer": 341892
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1066,
+            "tbt": 114,
+            "cls": 0,
+            "transfer": 341892
+          }
+        ]
+      }
+    },
+    "ppm-printing-service": {
+      "before": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1133,
+        "tbtMs": 31,
+        "cls": 0,
+        "transferBytes": 348715,
+        "transferKiB": 340.5,
+        "transferDeltaBytes": 0,
+        "individual": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1133,
+            "tbt": 28,
+            "cls": 0,
+            "transfer": 348715
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1135,
+            "tbt": 31,
+            "cls": 0,
+            "transfer": 348715
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1133,
+            "tbt": 41,
+            "cls": 0,
+            "transfer": 348715
+          }
+        ]
+      },
+      "after": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1136,
+        "tbtMs": 102,
+        "cls": 0,
+        "transferBytes": 350381,
+        "transferKiB": 342.2,
+        "transferDeltaBytes": 1666,
+        "individual": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1136,
+            "tbt": 39,
+            "cls": 0,
+            "transfer": 350381
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1140,
+            "tbt": 117,
+            "cls": 0,
+            "transfer": 350381
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1136,
+            "tbt": 102,
+            "cls": 0,
+            "transfer": 350381
+          }
+        ]
+      }
+    },
+    "obsidian-agent-bridge": {
+      "before": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1057,
+        "tbtMs": 32,
+        "cls": 0,
+        "transferBytes": 461299,
+        "transferKiB": 450.5,
+        "transferDeltaBytes": 0,
+        "individual": [
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1057,
+            "tbt": 165,
+            "cls": 0,
+            "transfer": 461299
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1058,
+            "tbt": 26,
+            "cls": 0,
+            "transfer": 461299
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1057,
+            "tbt": 32,
+            "cls": 0,
+            "transfer": 461299
+          }
+        ]
+      },
+      "after": {
+        "perf": 98,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1067,
+        "tbtMs": 163,
+        "cls": 0,
+        "transferBytes": 462965,
+        "transferKiB": 452.1,
+        "transferDeltaBytes": 1666,
+        "individual": [
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1067,
+            "tbt": 163,
+            "cls": 0,
+            "transfer": 462965
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1063,
+            "tbt": 138,
+            "cls": 0,
+            "transfer": 462965
+          },
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1096,
+            "tbt": 194,
+            "cls": 0,
+            "transfer": 462965
+          }
+        ]
+      },
+      "rerun": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 1080,
+        "tbtMs": 121,
+        "cls": 0,
+        "transferBytes": 462965,
+        "transferKiB": 452.1,
+        "transferDeltaBytes": 1666,
+        "individual": [
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1114,
+            "tbt": 121,
+            "cls": 0,
+            "transfer": 462965
+          },
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1065,
+            "tbt": 219,
+            "cls": 0,
+            "transfer": 462965
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 1080,
+            "tbt": 120,
+            "cls": 0,
+            "transfer": 462965
+          }
+        ]
+      }
+    },
+    "home": {
+      "after": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 966,
+        "tbtMs": 104,
+        "cls": 0,
+        "transferBytes": 352617,
+        "transferKiB": 344.4,
+        "transferDeltaBytes": null,
+        "individual": [
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 971,
+            "tbt": 131,
+            "cls": 0,
+            "transfer": 352617
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 957,
+            "tbt": 104,
+            "cls": 0,
+            "transfer": 352617
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcp": 966,
+            "tbt": 72,
+            "cls": 0,
+            "transfer": 352617
+          }
+        ]
+      }
+    }
+  }
+}

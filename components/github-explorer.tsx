@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight, Search, X } from "lucide-react";
-import { useMemo, useState } from "react";
+import { ChevronDown, Search, X } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
 import type { RepositorySummary } from "@/content/github-types";
 import { StatusBadge } from "@/components/status-badge";
 import {
@@ -42,6 +42,7 @@ export function GitHubExplorer({
   const [language, setLanguage] = useState("all");
   const [kind, setKind] = useState<RepoKindFilter>("all");
   const [sort, setSort] = useState<RepoSort>("recent");
+  const searchRef = useRef<HTMLInputElement>(null);
 
   const languages = useMemo(
     () => languageOptions(repositories),
@@ -74,144 +75,146 @@ export function GitHubExplorer({
     setLanguage("all");
     setKind("all");
     setSort("recent");
+    searchRef.current?.focus();
   }
 
   return (
-    <section aria-labelledby="github-explorer-title" className="border-t border-line">
-      <div className="mx-auto max-w-[1320px] px-5 pb-20 pt-8 md:px-8 lg:pb-28">
+    <section aria-labelledby="github-explorer-title" className="page-section page-section-tight">
+      <div className="page-wrap">
         <h2 id="github-explorer-title" className="sr-only">
           Repository explorer
         </h2>
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
-          <div>
-            <label
-              htmlFor="repo-search"
-              className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted"
-            >
-              Search repositories
-            </label>
-            <div className="relative mt-2">
-              <Search
-                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
-                aria-hidden="true"
-              />
-              <input
-                id="repo-search"
-                type="search"
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-                placeholder="Name, description, language, or topic"
-                autoComplete="off"
-                className="min-h-12 w-full border border-line bg-surface pl-11 pr-12 text-[15px] text-paper placeholder:text-muted focus-visible:border-accent"
-              />
-              {query ? (
-                <button
-                  type="button"
-                  onClick={() => setQuery("")}
-                  aria-label="Clear search"
-                  className="absolute right-1 top-1 inline-flex h-10 w-10 items-center justify-center text-muted transition-colors duration-200 hover:text-paper"
-                >
-                  <X className="h-4 w-4" aria-hidden="true" />
-                </button>
-              ) : null}
+        <div className="toolbar">
+          <div className="toolbar-grid toolbar-grid-repos">
+            <div className="field">
+              <label htmlFor="repo-search" className="field-label">
+                Search repositories
+              </label>
+              <div className="search-wrap">
+                <Search className="search-icon" aria-hidden="true" />
+                <input
+                  ref={searchRef}
+                  id="repo-search"
+                  type="search"
+                  value={query}
+                  onChange={(event) => setQuery(event.target.value)}
+                  placeholder="Name, description, language, or topic"
+                  autoComplete="off"
+                  className="input search-input"
+                />
+                {query ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setQuery("");
+                      searchRef.current?.focus();
+                    }}
+                    aria-label="Clear search"
+                    className="search-clear"
+                  >
+                    <X aria-hidden="true" />
+                  </button>
+                ) : null}
+              </div>
             </div>
-          </div>
 
-          <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
-            <div>
-              <label
-                htmlFor="repo-language"
-                className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted"
-              >
+            <div className="field">
+              <label htmlFor="repo-language" className="field-label">
                 Language
               </label>
-              <select
-                id="repo-language"
-                value={language}
-                onChange={(event) => setLanguage(event.target.value)}
-                className="mt-2 block min-h-12 border border-line bg-surface px-3 text-sm text-paper focus-visible:border-accent"
-              >
-                <option value="all">All languages</option>
-                {languages.map((option) => (
-                  <option key={option} value={option}>
-                    {option}
-                  </option>
-                ))}
-              </select>
+              <div className="select-wrap">
+                <select
+                  id="repo-language"
+                  value={language}
+                  onChange={(event) => setLanguage(event.target.value)}
+                  className="input select-input"
+                >
+                  <option value="all">All languages</option>
+                  {languages.map((option) => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
+                </select>
+                <ChevronDown className="select-icon" aria-hidden="true" />
+              </div>
             </div>
-            <div>
-              <label
-                htmlFor="repo-sort"
-                className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted"
-              >
+
+            <div className="field">
+              <label htmlFor="repo-sort" className="field-label">
                 Sort
               </label>
-              <select
-                id="repo-sort"
-                value={sort}
-                onChange={(event) => setSort(event.target.value as RepoSort)}
-                className="mt-2 block min-h-12 border border-line bg-surface px-3 text-sm text-paper focus-visible:border-accent"
-              >
-                {sortOptions.map((option) => (
-                  <option key={option.value} value={option.value}>
-                    {option.label}
-                  </option>
-                ))}
-              </select>
+              <div className="select-wrap">
+                <select
+                  id="repo-sort"
+                  value={sort}
+                  onChange={(event) =>
+                    setSort(event.target.value as RepoSort)
+                  }
+                  className="input select-input"
+                >
+                  {sortOptions.map((option) => (
+                    <option key={option.value} value={option.value}>
+                      {option.label}
+                    </option>
+                  ))}
+                </select>
+                <ChevronDown className="select-icon" aria-hidden="true" />
+              </div>
             </div>
+
             <p
               role="status"
               aria-live="polite"
               aria-atomic="true"
-              className="flex min-h-12 items-end border-b border-line pb-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted"
+              className="result-count toolbar-result"
             >
               {resultLabel}
             </p>
           </div>
-        </div>
 
-        <div
-          role="group"
-          aria-label="Filter repositories by origin"
-          className="mt-6 flex flex-wrap gap-2"
-        >
-          {kindOptions.map((option) => {
-            const active = kind === option.value;
-            return (
-              <button
-                key={option.value}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setKind(option.value)}
-                className={`inline-flex min-h-11 items-center gap-2 border px-3 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-200 ${
-                  active
-                    ? "border-accent bg-accent-soft text-accent"
-                    : "border-line text-muted hover:border-line-strong hover:text-paper"
-                }`}
-              >
-                {option.label}
-                <span aria-hidden="true" className="text-muted">
-                  {counts[option.value]}
-                </span>
-              </button>
-            );
-          })}
+          <div className="filter-row">
+            <span id="repo-kind-label" className="filter-label">
+              Kind
+            </span>
+            <div
+              role="group"
+              aria-labelledby="repo-kind-label"
+              className="filter-chips"
+            >
+              {kindOptions.map((option) => {
+                const active = kind === option.value;
+                return (
+                  <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => setKind(option.value)}
+                    className="chip"
+                  >
+                    {option.label}
+                    <span className="chip-count">{counts[option.value]}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         {results.length > 0 ? (
-          <ul className="mt-10 border-t border-line">
+          <ul className="gh-list">
             {results.map((repo) => {
               const caseSlug = caseStudySlugFor(repo.name);
               return (
-                <li key={repo.id || repo.name} className="border-b border-line">
-                  <article className="py-6">
-                    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <li key={repo.id || repo.name} className="gh-item">
+                  <article className="gh-row">
+                    <div className="gh-row-head">
                       <a
                         href={repo.htmlUrl}
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="font-mono text-[13px] font-medium text-paper transition-colors duration-200 hover:text-accent"
+                        className="gh-name"
                       >
                         {repo.name}
                       </a>
@@ -225,78 +228,73 @@ export function GitHubExplorer({
                               : "success"
                         }
                       />
-                      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                      <span className="gh-lang">
                         {repo.primaryLanguage ?? "Unknown language"}
                       </span>
-                      <span className="ml-auto font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                      <span className="gh-pushed">
                         {repo.pushedAt ? "Pushed" : "Updated"}{" "}
                         {formatRepoDate(repo)}
                       </span>
                     </div>
 
                     {repo.description ? (
-                      <p className="mt-3 max-w-[72ch] text-[15px] leading-[1.65] text-muted">
-                        {repo.description}
-                      </p>
+                      <p className="gh-desc">{repo.description}</p>
                     ) : (
-                      <p className="mt-3 text-sm italic text-muted">
+                      <p className="gh-desc is-empty">
                         No description provided.
                       </p>
                     )}
 
-                    <dl className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
-                      <div className="flex gap-2">
+                    <dl className="gh-facts">
+                      <div>
                         <dt>Stars</dt>
-                        <dd className="text-paper normal-case tracking-normal">{repo.stars}</dd>
+                        <dd>{repo.stars}</dd>
                       </div>
-                      <div className="flex gap-2">
+                      <div>
                         <dt>Forks</dt>
-                        <dd className="text-paper normal-case tracking-normal">{repo.forks}</dd>
+                        <dd>{repo.forks}</dd>
                       </div>
                       {repo.license ? (
-                        <div className="flex gap-2">
+                        <div>
                           <dt>License</dt>
-                          <dd className="text-paper normal-case tracking-normal">{repo.license}</dd>
+                          <dd>{repo.license}</dd>
                         </div>
                       ) : null}
                       {repo.topics.length > 0 ? (
-                        <div className="flex gap-2">
+                        <div>
                           <dt>Topics</dt>
-                          <dd className="normal-case tracking-normal text-muted">
+                          <dd className="gh-topics">
                             {repo.topics.join(", ")}
                           </dd>
                         </div>
                       ) : null}
                     </dl>
 
-                    <div className="mt-4 flex flex-wrap gap-2">
+                    <div className="gh-links">
                       <a
                         href={repo.htmlUrl}
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                        className="ph-link-quiet"
                       >
-                        GitHub
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        GitHub <span aria-hidden="true">↗</span>
                       </a>
                       {repo.homepage ? (
                         <a
                           href={repo.homepage}
                           target="_blank"
                           rel="noreferrer noopener"
-                          className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                          className="ph-link-quiet"
                         >
-                          Demo
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          Demo <span aria-hidden="true">↗</span>
                         </a>
                       ) : null}
                       {caseSlug ? (
                         <Link
                           href={`/projects/${caseSlug}`}
-                          className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                          className="ph-link-strong"
                         >
-                          Case study
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          Case study <span aria-hidden="true">→</span>
                         </Link>
                       ) : null}
                     </div>
@@ -306,17 +304,15 @@ export function GitHubExplorer({
             })}
           </ul>
         ) : (
-          <div className="mt-10 max-w-[52ch] border-y border-line py-12">
-            <p className="font-serif text-[2rem] leading-tight tracking-[-0.02em]">
-              No repositories match.
-            </p>
-            <p className="mt-3 text-[16px] leading-[1.65] text-muted">
+          <div className="empty-state">
+            <p className="empty-title">No repositories match.</p>
+            <p className="empty-copy">
               Try a broader search, another language, or reset the explorer.
             </p>
             <button
               type="button"
               onClick={reset}
-              className="mt-6 inline-flex min-h-11 items-center border border-line px-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
+              className="ph-btn ph-btn-secondary ph-btn-sm"
             >
               Reset search and filters
             </button>

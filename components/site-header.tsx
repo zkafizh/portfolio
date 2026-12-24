@@ -1,53 +1,201 @@
+"use client";
+
 import Link from "next/link";
-import { NavLink } from "@/components/nav-link";
-import { MobileMenu } from "@/components/mobile-menu";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { ThemeSelector } from "@/components/theme-selector";
 import { profile } from "@/content/profile";
-import { navigation } from "@/lib/navigation";
+import { useMenuDialog } from "@/lib/use-menu-dialog";
+
+const primaryLinks = [
+  { href: "/#work", label: "Work", match: "/" },
+  { href: "/projects", label: "Projects", match: "/projects" },
+  { href: "/github", label: "GitHub", match: "/github" },
+  { href: "/credentials", label: "Credentials", match: "/credentials" },
+  { href: "/#about", label: "About", match: null },
+  { href: "/#contact", label: "Contact", match: null },
+] as const;
+
+const menuLinks = [
+  { href: "/#work", label: "Selected work", note: "Nine builds with evidence" },
+  {
+    href: "/projects",
+    label: "Projects",
+    note: "The full case-study archive",
+  },
+  { href: "/github", label: "GitHub", note: "Repositories and freshness" },
+  {
+    href: "/credentials",
+    label: "Credentials",
+    note: "Twelve documented records",
+  },
+  { href: "/#about", label: "About", note: "Practice, education, experience" },
+  {
+    href: "/#currently",
+    label: "Currently",
+    note: "Active builds and next steps",
+  },
+  {
+    href: "/#systems",
+    label: "Systems",
+    note: "The workspace behind the work",
+  },
+  { href: "/#contact", label: "Contact", note: "Email and elsewhere" },
+  { href: "/resume", label: "Resume", note: "Web resume and public CV" },
+] as const;
 
 export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const { panelRef, triggerRef } = useMenuDialog(open, () => setOpen(false));
+
+  function isActive(match: string | null) {
+    if (!match) return false;
+    if (match === "/") return pathname === "/";
+    return pathname === match || pathname.startsWith(`${match}/`);
+  }
+
   return (
     <>
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <header className="sticky top-0 z-50 border-b border-line bg-ink">
-        <div className="mx-auto flex h-[var(--header-height)] max-w-[1320px] items-center justify-between gap-6 px-5 md:px-8">
-          <Link
-            href="/"
-            className="group flex min-h-11 items-center gap-3"
-            aria-label={`AH, ${profile.shortName}, computing student — home`}
-          >
-            <span
-              className="flex h-8 w-8 items-center justify-center bg-accent font-mono text-[11px] font-medium tracking-[0.02em] text-ink"
-              aria-hidden="true"
-            >
+      <header className="ph-top">
+        <div className="ph-top-inner">
+          <Link href="/" className="ph-brand" prefetch={false}>
+            <span className="ph-brand-mark" aria-hidden="true">
               AH
-            </span>{" "}
-            <span className="leading-tight">
-              <span className="block text-[13px] font-semibold tracking-[-0.01em] text-paper">
-                {profile.shortName}
-              </span>{" "}
-              <span className="hidden font-mono text-[11px] uppercase tracking-[0.12em] text-muted sm:block">
-                Computing student
-              </span>
+            </span>
+            <span className="ph-brand-text">
+              <span className="ph-brand-name">{profile.shortName}</span>
+              <span className="ph-brand-role">Software builder</span>
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-5 lg:flex">
-            {navigation.map((item) => (
-              <NavLink
-                key={item.href}
-                href={item.href}
-                className="relative py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-accent after:transition-all after:duration-200 hover:text-paper hover:after:w-full focus-visible:text-paper focus-visible:after:w-full"
-              >
-                {item.label}
-              </NavLink>
-            ))}
+          <nav aria-label="Primary" className="ph-nav">
+            {primaryLinks.map((item) => {
+              const active = isActive(item.match);
+              return item.href.startsWith("/#") ? (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className="ph-nav-link"
+                >
+                  {item.label}
+                </a>
+              ) : (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  prefetch={false}
+                  aria-current={active ? "page" : undefined}
+                  className="ph-nav-link"
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
           </nav>
 
-          <MobileMenu />
+          <div className="ph-tools">
+            <ThemeSelector variant="compact" className="ph-header-theme" />
+            <Link href="/resume" className="ph-resume" prefetch={false}>
+              Resume
+            </Link>
+            <button
+              ref={triggerRef}
+              type="button"
+              className="ph-menu-btn"
+              aria-expanded={open}
+              aria-controls="site-menu"
+              onClick={() => setOpen(true)}
+            >
+              <span>Menu</span>
+              <span className="ph-menu-glyph" aria-hidden="true">
+                <span />
+                <span />
+              </span>
+              <span className="sr-only">Open menu</span>
+            </button>
+          </div>
         </div>
       </header>
+
+      {open ? (
+        <div
+          id="site-menu"
+          ref={panelRef}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site menu"
+          className="ph-sheet"
+        >
+          <div className="ph-sheet-top">
+            <p className="ph-kicker">Azka Hafizh · Portfolio menu</p>
+            <button
+              type="button"
+              className="ph-sheet-close"
+              onClick={() => setOpen(false)}
+            >
+              Close
+            </button>
+          </div>
+
+          <nav aria-label="Menu" className="ph-sheet-nav">
+            {menuLinks.map((item, index) =>
+              item.href.startsWith("/#") ? (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="ph-sheet-link"
+                  onClick={() => setOpen(false)}
+                >
+                  <span className="ph-sheet-num">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="ph-sheet-label">{item.label}</span>
+                  <span className="ph-sheet-note">{item.note}</span>
+                </a>
+              ) : (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  prefetch={false}
+                  onClick={() => setOpen(false)}
+                  aria-current={
+                    pathname === item.href ||
+                    pathname.startsWith(`${item.href}/`)
+                      ? "page"
+                      : undefined
+                  }
+                  className="ph-sheet-link"
+                >
+                  <span className="ph-sheet-num">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="ph-sheet-label">{item.label}</span>
+                  <span className="ph-sheet-note">{item.note}</span>
+                </Link>
+              ),
+            )}
+          </nav>
+
+          <div className="ph-sheet-foot">
+            <div>
+              <p className="ph-kicker">Appearance</p>
+              <ThemeSelector variant="full" className="ph-sheet-theme" />
+            </div>
+            <div className="ph-sheet-contact">
+              <p>{profile.availability}</p>
+              <p>{profile.location} · UTC+7</p>
+              <p>
+                <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </>
   );
 }

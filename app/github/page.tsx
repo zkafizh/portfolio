@@ -7,10 +7,12 @@ import { SiteHeader } from "@/components/site-header";
 import { StatusBadge } from "@/components/status-badge";
 import {
   FEATURED_REPOSITORY_NAMES,
+  caseStudySlugFor,
   freshnessLabel,
   languageDistribution,
 } from "@/lib/github/display";
 import { getGitHubDataset } from "@/lib/github/server";
+import { defaultOgImage } from "@/lib/seo";
 
 export const revalidate = 3600;
 
@@ -25,6 +27,14 @@ export const metadata: Metadata = {
     description:
       "A growing collection of software, experiments, developer tools, and open-source projects.",
     url: "/github",
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary",
+    title: "GitHub — Azka Hafizh",
+    description:
+      "A growing collection of software, experiments, developer tools, and open-source projects.",
+    images: [defaultOgImage.url],
   },
 };
 
@@ -41,81 +51,63 @@ export default async function GitHubPage() {
     <>
       <SiteHeader />
       <main id="main" tabIndex={-1}>
-        <section aria-labelledby="github-title">
-          <div className="mx-auto max-w-[1320px] px-5 pb-12 pt-16 md:px-8 lg:pb-16 lg:pt-24">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
-              07 / GitHub
+        <section aria-labelledby="github-title" className="page-hero">
+          <div className="page-wrap">
+            <p className="ph-folio">
+              04 <span aria-hidden="true">/</span> GitHub
             </p>
-            <h1
-              id="github-title"
-              className="mt-5 max-w-[16ch] font-serif text-[clamp(3.2rem,6.5vw,6.5rem)] leading-[0.95] tracking-[-0.03em] text-balance"
-            >
-              Building in public.
+            <h1 id="github-title" className="page-title">
+              Building <em>in public.</em>
             </h1>
-            <p className="mt-6 max-w-[64ch] text-[17px] leading-[1.65] text-muted">
+            <p className="page-lede">
               A growing collection of software, experiments, developer tools,
               and open-source projects.
             </p>
 
-            <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-line pt-6 lg:grid-cols-5">
+            <dl className="gh-stats">
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  Profile
-                </dt>
-                <dd className="mt-2">
+                <dt>Profile</dt>
+                <dd>
                   <a
                     href={profile.htmlUrl}
                     target="_blank"
                     rel="noreferrer noopener"
-                    className="inline-flex min-h-11 items-center gap-2 font-serif text-xl leading-tight text-paper transition-colors duration-200 hover:text-accent"
+                    className="gh-profile-link"
                   >
                     @{profile.login}
-                    <ArrowUpRight className="h-4 w-4 text-accent" aria-hidden="true" />
+                    <ArrowUpRight aria-hidden="true" />
                   </a>
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  Public repositories
-                </dt>
-                <dd className="mt-2 font-serif text-[2rem] leading-none">
-                  {statistics.publicRepos}
-                </dd>
-                <dd className="mt-1 text-xs text-muted">
-                  {statistics.displayedRepos} eligible shown here
+                <dt>Public repositories</dt>
+                <dd>{statistics.publicRepos}</dd>
+                <dd className="gh-stat-sub">
+                  {statistics.displayedRepos === statistics.publicRepos
+                    ? "All eligible shown here"
+                    : `${statistics.displayedRepos} eligible shown here`}
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  Originals
-                </dt>
-                <dd className="mt-2 font-serif text-[2rem] leading-none">
-                  {statistics.originalRepos}
-                </dd>
-                <dd className="mt-1 text-xs text-muted">
-                  {statistics.forkRepos} fork{statistics.forkRepos === 1 ? "" : "s"}
+                <dt>Originals</dt>
+                <dd>{statistics.originalRepos}</dd>
+                <dd className="gh-stat-sub">
+                  {statistics.forkRepos} fork
+                  {statistics.forkRepos === 1 ? "" : "s"}
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  Stars on originals
-                </dt>
-                <dd className="mt-2 font-serif text-[2rem] leading-none">
-                  {statistics.totalStarsOriginals}
-                </dd>
-                <dd className="mt-1 text-xs text-muted">
+                <dt>Stars on originals</dt>
+                <dd>{statistics.totalStarsOriginals}</dd>
+                <dd className="gh-stat-sub">
                   {statistics.totalForksOriginals} fork
                   {statistics.totalForksOriginals === 1 ? "" : "s"} received
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  Followers
-                </dt>
-                <dd className="mt-2 font-serif text-[2rem] leading-none">
-                  {profile.followers ?? "—"}
-                </dd>
-                <dd className="mt-1 text-xs text-muted">
+                <dt>Followers</dt>
+                <dd>{profile.followers ?? "—"}</dd>
+                <dd className="gh-stat-sub">
                   {status.source === "fallback"
                     ? "Snapshot value"
                     : "From GitHub profile"}
@@ -123,15 +115,12 @@ export default async function GitHubPage() {
               </div>
             </dl>
 
-            <div
-              role="status"
-              className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border border-line bg-surface px-4 py-3"
-            >
+            <div role="status" className="gh-freshness">
               <StatusBadge
                 label={freshness.label}
                 tone={status.source === "live" ? "success" : "warning"}
               />
-              <p className="text-sm text-muted">
+              <p>
                 {freshness.detail}
                 {status.message ? ` · ${status.message}` : ""}
               </p>
@@ -140,62 +129,78 @@ export default async function GitHubPage() {
         </section>
 
         {featured.length > 0 ? (
-          <section aria-labelledby="featured-repos-title" className="border-t border-line">
-            <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-              <h2
-                id="featured-repos-title"
-                className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent"
-              >
-                Featured repositories
-              </h2>
-              <ul className="mt-6 grid gap-px border border-line bg-line md:grid-cols-2">
-                {featured.map((repo) => (
-                  <li key={repo.id || repo.name} className="bg-ink p-5">
-                    <a
-                      href={repo.htmlUrl}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="font-mono text-sm font-medium text-paper transition-colors duration-200 hover:text-accent"
-                    >
-                      {repo.name}
-                    </a>
-                    {repo.description ? (
-                      <p className="mt-3 text-sm leading-[1.65] text-muted">
-                        {repo.description}
-                      </p>
-                    ) : null}
-                    <dl className="mt-4 flex flex-wrap gap-x-5 gap-y-1 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
-                      <div className="flex gap-2">
-                        <dt>Stars</dt>
-                        <dd className="text-paper normal-case tracking-normal">{repo.stars}</dd>
-                      </div>
-                      <div className="flex gap-2">
-                        <dt>Language</dt>
-                        <dd className="text-paper normal-case tracking-normal">
-                          {repo.primaryLanguage ?? "Unknown"}
-                        </dd>
-                      </div>
-                    </dl>
-                    <div className="mt-4 flex flex-wrap gap-2">
+          <section aria-labelledby="featured-repos-title" className="page-section">
+            <div className="page-wrap">
+              <header className="ph-sec-head ph-sec-head-row">
+                <div>
+                  <p className="ph-folio">
+                    Featured <span aria-hidden="true">/</span> Repositories
+                  </p>
+                  <h2 id="featured-repos-title" className="ph-sec-title">
+                    Selected from the <em>public account.</em>
+                  </h2>
+                </div>
+                <p className="ph-sec-lede">
+                  A short list of representative builds with live metadata and
+                  case-study links where documented.
+                </p>
+              </header>
+              <ul className="gh-featured-grid">
+                {featured.map((repo) => {
+                  const caseSlug = caseStudySlugFor(repo.name);
+                  return (
+                  <li key={repo.id || repo.name} className="gh-featured-item">
+                    <article>
                       <a
                         href={repo.htmlUrl}
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                        className="gh-featured-name"
                       >
-                        GitHub
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        {repo.name}
+                        <ArrowUpRight aria-hidden="true" />
                       </a>
-                      <Link
-                        href={`/projects/${repo.name}`}
-                        className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
-                      >
-                        Case study
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Link>
-                    </div>
+                      {repo.description ? (
+                        <p className="gh-desc">{repo.description}</p>
+                      ) : null}
+                      <dl className="gh-facts">
+                        <div>
+                          <dt>Stars</dt>
+                          <dd>{repo.stars}</dd>
+                        </div>
+                        <div>
+                          <dt>Language</dt>
+                          <dd>{repo.primaryLanguage ?? "Unknown"}</dd>
+                        </div>
+                        {repo.license ? (
+                          <div>
+                            <dt>License</dt>
+                            <dd>{repo.license}</dd>
+                          </div>
+                        ) : null}
+                      </dl>
+                      <div className="gh-links">
+                        <a
+                          href={repo.htmlUrl}
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          className="ph-link-quiet"
+                        >
+                          GitHub <span aria-hidden="true">↗</span>
+                        </a>
+                        {caseSlug ? (
+                          <Link
+                            href={`/projects/${caseSlug}`}
+                            className="ph-link-strong"
+                          >
+                            Case study <span aria-hidden="true">→</span>
+                          </Link>
+                        ) : null}
+                      </div>
+                    </article>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </div>
           </section>
@@ -203,35 +208,39 @@ export default async function GitHubPage() {
 
         <GitHubExplorer repositories={repositories} />
 
-        <section aria-labelledby="github-languages-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <h2
-              id="github-languages-title"
-              className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent"
-            >
-              Primary languages by repository
-            </h2>
-            <p className="mt-3 max-w-[62ch] text-sm leading-[1.6] text-muted">
-              Counts of displayed repositories by primary language. This is not
-              source-code composition or programming proficiency.
-            </p>
+        <section aria-labelledby="github-languages-title" className="page-section">
+          <div className="page-wrap">
+            <header className="ph-sec-head ph-sec-head-row">
+              <div>
+                <p className="ph-folio">
+                  Distribution <span aria-hidden="true">/</span> Languages
+                </p>
+                <h2 id="github-languages-title" className="ph-sec-title">
+                  Primary languages <em>by repository.</em>
+                </h2>
+              </div>
+              <p className="ph-sec-lede">
+                Counts of displayed repositories by primary language. This is
+                not source-code composition or programming proficiency.
+              </p>
+            </header>
             {languages.length > 0 ? (
-              <ul className="mt-6 max-w-2xl space-y-3">
+              <ul className="gh-bars">
                 {languages.map((slice) => (
                   <li key={slice.language}>
-                    <div className="flex items-baseline justify-between gap-4">
-                      <span className="text-sm text-paper">{slice.language}</span>
-                      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                    <div className="gh-bar-head">
+                      <span>{slice.language}</span>
+                      <span className="gh-bar-count">
                         {slice.count} · {slice.percent}%
                       </span>
                     </div>
                     <div
                       role="img"
                       aria-label={`${slice.language}: ${slice.count} repositories, ${slice.percent} percent`}
-                      className="mt-1.5 h-2 border border-line bg-surface"
+                      className="gh-bar-track"
                     >
                       <div
-                        className="h-full bg-accent"
+                        className="gh-bar-fill"
                         style={{ width: `${Math.max(slice.percent, 4)}%` }}
                       />
                     </div>
@@ -239,7 +248,7 @@ export default async function GitHubPage() {
                 ))}
               </ul>
             ) : (
-              <p className="mt-6 text-sm text-muted">
+              <p className="cs-prose">
                 No eligible repositories are available right now.
               </p>
             )}

@@ -42,7 +42,7 @@ export interface RepositoryStatistics {
   languageDistribution: Array<{ language: string; count: number }>;
 }
 
-export type GitHubDataSource = "live" | "cache" | "fallback";
+export type GitHubDataSource = "live" | "fallback";
 
 export interface GitHubDataStatus {
   source: GitHubDataSource;

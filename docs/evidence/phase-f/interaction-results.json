@@ -1,0 +1,142 @@
+{
+  "total": 27,
+  "passed": 27,
+  "failed": 0,
+  "results": [
+    {
+      "name": "hero CTA arrow shifts on hover",
+      "pass": true,
+      "detail": "none -> matrix(1, 0, 0, 1, 0, 2)"
+    },
+    {
+      "name": "primary button press feedback",
+      "pass": true,
+      "detail": "matrix(1, 0, 0, 1, 0, 1)"
+    },
+    {
+      "name": "project media does not zoom on hover",
+      "pass": true,
+      "detail": "none -> none"
+    },
+    {
+      "name": "terminal input focus ring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal help output",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal retains input focus after submit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal clear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage no console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "active nav blue underline",
+      "pass": true,
+      "detail": "{\"bg\":\"rgb(37, 99, 235)\",\"transform\":\"none\",\"scale\":\"1\"}"
+    },
+    {
+      "name": "inactive nav underline appears on hover",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search border responds on hover",
+      "pass": true,
+      "detail": "rgb(122, 132, 148) -> rgb(37, 99, 235)"
+    },
+    {
+      "name": "mobile menu opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu animation CSS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu focus inside",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu closes on Escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu focus restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile no console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog animation CSS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog focus moves to close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog next navigation",
+      "pass": true,
+      "detail": "Official Community Member -> Web Recon 101: How to Map the Attack Surface"
+    },
+    {
+      "name": "dialog focus stays trapped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog closes on Escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog focus restored to preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog body scroll restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion disables hero entrance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "reduced motion disables dialog entrance",
+      "pass": true,
+      "detail": "none"
+    }
+  ]
+}
