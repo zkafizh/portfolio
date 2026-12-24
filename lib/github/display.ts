@@ -117,6 +117,7 @@ export function formatRepoDate(repo: RepositorySummary): string {
     day: "numeric",
     month: "short",
     year: "numeric",
+    timeZone: "UTC",
   });
 }
 
@@ -150,5 +151,6 @@ function formatTimestamp(iso: string): string {
     hour: "2-digit",
     minute: "2-digit",
     timeZoneName: "short",
+    timeZone: "UTC",
   });
 }
