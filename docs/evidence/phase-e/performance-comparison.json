@@ -1,0 +1,620 @@
+{
+  "credentials": {
+    "before": {
+      "rows": [
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 761,
+          "tbt": 36,
+          "cls": 0,
+          "transfer": 374.8,
+          "fcp": 761,
+          "si": 761,
+          "jsBytes": 199,
+          "bootup": 313,
+          "mainthread": 862,
+          "longTasks": [
+            96,
+            92,
+            74,
+            51
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 759,
+          "tbt": 24,
+          "cls": 0,
+          "transfer": 374.7,
+          "fcp": 759,
+          "si": 759,
+          "jsBytes": 199,
+          "bootup": 249,
+          "mainthread": 750,
+          "longTasks": [
+            98,
+            71,
+            67
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 759,
+          "tbt": 22,
+          "cls": 0,
+          "transfer": 374.7,
+          "fcp": 759,
+          "si": 759,
+          "jsBytes": 199,
+          "bootup": 255,
+          "mainthread": 791,
+          "longTasks": [
+            111,
+            94,
+            62
+          ]
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 759,
+        "tbt": 24,
+        "cls": 0,
+        "transfer": 374.7,
+        "fcp": 759,
+        "si": 759,
+        "jsBytes": 199,
+        "bootup": 255,
+        "mainthread": 791
+      },
+      "longTasks": [
+        [
+          96,
+          92,
+          74,
+          51
+        ],
+        [
+          98,
+          71,
+          67
+        ],
+        [
+          111,
+          94,
+          62
+        ]
+      ]
+    },
+    "after": {
+      "rows": [
+        {
+          "perf": 75,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 919,
+          "tbt": 1353,
+          "cls": 0,
+          "transfer": 384.8,
+          "fcp": 919,
+          "si": 919,
+          "jsBytes": 206.2,
+          "bootup": 467,
+          "mainthread": 2726,
+          "longTasks": [
+            524,
+            299,
+            297,
+            205,
+            194,
+            169,
+            133,
+            110,
+            72,
+            53,
+            50
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 910,
+          "tbt": 70,
+          "cls": 0,
+          "transfer": 384.8,
+          "fcp": 910,
+          "si": 910,
+          "jsBytes": 206.2,
+          "bootup": 514,
+          "mainthread": 1041,
+          "longTasks": [
+            150,
+            94,
+            70
+          ]
+        },
+        {
+          "perf": 96,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 965,
+          "tbt": 242,
+          "cls": 0,
+          "transfer": 384.8,
+          "fcp": 965,
+          "si": 965,
+          "jsBytes": 206.2,
+          "bootup": 580,
+          "mainthread": 1528,
+          "longTasks": [
+            159,
+            135,
+            133,
+            119,
+            83,
+            74,
+            60
+          ]
+        }
+      ],
+      "median": {
+        "perf": 96,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 919,
+        "tbt": 242,
+        "cls": 0,
+        "transfer": 384.8,
+        "fcp": 919,
+        "si": 919,
+        "jsBytes": 206.2,
+        "bootup": 514,
+        "mainthread": 1528
+      },
+      "longTasks": [
+        [
+          524,
+          299,
+          297,
+          205,
+          194,
+          169,
+          133,
+          110,
+          72,
+          53,
+          50
+        ],
+        [
+          150,
+          94,
+          70
+        ],
+        [
+          159,
+          135,
+          133,
+          119,
+          83,
+          74,
+          60
+        ]
+      ]
+    }
+  },
+  "github": {
+    "before": {
+      "rows": [
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 762,
+          "tbt": 83,
+          "cls": 0,
+          "transfer": 328.7,
+          "fcp": 762,
+          "si": 762,
+          "jsBytes": 206,
+          "bootup": 255,
+          "mainthread": 888,
+          "longTasks": [
+            164,
+            102,
+            81
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 758,
+          "tbt": 38,
+          "cls": 0,
+          "transfer": 328.7,
+          "fcp": 758,
+          "si": 758,
+          "jsBytes": 206,
+          "bootup": 267,
+          "mainthread": 637,
+          "longTasks": [
+            88,
+            76
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 757,
+          "tbt": 43,
+          "cls": 0,
+          "transfer": 328.7,
+          "fcp": 757,
+          "si": 757,
+          "jsBytes": 206,
+          "bootup": 239,
+          "mainthread": 758,
+          "longTasks": [
+            111,
+            93,
+            70
+          ]
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 758,
+        "tbt": 43,
+        "cls": 0,
+        "transfer": 328.7,
+        "fcp": 758,
+        "si": 758,
+        "jsBytes": 206,
+        "bootup": 255,
+        "mainthread": 758
+      },
+      "longTasks": [
+        [
+          164,
+          102,
+          81
+        ],
+        [
+          88,
+          76
+        ],
+        [
+          111,
+          93,
+          70
+        ]
+      ]
+    },
+    "after": {
+      "rows": [
+        {
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 814,
+          "tbt": 158,
+          "cls": 0,
+          "transfer": 327.8,
+          "fcp": 814,
+          "si": 814,
+          "jsBytes": 202.6,
+          "bootup": 535,
+          "mainthread": 1300,
+          "longTasks": [
+            220,
+            162,
+            105,
+            52
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 760,
+          "tbt": 55,
+          "cls": 0,
+          "transfer": 327.8,
+          "fcp": 760,
+          "si": 760,
+          "jsBytes": 202.6,
+          "bootup": 325,
+          "mainthread": 906,
+          "longTasks": [
+            129,
+            95,
+            81
+          ]
+        },
+        {
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 790,
+          "tbt": 148,
+          "cls": 0,
+          "transfer": 327.8,
+          "fcp": 790,
+          "si": 790,
+          "jsBytes": 202.6,
+          "bootup": 435,
+          "mainthread": 1174,
+          "longTasks": [
+            172,
+            146,
+            137
+          ]
+        }
+      ],
+      "median": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 790,
+        "tbt": 148,
+        "cls": 0,
+        "transfer": 327.8,
+        "fcp": 790,
+        "si": 790,
+        "jsBytes": 202.6,
+        "bootup": 435,
+        "mainthread": 1174
+      },
+      "longTasks": [
+        [
+          220,
+          162,
+          105,
+          52
+        ],
+        [
+          129,
+          95,
+          81
+        ],
+        [
+          172,
+          146,
+          137
+        ]
+      ]
+    }
+  },
+  "resume": {
+    "before": {
+      "rows": [
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 757,
+          "tbt": 25,
+          "cls": 0,
+          "transfer": 323.7,
+          "fcp": 757,
+          "si": 757,
+          "jsBytes": 199.4,
+          "bootup": 218,
+          "mainthread": 677,
+          "longTasks": [
+            100,
+            68,
+            62
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 759,
+          "tbt": 26,
+          "cls": 0,
+          "transfer": 323.7,
+          "fcp": 759,
+          "si": 759,
+          "jsBytes": 199.4,
+          "bootup": 230,
+          "mainthread": 744,
+          "longTasks": [
+            102,
+            72,
+            64,
+            63
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 757,
+          "tbt": 38,
+          "cls": 0,
+          "transfer": 323.7,
+          "fcp": 757,
+          "si": 757,
+          "jsBytes": 199.4,
+          "bootup": 222,
+          "mainthread": 781,
+          "longTasks": [
+            155,
+            95,
+            65
+          ]
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 757,
+        "tbt": 26,
+        "cls": 0,
+        "transfer": 323.7,
+        "fcp": 757,
+        "si": 757,
+        "jsBytes": 199.4,
+        "bootup": 222,
+        "mainthread": 744
+      },
+      "longTasks": [
+        [
+          100,
+          68,
+          62
+        ],
+        [
+          102,
+          72,
+          64,
+          63
+        ],
+        [
+          155,
+          95,
+          65
+        ]
+      ]
+    },
+    "after": {
+      "rows": [
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 906,
+          "tbt": 49,
+          "cls": 0,
+          "transfer": 323,
+          "fcp": 906,
+          "si": 906,
+          "jsBytes": 196.5,
+          "bootup": 342,
+          "mainthread": 886,
+          "longTasks": [
+            131,
+            68,
+            67,
+            58
+          ]
+        },
+        {
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 935,
+          "tbt": 121,
+          "cls": 0,
+          "transfer": 323,
+          "fcp": 935,
+          "si": 935,
+          "jsBytes": 196.5,
+          "bootup": 418,
+          "mainthread": 1075,
+          "longTasks": [
+            178,
+            107,
+            94,
+            84,
+            50
+          ]
+        },
+        {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcp": 908,
+          "tbt": 87,
+          "cls": 0,
+          "transfer": 323,
+          "fcp": 908,
+          "si": 908,
+          "jsBytes": 196.5,
+          "bootup": 362,
+          "mainthread": 947,
+          "longTasks": [
+            145,
+            116,
+            71,
+            68
+          ]
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcp": 908,
+        "tbt": 87,
+        "cls": 0,
+        "transfer": 323,
+        "fcp": 908,
+        "si": 908,
+        "jsBytes": 196.5,
+        "bootup": 362,
+        "mainthread": 947
+      },
+      "longTasks": [
+        [
+          131,
+          68,
+          67,
+          58
+        ],
+        [
+          178,
+          107,
+          94,
+          84,
+          50
+        ],
+        [
+          145,
+          116,
+          71,
+          68
+        ]
+      ]
+    }
+  }
+}

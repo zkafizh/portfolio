@@ -1,0 +1,3154 @@
+{
+  "generatedAt": "2026-12-23T16:23:29.561Z",
+  "base": "http://localhost:3100",
+  "note": "Local production build via next start, cold cache, 3 runs per route/viewport. Synthetic local measurement, not Lighthouse or field data.",
+  "runs": [
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 112,
+        "size": 57131,
+        "el": "IMG.ph-portrait-img|",
+        "url": "http://localhost:3100/_next/image?url=%2Fimages%2Fportrait.webp&w=256&q=75"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 8,
+      "loadMs": 108,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "css": 13978,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 132,
+        "size": 57131,
+        "el": "IMG.ph-portrait-img|",
+        "url": "http://localhost:3100/_next/image?url=%2Fimages%2Fportrait.webp&w=256&q=75"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 37,
+          "duration": 63
+        }
+      ],
+      "longTaskTotal": 63,
+      "ttfbMs": 9,
+      "loadMs": 125,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "css": 13978,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 132,
+        "size": 57131,
+        "el": "IMG.ph-portrait-img|",
+        "url": "http://localhost:3100/_next/image?url=%2Fimages%2Fportrait.webp&w=256&q=75"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 33,
+          "duration": 56
+        }
+      ],
+      "longTaskTotal": 56,
+      "ttfbMs": 8,
+      "loadMs": 120,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "css": 13978,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 116,
+        "size": 40320,
+        "el": "P.ph-hero-lede|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 111,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "link": 3391,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 116,
+        "size": 40320,
+        "el": "P.ph-hero-lede|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 108,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "css": 13978,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 108,
+        "size": 40320,
+        "el": "P.ph-hero-lede|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 33,
+          "duration": 51
+        }
+      ],
+      "longTaskTotal": 51,
+      "ttfbMs": 7,
+      "loadMs": 108,
+      "resourceCount": 19,
+      "documentBytes": 24318,
+      "resourceBytes": 370085,
+      "totalBytes": 394403,
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "svg": 1497,
+        "css": 13978,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "imageBytes": 4888,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 112,
+        "size": 147698,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 89,
+      "resourceCount": 23,
+      "documentBytes": 11528,
+      "resourceBytes": 413214,
+      "totalBytes": 424742,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 35414,
+        "fetch": 17129
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 33917,
+        "fetch": 17129
+      },
+      "imageBytes": 35414,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 92,
+        "size": 147698,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 82,
+      "resourceCount": 23,
+      "documentBytes": 11528,
+      "resourceBytes": 413214,
+      "totalBytes": 424742,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 35414,
+        "fetch": 17129
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 33917,
+        "fetch": 17129
+      },
+      "imageBytes": 35414,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 96,
+        "size": 147698,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 82,
+      "resourceCount": 23,
+      "documentBytes": 11528,
+      "resourceBytes": 413214,
+      "totalBytes": 424742,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 35414,
+        "fetch": 17129
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 33917,
+        "fetch": 17129
+      },
+      "imageBytes": 35414,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 68,
+        "size": 32830,
+        "el": "P.page-lede|9 projects across software, AI automatio",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 76,
+      "resourceCount": 18,
+      "documentBytes": 11528,
+      "resourceBytes": 380824,
+      "totalBytes": 392352,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 11542,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 10045,
+        "fetch": 8611
+      },
+      "imageBytes": 11542,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 76,
+        "size": 32830,
+        "el": "P.page-lede|9 projects across software, AI automatio",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 79,
+      "resourceCount": 18,
+      "documentBytes": 11528,
+      "resourceBytes": 380824,
+      "totalBytes": 392352,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 11542,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 10045,
+        "fetch": 8611
+      },
+      "imageBytes": 11542,
+      "errors": []
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 64,
+        "size": 32830,
+        "el": "P.page-lede|9 projects across software, AI automatio",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 75,
+      "resourceCount": 18,
+      "documentBytes": 11528,
+      "resourceBytes": 380824,
+      "totalBytes": 392352,
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 11542,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 10045,
+        "fetch": 8611
+      },
+      "imageBytes": 11542,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 88,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 92,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 80,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 83,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 88,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 91,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "svg": 1497,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 80,
+        "size": 67718,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 89,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 88,
+        "size": 67718,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 8,
+      "loadMs": 93,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "svg": 1497,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 80,
+        "size": 67718,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/obsidian-agent-bridge.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 85,
+      "resourceCount": 22,
+      "documentBytes": 13342,
+      "resourceBytes": 520955,
+      "totalBytes": 534297,
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "imageBytes": 120349,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 80,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 80,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 72,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 74,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 76,
+        "size": 133027,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 76,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 64,
+        "size": 67816,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 68,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 76,
+        "size": 67816,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 80,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 72,
+        "size": 67816,
+        "el": "IMG.project-media-el|",
+        "url": "http://localhost:3100/images/ai-workspace-architecture.svg"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 73,
+      "resourceCount": 21,
+      "documentBytes": 11200,
+      "resourceBytes": 401934,
+      "totalBytes": 413134,
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "imageBytes": 1328,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 76,
+        "size": 51968,
+        "el": "H1.page-title|Always learning, with records attached.",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 91,
+      "resourceCount": 20,
+      "documentBytes": 11838,
+      "resourceBytes": 380620,
+      "totalBytes": 392458,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 14091
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 14091
+      },
+      "imageBytes": 32173,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 76,
+        "size": 51968,
+        "el": "H1.page-title|Always learning, with records attached.",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 78,
+      "resourceCount": 20,
+      "documentBytes": 11838,
+      "resourceBytes": 380620,
+      "totalBytes": 392458,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 14091
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 14091
+      },
+      "imageBytes": 32173,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 80,
+        "size": 51968,
+        "el": "H1.page-title|Always learning, with records attached.",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 81,
+      "resourceCount": 20,
+      "documentBytes": 11838,
+      "resourceBytes": 380620,
+      "totalBytes": 392458,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 14091
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 14091
+      },
+      "imageBytes": 32173,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 72,
+        "size": 29580,
+        "el": "IMG.object-cover.object-top|",
+        "url": "http://localhost:3100/credentials/imphnen-official-community-member-thumb.webp"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 76,
+      "resourceCount": 17,
+      "documentBytes": 11838,
+      "resourceBytes": 390270,
+      "totalBytes": 402108,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 23741
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 23741
+      },
+      "imageBytes": 41823,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 72,
+        "size": 29580,
+        "el": "IMG.object-cover.object-top|",
+        "url": "http://localhost:3100/credentials/imphnen-official-community-member-thumb.webp"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 72,
+      "resourceCount": 17,
+      "documentBytes": 11838,
+      "resourceBytes": 390270,
+      "totalBytes": 402108,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 23741
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 23741
+      },
+      "imageBytes": 41823,
+      "errors": []
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 72,
+        "size": 29580,
+        "el": "IMG.object-cover.object-top|",
+        "url": "http://localhost:3100/credentials/imphnen-official-community-member-thumb.webp"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 77,
+      "resourceCount": 17,
+      "documentBytes": 11838,
+      "resourceBytes": 390270,
+      "totalBytes": 402108,
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 23741
+      },
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 23741
+      },
+      "imageBytes": 41823,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 84,
+        "size": 34965,
+        "el": "P.gh-desc|Full-canvas motion graphics system for A",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 83,
+      "resourceCount": 20,
+      "documentBytes": 9161,
+      "resourceBytes": 383736,
+      "totalBytes": 392897,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 25223
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 25223
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 84,
+        "size": 34965,
+        "el": "P.gh-desc|Full-canvas motion graphics system for A",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 83,
+      "resourceCount": 20,
+      "documentBytes": 9161,
+      "resourceBytes": 383736,
+      "totalBytes": 392897,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 25223
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 25223
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 76,
+        "size": 34965,
+        "el": "P.gh-desc|Full-canvas motion graphics system for A",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 76,
+      "resourceCount": 20,
+      "documentBytes": 9161,
+      "resourceBytes": 383736,
+      "totalBytes": 392897,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 25223
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 25223
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 88,
+        "size": 15886,
+        "el": "P.page-lede|A growing collection of software, experi",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 88,
+      "resourceCount": 16,
+      "documentBytes": 9161,
+      "resourceBytes": 367124,
+      "totalBytes": 376285,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 8611
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 104,
+        "size": 15886,
+        "el": "P.page-lede|A growing collection of software, experi",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 85,
+      "resourceCount": 16,
+      "documentBytes": 9161,
+      "resourceBytes": 367124,
+      "totalBytes": 376285,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 8611
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 80,
+        "size": 15886,
+        "el": "P.page-lede|A growing collection of software, experi",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 6,
+      "loadMs": 85,
+      "resourceCount": 16,
+      "documentBytes": 9161,
+      "resourceBytes": 367124,
+      "totalBytes": 376285,
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 8611
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 8611
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "desktop",
+      "run": 1,
+      "lcp": {
+        "ms": 68,
+        "size": 66330,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "loadMs": 69,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "desktop",
+      "run": 2,
+      "lcp": {
+        "ms": 68,
+        "size": 66330,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 69,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "desktop",
+      "run": 3,
+      "lcp": {
+        "ms": 72,
+        "size": 66330,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 69,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "mobile",
+      "run": 1,
+      "lcp": {
+        "ms": 68,
+        "size": 58960,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 4,
+      "loadMs": 69,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "mobile",
+      "run": 2,
+      "lcp": {
+        "ms": 64,
+        "size": 58960,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 5,
+      "loadMs": 66,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "mobile",
+      "run": 3,
+      "lcp": {
+        "ms": 72,
+        "size": 58960,
+        "el": "P.page-lede|Informatics undergraduate at President U",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 4,
+      "loadMs": 70,
+      "resourceCount": 13,
+      "documentBytes": 10085,
+      "resourceBytes": 339300,
+      "totalBytes": 349385,
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "imageBytes": 0,
+      "errors": []
+    }
+  ],
+  "medians": [
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 132,
+      "cls": 0,
+      "longTaskTotalMs": 56,
+      "longTasks": 1,
+      "totalKiB": 385.2,
+      "documentKiB": 23.7,
+      "resourcesKiB": 361.4,
+      "jsKiB": 163.8,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 4.8,
+      "byExt": {
+        "woff2": 176248,
+        "link": 3391,
+        "css": 13978,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xbf9rs6ho_f5.js",
+          "initiatorType": "script",
+          "transferSize": 9102,
+          "encodedBodySize": 8802,
+          "decodedBodySize": 22241
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "localhost:3100/resume",
+          "initiatorType": "fetch",
+          "transferSize": 6617,
+          "encodedBodySize": 6317,
+          "decodedBodySize": 27425
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "path": "/",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 116,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 385.2,
+      "documentKiB": 23.7,
+      "resourcesKiB": 361.4,
+      "jsKiB": 163.8,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 4.8,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "link": 3391,
+        "svg": 1497,
+        "js": 167724,
+        "fetch": 7247
+      },
+      "byInit": {
+        "link": 199155,
+        "script": 163683,
+        "fetch": 7247
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xbf9rs6ho_f5.js",
+          "initiatorType": "script",
+          "transferSize": 9102,
+          "encodedBodySize": 8802,
+          "decodedBodySize": 22241
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "localhost:3100/resume",
+          "initiatorType": "fetch",
+          "transferSize": 6617,
+          "encodedBodySize": 6317,
+          "decodedBodySize": 27425
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        }
+      ]
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 96,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 414.8,
+      "documentKiB": 11.3,
+      "resourcesKiB": 403.5,
+      "jsKiB": 166.5,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 34.6,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 33917,
+        "fetch": 17129
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 35414,
+        "fetch": 17129
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "_next/image",
+          "initiatorType": "img",
+          "transferSize": 12985,
+          "encodedBodySize": 12685,
+          "decodedBodySize": 12685
+        },
+        {
+          "name": "projects/obsidian-agent-bridge",
+          "initiatorType": "fetch",
+          "transferSize": 7926,
+          "encodedBodySize": 7626,
+          "decodedBodySize": 35326
+        },
+        {
+          "name": "projects/survive-the-random-chaos",
+          "initiatorType": "fetch",
+          "transferSize": 7834,
+          "encodedBodySize": 7534,
+          "decodedBodySize": 35252
+        }
+      ]
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 68,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 383.2,
+      "documentKiB": 11.3,
+      "resourcesKiB": 371.9,
+      "jsKiB": 166.5,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 11.3,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 170445,
+        "svg": 1497,
+        "img": 10045,
+        "fetch": 8611
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 166404,
+        "img": 11542,
+        "fetch": 8611
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "_next/image",
+          "initiatorType": "img",
+          "transferSize": 10045,
+          "encodedBodySize": 9745,
+          "decodedBodySize": 9745
+        },
+        {
+          "name": "projects/obsidian-agent-bridge",
+          "initiatorType": "fetch",
+          "transferSize": 7926,
+          "encodedBodySize": 7626,
+          "decodedBodySize": 35326
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        }
+      ]
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 88,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 521.8,
+      "documentKiB": 13,
+      "resourcesKiB": 508.7,
+      "jsKiB": 184.7,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 117.5,
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "topResources": [
+        {
+          "name": "media/oab-launch-poster.jpg",
+          "initiatorType": "video",
+          "transferSize": 118852,
+          "encodedBodySize": 118552,
+          "decodedBodySize": 118552
+        },
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "localhost:3100/",
+          "initiatorType": "fetch",
+          "transferSize": 13465,
+          "encodedBodySize": 13165,
+          "decodedBodySize": 57089
+        }
+      ]
+    },
+    {
+      "route": "case-oab",
+      "path": "/projects/obsidian-agent-bridge",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 80,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 521.8,
+      "documentKiB": 13,
+      "resourcesKiB": 508.7,
+      "jsKiB": 184.7,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 117.5,
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1497,
+        "css": 13978,
+        "js": 189095,
+        "jpg": 118852,
+        "fetch": 21285
+      },
+      "byInit": {
+        "link": 195764,
+        "script": 185054,
+        "video": 118852,
+        "fetch": 21285
+      },
+      "topResources": [
+        {
+          "name": "media/oab-launch-poster.jpg",
+          "initiatorType": "video",
+          "transferSize": 118852,
+          "encodedBodySize": 118552,
+          "decodedBodySize": 118552
+        },
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "localhost:3100/",
+          "initiatorType": "fetch",
+          "transferSize": 13465,
+          "encodedBodySize": 13165,
+          "decodedBodySize": 57089
+        }
+      ]
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 76,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 403.5,
+      "documentKiB": 10.9,
+      "resourcesKiB": 392.5,
+      "jsKiB": 184.7,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 1.3,
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "localhost:3100/",
+          "initiatorType": "fetch",
+          "transferSize": 13465,
+          "encodedBodySize": 13165,
+          "decodedBodySize": 57089
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        }
+      ]
+    },
+    {
+      "route": "case-ai-workspace",
+      "path": "/projects/ai-agent-workspace",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 72,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 403.5,
+      "documentKiB": 10.9,
+      "resourcesKiB": 392.5,
+      "jsKiB": 184.7,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 1.3,
+      "byExt": {
+        "woff2": 176248,
+        "svg": 1328,
+        "css": 13978,
+        "js": 189095,
+        "fetch": 21285
+      },
+      "byInit": {
+        "link": 195595,
+        "script": 185054,
+        "fetch": 21285
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/22s15rj_llk1z.js",
+          "initiatorType": "script",
+          "transferSize": 16505,
+          "encodedBodySize": 16205,
+          "decodedBodySize": 45624
+        },
+        {
+          "name": "chunks/1nsokddb12mae.js",
+          "initiatorType": "script",
+          "transferSize": 14124,
+          "encodedBodySize": 13824,
+          "decodedBodySize": 37286
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "localhost:3100/",
+          "initiatorType": "fetch",
+          "transferSize": 13465,
+          "encodedBodySize": 13165,
+          "decodedBodySize": 57089
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        }
+      ]
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 76,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 383.3,
+      "documentKiB": 11.6,
+      "resourcesKiB": 371.7,
+      "jsKiB": 154.5,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 31.4,
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 14091
+      },
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 14091
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "credentials/imphnen-official-community-member-thumb.webp",
+          "initiatorType": "link",
+          "transferSize": 18082,
+          "encodedBodySize": 17782,
+          "decodedBodySize": 17782
+        },
+        {
+          "name": "chunks/303deb23ku2wq.js",
+          "initiatorType": "script",
+          "transferSize": 14177,
+          "encodedBodySize": 13877,
+          "decodedBodySize": 37477
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        },
+        {
+          "name": "chunks/41hwz3trogxyd.js",
+          "initiatorType": "script",
+          "transferSize": 4072,
+          "encodedBodySize": 3772,
+          "decodedBodySize": 11306
+        }
+      ]
+    },
+    {
+      "route": "credentials",
+      "path": "/credentials",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 72,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 392.7,
+      "documentKiB": 11.6,
+      "resourcesKiB": 381.1,
+      "jsKiB": 154.5,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 40.8,
+      "byExt": {
+        "woff2": 176248,
+        "webp": 18082,
+        "css": 13978,
+        "js": 158221,
+        "img": 23741
+      },
+      "byInit": {
+        "link": 212349,
+        "script": 154180,
+        "img": 23741
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "credentials/imphnen-official-community-member-thumb.webp",
+          "initiatorType": "link",
+          "transferSize": 18082,
+          "encodedBodySize": 17782,
+          "decodedBodySize": 17782
+        },
+        {
+          "name": "_next/image",
+          "initiatorType": "img",
+          "transferSize": 14929,
+          "encodedBodySize": 14629,
+          "decodedBodySize": 14629
+        },
+        {
+          "name": "chunks/303deb23ku2wq.js",
+          "initiatorType": "script",
+          "transferSize": 14177,
+          "encodedBodySize": 13877,
+          "decodedBodySize": 37477
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "_next/image",
+          "initiatorType": "img",
+          "transferSize": 8812,
+          "encodedBodySize": 8512,
+          "decodedBodySize": 8512
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        }
+      ]
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 84,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 383.7,
+      "documentKiB": 8.9,
+      "resourcesKiB": 374.7,
+      "jsKiB": 164.3,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 0,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 25223
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 25223
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/2xwki93pbibnk.js",
+          "initiatorType": "script",
+          "transferSize": 14347,
+          "encodedBodySize": 14047,
+          "decodedBodySize": 38776
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "projects/obsidian-agent-bridge",
+          "initiatorType": "fetch",
+          "transferSize": 7926,
+          "encodedBodySize": 7626,
+          "decodedBodySize": 35326
+        },
+        {
+          "name": "projects/cinematic-code-lyrics",
+          "initiatorType": "fetch",
+          "transferSize": 7701,
+          "encodedBodySize": 7401,
+          "decodedBodySize": 34045
+        },
+        {
+          "name": "projects/motion-graphics-agent-skill",
+          "initiatorType": "fetch",
+          "transferSize": 7542,
+          "encodedBodySize": 7242,
+          "decodedBodySize": 34002
+        }
+      ]
+    },
+    {
+      "route": "github",
+      "path": "/github",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 88,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 367.5,
+      "documentKiB": 8.9,
+      "resourcesKiB": 358.5,
+      "jsKiB": 164.3,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 0,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 168287,
+        "fetch": 8611
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 164246,
+        "fetch": 8611
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/2xwki93pbibnk.js",
+          "initiatorType": "script",
+          "transferSize": 14347,
+          "encodedBodySize": 14047,
+          "decodedBodySize": 38776
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xkvklzu2jybq.js",
+          "initiatorType": "script",
+          "transferSize": 13968,
+          "encodedBodySize": 13668,
+          "decodedBodySize": 36866
+        },
+        {
+          "name": "projects/obsidian-agent-bridge",
+          "initiatorType": "fetch",
+          "transferSize": 7926,
+          "encodedBodySize": 7626,
+          "decodedBodySize": 35326
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        }
+      ]
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "desktop",
+      "runs": 3,
+      "lcpMs": 68,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 341.2,
+      "documentKiB": 9.8,
+      "resourcesKiB": 331.3,
+      "jsKiB": 145.6,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 0,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xbf9rs6ho_f5.js",
+          "initiatorType": "script",
+          "transferSize": 9102,
+          "encodedBodySize": 8802,
+          "decodedBodySize": 22241
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        },
+        {
+          "name": "chunks/0d5-zwjgwmyyy.js",
+          "initiatorType": "link",
+          "transferSize": 4041,
+          "encodedBodySize": 3741,
+          "decodedBodySize": 13459
+        },
+        {
+          "name": "chunks/12zzghlqdi8c5.js",
+          "initiatorType": "script",
+          "transferSize": 3815,
+          "encodedBodySize": 3515,
+          "decodedBodySize": 13756
+        }
+      ]
+    },
+    {
+      "route": "resume",
+      "path": "/resume",
+      "viewport": "mobile",
+      "runs": 3,
+      "lcpMs": 68,
+      "cls": 0,
+      "longTaskTotalMs": 0,
+      "longTasks": 0,
+      "totalKiB": 341.2,
+      "documentKiB": 9.8,
+      "resourcesKiB": 331.3,
+      "jsKiB": 145.6,
+      "cssKiB": 13.7,
+      "fontKiB": 172.1,
+      "imageKiB": 0,
+      "byExt": {
+        "woff2": 176248,
+        "css": 13978,
+        "js": 149074
+      },
+      "byInit": {
+        "link": 194267,
+        "script": 145033
+      },
+      "topResources": [
+        {
+          "name": "chunks/1gyf99v0xm-hn.js",
+          "initiatorType": "script",
+          "transferSize": 72490,
+          "encodedBodySize": 72190,
+          "decodedBodySize": 229321
+        },
+        {
+          "name": "media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+          "initiatorType": "link",
+          "transferSize": 64800,
+          "encodedBodySize": 64500,
+          "decodedBodySize": 64500
+        },
+        {
+          "name": "media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2",
+          "initiatorType": "link",
+          "transferSize": 58452,
+          "encodedBodySize": 58152,
+          "decodedBodySize": 58152
+        },
+        {
+          "name": "chunks/2o9-xpjwcvr1h.js",
+          "initiatorType": "script",
+          "transferSize": 46574,
+          "encodedBodySize": 46274,
+          "decodedBodySize": 165619
+        },
+        {
+          "name": "media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+          "initiatorType": "link",
+          "transferSize": 29588,
+          "encodedBodySize": 29288,
+          "decodedBodySize": 29288
+        },
+        {
+          "name": "media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+          "initiatorType": "link",
+          "transferSize": 23408,
+          "encodedBodySize": 23108,
+          "decodedBodySize": 23108
+        },
+        {
+          "name": "chunks/1_2vjaewwx6-i.css",
+          "initiatorType": "link",
+          "transferSize": 13978,
+          "encodedBodySize": 13678,
+          "decodedBodySize": 81350
+        },
+        {
+          "name": "chunks/1xbf9rs6ho_f5.js",
+          "initiatorType": "script",
+          "transferSize": 9102,
+          "encodedBodySize": 8802,
+          "decodedBodySize": 22241
+        },
+        {
+          "name": "chunks/2m7z1zbibcxn9.js",
+          "initiatorType": "script",
+          "transferSize": 7463,
+          "encodedBodySize": 7163,
+          "decodedBodySize": 26131
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "initiatorType": "script",
+          "transferSize": 4911,
+          "encodedBodySize": 4611,
+          "decodedBodySize": 11776
+        },
+        {
+          "name": "chunks/0d5-zwjgwmyyy.js",
+          "initiatorType": "link",
+          "transferSize": 4041,
+          "encodedBodySize": 3741,
+          "decodedBodySize": 13459
+        },
+        {
+          "name": "chunks/12zzghlqdi8c5.js",
+          "initiatorType": "script",
+          "transferSize": 3815,
+          "encodedBodySize": 3515,
+          "decodedBodySize": 13756
+        }
+      ]
+    }
+  ]
+}

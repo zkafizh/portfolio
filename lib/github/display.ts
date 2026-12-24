@@ -132,14 +132,6 @@ export function freshnessLabel(status: GitHubDataStatus): {
         : "Fetched from the GitHub API",
     };
   }
-  if (status.source === "cache") {
-    return {
-      label: "Cached GitHub data · hourly refresh",
-      detail: status.fetchedAt
-        ? `Fetched ${formatTimestamp(status.fetchedAt)}; refreshed hourly`
-        : "Refreshed hourly",
-    };
-  }
   return {
     label: "Snapshot · GitHub unavailable",
     detail: status.snapshotAt

@@ -1,34 +1,28 @@
 import { ScrollToTop } from "@/components/scroll-to-top";
-
 import { JsonLd } from "@/components/json-ld";
-
 import type { Metadata, Viewport } from "next";
-import {
-  Instrument_Serif,
-  JetBrains_Mono,
-  Manrope,
-} from "next/font/google";
+import { Geist, Geist_Mono, Newsreader } from "next/font/google";
+import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
+import "./pages.css";
 
-const instrumentSerif = Instrument_Serif({
+const geistSans = Geist({
   subsets: ["latin"],
-  weight: "400",
+  variable: "--font-geist-sans",
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
+  display: "swap",
+});
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
   style: ["normal", "italic"],
-  variable: "--font-instrument-serif",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-manrope",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-jetbrains-mono",
+  weight: "variable",
+  variable: "--font-newsreader",
   display: "swap",
 });
 
@@ -89,8 +83,7 @@ const personJsonLd = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  colorScheme: "dark",
-  themeColor: "#0A0B0C",
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({
@@ -99,9 +92,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSerif.variable} ${manrope.variable} ${jetbrainsMono.variable}`}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable}`}
     >
-      <body className="min-h-screen bg-ink text-paper antialiased">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
+      <body className="ph-root">
         <JsonLd data={personJsonLd} />
         <ScrollToTop />
         {children}

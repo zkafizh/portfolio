@@ -1,0 +1,26 @@
+{
+  "api": {
+    "status": 200,
+    "source": "fallback",
+    "snapshotAt": "2026-12-09",
+    "message": "GitHub profile request failed; showing the latest snapshot.",
+    "publicRepos": 4,
+    "displayedRepos": 4
+  },
+  "ui": {
+    "statusText": "Snapshot · GitHub unavailableVerified snapshot 2026-12-09 · GitHub profile request failed; showing the latest snapshot.",
+    "snapshotLabelPresent": true,
+    "snapshotDatePresent": true,
+    "messagePresent": true,
+    "resultLabel": "4 of 4 repositories",
+    "statValues": [
+      "4",
+      "4",
+      "1",
+      "—"
+    ],
+    "axeViolations": [],
+    "overflow": false,
+    "consoleErrors": []
+  }
+}

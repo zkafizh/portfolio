@@ -1,15 +1,11 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import type { ReactNode } from "react";
 import type { Project, ProjectCaseStudy } from "@/content/types";
 import { ProjectMedia } from "@/components/project-media";
 import { StatusBadge } from "@/components/status-badge";
 import { TechList } from "@/components/tech-list";
-import {
-  categoryMeta,
-  statusMeta,
-  visibilityMeta,
-} from "@/lib/projects";
+import { categoryMeta, statusMeta, visibilityMeta } from "@/lib/projects";
 
 function CaseSection({
   id,
@@ -23,25 +19,33 @@ function CaseSection({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className="border-t border-line pt-8 first:border-t-0 first:pt-0">
-      <h2
-        id={id}
-        className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent"
-      >
-        {index} / {label}
-      </h2>
-      <div className="mt-5">{children}</div>
+    <section
+      id={id}
+      aria-labelledby={`${id}-title`}
+      className="cs-section"
+    >
+      <div className="cs-section-head">
+        <span className="cs-section-index">{index}</span>
+        <h2 id={`${id}-title`} className="cs-section-title">
+          {label}
+        </h2>
+      </div>
+      <div className="cs-section-body">{children}</div>
     </section>
   );
 }
 
-function MetadataRow({ label, children }: { label: string; children: ReactNode }) {
+function MetadataRow({
+  label,
+  children,
+}: {
+  label: string;
+  children: ReactNode;
+}) {
   return (
-    <div className="grid grid-cols-[7.5rem_minmax(0,1fr)] gap-3 border-b border-line py-3">
-      <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-        {label}
-      </dt>
-      <dd className="text-sm leading-[1.5] text-paper">{children}</dd>
+    <div className="cs-record-row">
+      <dt>{label}</dt>
+      <dd>{children}</dd>
     </div>
   );
 }
@@ -60,318 +64,409 @@ export function CaseStudy({
   related: Project[];
 }) {
   const status = statusMeta[project.status];
+  const heroPortrait = project.media
+    ? project.media.width < project.media.height
+    : false;
+  const galleryMedia = (caseStudy.gallery ?? []).filter(
+    (media) => !(project.media && media.src === project.media.src),
+  );
+
+  const sectionBlocks: Array<{
+    id: string;
+    label: string;
+    content: ReactNode;
+  }> = [];
+
+  if (caseStudy.sections?.length) {
+    sectionBlocks.push({
+      id: "case-overview",
+      label: "Overview",
+      content: (
+        <div className="cs-overview">
+          {caseStudy.sections.map((section) => (
+            <div key={section.title}>
+              <h3 className="cs-subtitle">{section.title}</h3>
+              <div className="cs-prose-stack">
+                {section.body.map((paragraph) => (
+                  <p key={paragraph} className="cs-prose">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      ),
+    });
+  }
+
+  sectionBlocks.push({
+    id: "case-objectives",
+    label: "Objectives",
+    content: (
+      <ol className="cs-numbered">
+        {caseStudy.objectives.map((objective, index) => (
+          <li key={objective}>
+            <span className="cs-number">{String(index + 1).padStart(2, "0")}</span>
+            <p className="cs-prose">{objective}</p>
+          </li>
+        ))}
+      </ol>
+    ),
+  });
+
+  sectionBlocks.push({
+    id: "case-features",
+    label: "Implemented",
+    content: (
+      <ul className="cs-feature-grid">
+        {caseStudy.features.map((feature) => (
+          <li key={feature}>{feature}</li>
+        ))}
+      </ul>
+    ),
+  });
+
+  sectionBlocks.push({
+    id: "case-architecture",
+    label: "Architecture",
+    content: (
+      <>
+        <p className="cs-prose">{caseStudy.architecture.summary}</p>
+        <ol className="cs-arch-steps">
+          {caseStudy.architecture.steps.map((step, index) => (
+            <li key={step}>
+              <span className="cs-arch-step">{step}</span>
+              {index < caseStudy.architecture.steps.length - 1 ? (
+                <ArrowRight className="cs-arch-arrow" aria-hidden="true" />
+              ) : null}
+            </li>
+          ))}
+        </ol>
+        {caseStudy.architecture.notes?.length ? (
+          <ul className="cs-notes">
+            {caseStudy.architecture.notes.map((note) => (
+              <li key={note}>{note}</li>
+            ))}
+          </ul>
+        ) : null}
+      </>
+    ),
+  });
+
+  sectionBlocks.push({
+    id: "case-challenges",
+    label: "Technical decisions",
+    content: (
+      <ol className="cs-challenges">
+        {caseStudy.challenges.map((challenge, index) => (
+          <li key={challenge.title}>
+            <span className="cs-number">{String(index + 1).padStart(2, "0")}</span>
+            <div className="cs-challenge-body">
+              <h3 className="cs-challenge-title">{challenge.title}</h3>
+              <p className="cs-prose">
+                <span className="cs-challenge-label">Problem</span>
+                {challenge.problem}
+              </p>
+              <p className="cs-prose">
+                <span className="cs-challenge-label">Resolution</span>
+                {challenge.resolution}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    ),
+  });
+
+  sectionBlocks.push({
+    id: "case-testing",
+    label: "Verification",
+    content: (
+      <dl className="cs-testing">
+        {caseStudy.testing.map((test) => (
+          <div key={test.label} className="cs-testing-row">
+            <dt>{test.label}</dt>
+            <dd>{test.result}</dd>
+          </div>
+        ))}
+      </dl>
+    ),
+  });
+
+  if (galleryMedia.length) {
+    sectionBlocks.push({
+      id: "case-evidence",
+      label: "Evidence",
+      content: (
+        <div className="cs-gallery">
+          {galleryMedia.map((media, index) => {
+            const portrait = media.height > media.width;
+            const square = media.height === media.width;
+            const landscape = media.width > media.height;
+            const lastOdd =
+              index === galleryMedia.length - 1 &&
+              galleryMedia.length % 2 === 1;
+            const wide =
+              ((portrait || square) && lastOdd) ||
+              (landscape && galleryMedia.length <= 2);
+            const classes = [
+              "cs-gallery-item",
+              wide ? "is-wide" : "",
+              portrait ? "is-portrait" : "",
+              square ? "is-square" : "",
+            ]
+              .filter(Boolean)
+              .join(" ");
+            const sizes = portrait
+              ? "(min-width: 640px) 300px, 80vw"
+              : square
+                ? "(min-width: 640px) 460px, 90vw"
+                : wide
+                  ? "(min-width: 1240px) 780px, (min-width: 1024px) 58vw, 94vw"
+                  : "(min-width: 1024px) 35vw, (min-width: 640px) 44vw, 100vw";
+
+            return (
+              <ProjectMedia
+                key={media.src}
+                media={media}
+                intrinsicAspect
+                sizes={sizes}
+                className={classes}
+              />
+            );
+          })}
+        </div>
+      ),
+    });
+  }
+
+  sectionBlocks.push({
+    id: "case-limitations",
+    label: "Limitations",
+    content: (
+      <ul className="cs-limitations">
+        {caseStudy.limitations.map((limitation) => (
+          <li key={limitation}>{limitation}</li>
+        ))}
+      </ul>
+    ),
+  });
+
+  const relatedIndex = String(sectionBlocks.length + 1).padStart(2, "0");
 
   return (
     <>
-      <section aria-labelledby="case-title" className="border-b border-line">
-        <div className="mx-auto max-w-[1320px] px-5 pb-12 pt-8 md:px-8 lg:pb-16 lg:pt-10">
-          <nav aria-label="Breadcrumb" className="mb-8">
-            <Link
-              href="/projects"
-              className="inline-flex min-h-11 items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:text-accent"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-              All projects
-            </Link>
+      <section aria-labelledby="case-title" className="cs-hero">
+        <div className="page-wrap">
+          <nav aria-label="Breadcrumb" className="cs-crumbs-wrap">
+            <ol className="cs-crumbs">
+              <li>
+                <Link href="/" className="ph-link-quiet">
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true" className="cs-crumb-sep">
+                /
+              </li>
+              <li>
+                <Link href="/projects" className="ph-link-quiet">
+                  All projects
+                </Link>
+              </li>
+              <li aria-hidden="true" className="cs-crumb-sep">
+                /
+              </li>
+              <li aria-current="page" className="cs-crumb-current">
+                {project.title}
+              </li>
+            </ol>
           </nav>
 
-          <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
-            <div className="lg:col-span-7">
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                  {project.year}
-                </span>
+          <div className="cs-hero-grid">
+            <div className="cs-hero-main">
+              <div className="cs-hero-meta">
+                <span className="cs-year">{project.year}</span>
                 <StatusBadge label={status.label} tone={status.tone} />
-                <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  {project.categories.map((category) => categoryMeta[category]).join(" · ")}
+                <span className="cs-cats">
+                  {project.categories
+                    .map((category) => categoryMeta[category])
+                    .join(" · ")}
                 </span>
               </div>
 
-              <h1
-                id="case-title"
-                className="mt-5 max-w-[16ch] font-serif text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.96] tracking-[-0.03em] text-balance"
-              >
+              <h1 id="case-title" className="cs-title">
                 {project.title}
               </h1>
 
-              <p className="mt-6 max-w-[58ch] text-[17px] leading-[1.65] text-muted">
-                {caseStudy.lede}
-              </p>
+              <p className="cs-lede">{caseStudy.lede}</p>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="cs-hero-actions">
                 {project.links.map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
                     target="_blank"
                     rel="noreferrer noopener"
-                    className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                    className="ph-btn ph-btn-secondary ph-btn-sm"
                   >
                     {link.label}
-                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    <ArrowUpRight aria-hidden="true" />
                   </a>
                 ))}
                 {project.links.length === 0 ? (
-                  <p className="inline-flex min-h-11 items-center border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                    No public link
-                  </p>
+                  <span className="cs-nolink">No public link</span>
                 ) : null}
-                {caseStudy.gallery?.length ? (
-                  <a
-                    href="#case-evidence"
-                    className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-accent transition-colors duration-200 hover:border-accent active:translate-y-px"
-                  >
-                    View gallery
+                {galleryMedia.length ? (
+                  <a href="#case-evidence" className="ph-link-quiet">
+                    View gallery <span aria-hidden="true">↓</span>
                   </a>
                 ) : null}
               </div>
             </div>
 
-            <div className="lg:col-span-5">
+            <div className="cs-hero-media">
               {project.media ? (
-                <ProjectMedia
-                  media={project.media}
-                  priority
-                  sizes="(min-width: 1024px) 40vw, 100vw"
-                />
+                <div
+                  className={
+                    heroPortrait ? "cs-media-frame is-portrait" : "cs-media-frame"
+                  }
+                >
+                  <ProjectMedia
+                    media={project.media}
+                    preload
+                    intrinsicAspect
+                    sizes={
+                      heroPortrait
+                        ? "(min-width: 640px) 280px, 75vw"
+                        : "(min-width: 1024px) 38vw, 100vw"
+                    }
+                  />
+                </div>
               ) : (
-                <div className="flex min-h-56 items-end border border-line bg-surface p-5">
-                  <p className="max-w-[34ch] font-mono text-[11px] uppercase leading-[1.7] tracking-[0.1em] text-muted">
-                    No publishable screenshot is available for this build.
+                <div className="media-empty">
+                  <p>
+                    No publishable screenshot is available for this build. The
+                    case study states the simulation boundary plainly.
                   </p>
                 </div>
               )}
             </div>
           </div>
+
+          {caseStudy.metrics?.length ? (
+            <dl className="cs-metrics">
+              {caseStudy.metrics.map((metric) => (
+                <div key={metric.label}>
+                  <dt>{metric.label}</dt>
+                  <dd>{metric.value}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
         </div>
       </section>
 
-      <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-        <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="space-y-10 lg:col-span-8">
-            <CaseSection id="case-objectives" index="01" label="Objectives">
-              <ol className="space-y-4">
-                {caseStudy.objectives.map((objective, index) => (
-                  <li key={objective} className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-3">
-                    <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span className="max-w-[62ch] text-[16px] leading-[1.65] text-paper">
-                      {objective}
-                    </span>
-                  </li>
-                ))}
-              </ol>
-            </CaseSection>
-
-            <CaseSection id="case-features" index="02" label="Implemented">
-              <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
-                {caseStudy.features.map((feature) => (
-                  <li key={feature} className="flex gap-3 border-t border-line pt-3 text-[15px] leading-[1.6] text-muted first:border-t-0 first:pt-0 sm:[&:nth-child(2)]:border-t-0 sm:[&:nth-child(2)]:pt-0">
-                    <span className="mt-[0.7em] h-px w-3 shrink-0 bg-accent" aria-hidden="true" />
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-            </CaseSection>
-
-            <CaseSection id="case-architecture" index="03" label="Architecture">
-              <p className="max-w-[64ch] text-[16px] leading-[1.65] text-muted">
-                {caseStudy.architecture.summary}
-              </p>
-              <ol className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-3">
-                {caseStudy.architecture.steps.map((step, index) => (
-                  <li key={step} className="flex items-center gap-3">
-                    <span className="border border-line bg-surface px-3 py-2 font-mono text-[11px] uppercase tracking-[0.1em] text-paper">
-                      {step}
-                    </span>
-                    {index < caseStudy.architecture.steps.length - 1 ? (
-                      <span className="font-mono text-[12px] text-muted" aria-hidden="true">
-                        →
-                      </span>
-                    ) : null}
-                  </li>
-                ))}
-              </ol>
-              {caseStudy.architecture.notes?.length ? (
-                <ul className="mt-6 space-y-3 border-t border-line pt-4">
-                  {caseStudy.architecture.notes.map((note) => (
-                    <li key={note} className="flex gap-3 text-sm leading-[1.6] text-muted">
-                      <span className="mt-[0.65em] h-px w-3 shrink-0 bg-line-strong" aria-hidden="true" />
-                      {note}
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </CaseSection>
-
-            <CaseSection id="case-challenges" index="04" label="Challenges">
-              <ol className="space-y-8">
-                {caseStudy.challenges.map((challenge, index) => (
-                  <li key={challenge.title} className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-3">
-                    <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <h3 className="font-serif text-[1.45rem] leading-tight tracking-[-0.015em]">
-                        {challenge.title}
-                      </h3>
-                      <p className="mt-3 max-w-[62ch] text-[15px] leading-[1.65] text-muted">
-                        <span className="mr-2 font-mono text-[10px] uppercase tracking-[0.12em] text-accent">
-                          Problem
-                        </span>
-                        {challenge.problem}
-                      </p>
-                      <p className="mt-2 max-w-[62ch] text-[15px] leading-[1.65] text-muted">
-                        <span className="mr-2 font-mono text-[10px] uppercase tracking-[0.12em] text-accent">
-                          Resolution
-                        </span>
-                        {challenge.resolution}
-                      </p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </CaseSection>
-
-            <CaseSection id="case-testing" index="05" label="Verification">
-              <dl className="border-t border-line">
-                {caseStudy.testing.map((test) => (
-                  <div
-                    key={test.label}
-                    className="grid gap-2 border-b border-line py-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-6"
-                  >
-                    <dt className="font-mono text-[11px] uppercase leading-[1.6] tracking-[0.1em] text-muted">
-                      {test.label}
-                    </dt>
-                    <dd className="text-sm leading-[1.6] text-paper">{test.result}</dd>
-                  </div>
-                ))}
-              </dl>
-            </CaseSection>
-
-            <CaseSection id="case-evidence" index="06" label="Evidence">
-              {caseStudy.gallery?.length ? (
-                <div className="grid gap-6 sm:grid-cols-2">
-                  {caseStudy.gallery.map((media) => {
-                    const landscapeVideo =
-                      media.kind === "video" && media.width > media.height;
-                    return (
-                      <ProjectMedia
-                        key={media.src}
-                        media={media}
-                        className={landscapeVideo ? "sm:col-span-2" : undefined}
-                        sizes={
-                          landscapeVideo
-                            ? "(min-width: 1320px) 1232px, 94vw"
-                            : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        }
-                      />
-                    );
-                  })}
-                </div>
-              ) : (
-                <p className="max-w-[62ch] text-[15px] leading-[1.65] text-muted">
-                  No additional publishable screenshot is available. The evidence
-                  above is limited to the source, test output, and any media already
-                  shown.
-                </p>
-              )}
-            </CaseSection>
-
-            <CaseSection id="case-limitations" index="07" label="Limitations">
-              <ul className="space-y-3">
-                {caseStudy.limitations.map((limitation) => (
-                  <li key={limitation} className="flex gap-3 border-t border-line pt-3 text-[15px] leading-[1.65] text-muted">
-                    <span className="mt-[0.7em] h-px w-3 shrink-0 bg-line-strong" aria-hidden="true" />
-                    {limitation}
-                  </li>
-                ))}
-              </ul>
-            </CaseSection>
-          </div>
-
-          <aside className="order-first lg:order-none lg:col-span-4" aria-label="Project metadata">
-            <div className="lg:sticky lg:top-[calc(var(--header-height)+24px)]">
-              <p className="border-b border-line pb-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+      <div className="page-wrap cs-layout-wrap">
+        <div className="cs-layout">
+          <aside className="cs-aside" aria-labelledby="case-record-title">
+            <div className="cs-record">
+              <h2 id="case-record-title" className="ph-label cs-record-heading">
                 Project record
-              </p>
-              <dl>
+              </h2>
+              <dl className="cs-record-list">
                 <MetadataRow label="Year">{project.year}</MetadataRow>
                 <MetadataRow label="Status">
                   <StatusBadge label={status.label} tone={status.tone} />
                 </MetadataRow>
                 <MetadataRow label="Role">{project.role}</MetadataRow>
-                <MetadataRow label="Attribution">{project.attribution}</MetadataRow>
+                <MetadataRow label="Attribution">
+                  {project.attribution}
+                </MetadataRow>
                 <MetadataRow label="Visibility">
                   {visibilityMeta[project.visibility]}
+                </MetadataRow>
+                <MetadataRow label="Disciplines">
+                  {project.categories
+                    .map((category) => categoryMeta[category])
+                    .join(" · ")}
                 </MetadataRow>
                 <MetadataRow label="Stack">
                   <TechList items={project.stack} />
                 </MetadataRow>
               </dl>
 
-              <div className="mt-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-                  Links
-                </p>
+              <div className="cs-record-links">
+                <h3 className="ph-label">Links</h3>
                 {project.links.length ? (
-                  <ul className="mt-3 space-y-2">
+                  <ul>
                     {project.links.map((link) => (
                       <li key={link.href}>
                         <a
                           href={link.href}
                           target="_blank"
                           rel="noreferrer noopener"
-                          className="inline-flex min-h-11 items-center gap-2 text-sm text-paper transition-colors duration-200 hover:text-accent"
+                          className="ph-link-quiet"
                         >
                           {link.label}
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          <ArrowUpRight aria-hidden="true" />
                         </a>
                       </li>
                     ))}
                   </ul>
                 ) : (
-                  <p className="mt-3 text-sm leading-[1.6] text-muted">
+                  <p className="cs-record-empty">
                     Private, local, or unpublished build. No public link is
                     available.
                   </p>
                 )}
               </div>
 
-              <p className="mt-6 border-t border-line pt-4 text-sm leading-[1.6] text-muted">
-                {project.note}
-              </p>
+              {project.note ? (
+                <p className="ph-plate-note cs-record-note">{project.note}</p>
+              ) : null}
             </div>
           </aside>
+
+          <div className="cs-main">
+            {sectionBlocks.map((section, index) => (
+              <CaseSection
+                key={section.id}
+                id={section.id}
+                index={String(index + 1).padStart(2, "0")}
+                label={section.label}
+              >
+                {section.content}
+              </CaseSection>
+            ))}
+          </div>
         </div>
       </div>
 
       {related.length ? (
-        <section aria-labelledby="related-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <h2
-              id="related-title"
-              className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent"
-            >
-              08 / Related
-            </h2>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <section aria-labelledby="related-title" className="page-section cs-related">
+          <div className="page-wrap">
+            <header className="cs-section-head">
+              <span className="cs-section-index">{relatedIndex}</span>
+              <h2 id="related-title" className="cs-section-title">
+                Related projects
+              </h2>
+            </header>
+            <div className="cs-related-grid">
               {related.map((item) => (
                 <Link
                   key={item.slug}
                   href={`/projects/${item.slug}`}
-                  className="group border border-line p-5 transition-colors duration-200 hover:border-accent"
+                  className="cs-related-card"
                 >
-                  <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                    {item.year} · {item.categories.map((category) => categoryMeta[category]).join(" · ")}
+                  <p className="cs-related-meta">
+                    {item.year} ·{" "}
+                    {item.categories
+                      .map((category) => categoryMeta[category])
+                      .join(" · ")}
                   </p>
-                  <h3 className="mt-3 font-serif text-2xl leading-tight tracking-[-0.02em] group-hover:text-accent">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 max-w-[52ch] text-sm leading-[1.6] text-muted">
-                    {item.summary}
-                  </p>
+                  <h3>{item.title}</h3>
+                  <p className="cs-related-summary">{item.summary}</p>
                 </Link>
               ))}
             </div>
@@ -379,32 +474,26 @@ export function CaseStudy({
         </section>
       ) : null}
 
-      <nav
-        aria-label="Project pagination"
-        className="mx-auto grid max-w-[1320px] gap-px border-t border-line bg-line px-0 sm:grid-cols-2"
-      >
-        <Link
-          href={`/projects/${previous.slug}`}
-          className="group flex min-h-28 flex-col justify-center bg-ink px-5 py-6 transition-colors duration-200 hover:bg-surface md:px-8"
-        >
-          <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-            ← Previous
-          </span>
-          <span className="mt-2 font-serif text-xl leading-tight group-hover:text-accent">
-            {previous.title}
-          </span>
-        </Link>
-        <Link
-          href={`/projects/${next.slug}`}
-          className="group flex min-h-28 flex-col items-start justify-center bg-ink px-5 py-6 text-left transition-colors duration-200 hover:bg-surface sm:items-end md:px-8"
-        >
-          <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-            Next →
-          </span>
-          <span className="mt-2 font-serif text-xl leading-tight group-hover:text-accent">
-            {next.title}
-          </span>
-        </Link>
+      <nav aria-label="Project pagination" className="page-wrap cs-pager-wrap">
+        <div className="cs-pager">
+          <Link href={`/projects/${previous.slug}`} className="cs-pager-link">
+            <span className="cs-pager-label">
+              <ArrowLeft aria-hidden="true" />
+              Previous
+            </span>
+            <span className="cs-pager-title">{previous.title}</span>
+          </Link>
+          <Link
+            href={`/projects/${next.slug}`}
+            className="cs-pager-link is-next"
+          >
+            <span className="cs-pager-label">
+              Next
+              <ArrowRight aria-hidden="true" />
+            </span>
+            <span className="cs-pager-title">{next.title}</span>
+          </Link>
+        </div>
       </nav>
     </>
   );

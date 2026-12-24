@@ -1,0 +1,2078 @@
+{
+  "generatedAt": "2026-12-23T10:23:47.366Z",
+  "base": "http://localhost:3100",
+  "runs": [
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 435,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "02",
+          "cls": "pa-folio",
+          "tag": "P",
+          "fontSize": 12,
+          "weight": 500,
+          "ratio": 5.3,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "editor's eye.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 58.4,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "The unglamorous parts.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 32.8,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "06",
+          "cls": "pa-folio",
+          "tag": "P",
+          "fontSize": 12,
+          "weight": 500,
+          "ratio": 5.3,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "in public.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 58.4,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        }
+      ],
+      "controls": 71,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Obsidian Agent Bridge",
+          "w": 357,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 429,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Cinematic Code Lyrics",
+          "w": 357,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Motion Graphics Agent Skill",
+          "w": 450,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Campus Canteen",
+          "w": 271,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 204,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 182,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Gas Leak Alert",
+          "w": 146,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 319,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 365,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 222,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 391,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 398,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 112,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 47,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 79,
+          "h": 17,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "editorial",
+      "theme": "light",
+      "viewport": "mobile",
+      "samples": 425,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "02",
+          "cls": "pa-folio",
+          "tag": "P",
+          "fontSize": 12,
+          "weight": 500,
+          "ratio": 5.3,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "editor's eye.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 35.2,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "The unglamorous parts.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 24,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "06",
+          "cls": "pa-folio",
+          "tag": "P",
+          "fontSize": 12,
+          "weight": 500,
+          "ratio": 5.3,
+          "threshold": 4.5,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        },
+        {
+          "text": "in public.",
+          "cls": "",
+          "tag": "EM",
+          "fontSize": 35.2,
+          "weight": 400,
+          "ratio": 5.3,
+          "threshold": 3,
+          "fg": "rgb(29, 78, 216)",
+          "bg": "rgb(235,228,214)"
+        }
+      ],
+      "controls": 62,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Obsidian Agent Bridge",
+          "w": 265,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 317,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Cinematic Code Lyrics",
+          "w": 265,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Motion Graphics Agent Skill",
+          "w": 334,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "PPM Printing Service System",
+          "w": 347,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Campus Canteen",
+          "w": 201,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 204,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 182,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Gas Leak Alert",
+          "w": 146,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 222,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 112,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 47,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 79,
+          "h": 17,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "viewport": "desktop",
+      "samples": 435,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Languages",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Web & systems",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Creative & game",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Version control & AI tooling",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Education",
+          "cls": "pa-label",
+          "tag": "H3",
+          "fontSize": 11,
+          "weight": 500,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        }
+      ],
+      "controls": 71,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Obsidian Agent Bridge",
+          "w": 357,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 429,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Cinematic Code Lyrics",
+          "w": 357,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Motion Graphics Agent Skill",
+          "w": 450,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Campus Canteen",
+          "w": 271,
+          "h": 38,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 204,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 182,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Gas Leak Alert",
+          "w": 146,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 319,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 365,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 222,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 391,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 398,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 112,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 47,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 79,
+          "h": 17,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "editorial",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 425,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Languages",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Web & systems",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Creative & game",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Version control & AI tooling",
+          "cls": "",
+          "tag": "DT",
+          "fontSize": 11,
+          "weight": 400,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        },
+        {
+          "text": "Education",
+          "cls": "pa-label",
+          "tag": "H3",
+          "fontSize": 11,
+          "weight": 500,
+          "ratio": 7.11,
+          "threshold": 4.5,
+          "fg": "rgb(168, 161, 146)",
+          "bg": "rgb(23,21,15)"
+        }
+      ],
+      "controls": 62,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Obsidian Agent Bridge",
+          "w": 265,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 317,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Cinematic Code Lyrics",
+          "w": 265,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Motion Graphics Agent Skill",
+          "w": 334,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "PPM Printing Service System",
+          "w": 347,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Campus Canteen",
+          "w": 201,
+          "h": 29,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 204,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 182,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Gas Leak Alert",
+          "w": 146,
+          "h": 34,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 222,
+          "h": 31,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 112,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 47,
+          "h": 17,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 79,
+          "h": 17,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 350,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "101",
+          "cls": "pb-metric-value",
+          "tag": "P",
+          "fontSize": 36,
+          "weight": 600,
+          "ratio": 4.57,
+          "threshold": 3,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(238,241,247)"
+        },
+        {
+          "text": "inspected.",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 69.6,
+          "weight": 600,
+          "ratio": 4.82,
+          "threshold": 3,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Now",
+          "cls": "pb-eyebrow",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        }
+      ],
+      "controls": 70,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 257,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 168,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 193,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 264,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 294,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "E-Learning Preparation for BNSP Certifie",
+          "w": 437,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 187,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 318,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 321,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "showcase",
+      "theme": "light",
+      "viewport": "mobile",
+      "samples": 338,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "101",
+          "cls": "pb-metric-value",
+          "tag": "P",
+          "fontSize": 27.2,
+          "weight": 600,
+          "ratio": 4.57,
+          "threshold": 3,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(238,241,247)"
+        },
+        {
+          "text": "inspected.",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 44.85,
+          "weight": 600,
+          "ratio": 4.82,
+          "threshold": 3,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Now",
+          "cls": "pb-eyebrow",
+          "tag": "P",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        },
+        {
+          "text": "Next",
+          "cls": "",
+          "tag": "SPAN",
+          "fontSize": 10.5,
+          "weight": 400,
+          "ratio": 4.82,
+          "threshold": 4.5,
+          "fg": "rgb(37, 99, 235)",
+          "bg": "rgb(245,247,251)"
+        }
+      ],
+      "controls": 61,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 238,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 155,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 179,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 264,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 294,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 187,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "viewport": "desktop",
+      "samples": 350,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Resume",
+          "cls": "pb-btn pb-btn-primary pb-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Inspect the work",
+          "cls": "pb-btn pb-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Open case study",
+          "cls": "pb-btn pb-btn-primary pb-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Bekasi · UTC+7",
+          "cls": "pb-portrait-tag",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Run",
+          "cls": "pb-btn pb-btn-primary pb-btn-sm",
+          "tag": "BUTTON",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 70,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 257,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 168,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 193,
+          "h": 32,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 264,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 294,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "E-Learning Preparation for BNSP Certifie",
+          "w": 437,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 187,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 318,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 321,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "showcase",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 338,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Inspect the work",
+          "cls": "pb-btn pb-btn-primary",
+          "tag": "A",
+          "fontSize": 13.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Open case study",
+          "cls": "pb-btn pb-btn-primary pb-btn-sm",
+          "tag": "A",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Bekasi · UTC+7",
+          "cls": "pb-portrait-tag",
+          "tag": "SPAN",
+          "fontSize": 10,
+          "weight": 400,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "Run",
+          "cls": "pb-btn pb-btn-primary pb-btn-sm",
+          "tag": "BUTTON",
+          "fontSize": 13,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "hafizhziyad@gmail.com",
+          "cls": "pb-cta-email",
+          "tag": "A",
+          "fontSize": 15.2,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 61,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 238,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 155,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 179,
+          "h": 30,
+          "inline": false
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 264,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 294,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 187,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "viewport": "desktop",
+      "samples": 282,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "101 tests collected",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "30 round Studio soak",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "19/19 automated tests",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "−16.2 LUFS integrated",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "47 + 19 checks passed",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 55,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 208,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 135,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 156,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 265,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 295,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "E-Learning Preparation for BNSP Certifie",
+          "w": 440,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 188,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 319,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 323,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "minimal",
+      "theme": "light",
+      "viewport": "mobile",
+      "samples": 273,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "101 tests collected",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "30 round Studio soak",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "19/19 automated tests",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "−16.2 LUFS integrated",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "47 + 19 checks passed",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 49,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 208,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 135,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 156,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 265,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 295,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 188,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "viewport": "desktop",
+      "samples": 282,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "101 tests collected",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "30 round Studio soak",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "19/19 automated tests",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "−16.2 LUFS integrated",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "47 + 19 checks passed",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 55,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 208,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 135,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 156,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 265,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 295,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "E-Learning Preparation for BNSP Certifie",
+          "w": 440,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 188,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Web Recon 101: How to Map the Attack Sur",
+          "w": 319,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Global Entrepreneurship & Innovation Boo",
+          "w": 323,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "concept": "minimal",
+      "theme": "dark",
+      "viewport": "mobile",
+      "samples": 273,
+      "failures": [],
+      "lowest": [
+        {
+          "text": "Skip to content",
+          "cls": "skip-link",
+          "tag": "A",
+          "fontSize": 14,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "101 tests collected",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "30 round Studio soak",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "19/19 automated tests",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "−16.2 LUFS integrated",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        },
+        {
+          "text": "47 + 19 checks passed",
+          "cls": "",
+          "tag": "LI",
+          "fontSize": 11.5,
+          "weight": 500,
+          "ratio": 5.17,
+          "threshold": 4.5,
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(37,99,235)"
+        }
+      ],
+      "controls": 49,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Survive the Random Chaos",
+          "w": 208,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "3D Coin Collector",
+          "w": 135,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "AI Agent Workspace",
+          "w": 156,
+          "h": 22,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Introduction to Large Language Models",
+          "w": 265,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Lab: Troubleshoot Your Code Using IBM Bo",
+          "w": 295,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Data Science Fundamentals",
+          "w": 188,
+          "h": 26,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "All three prototypes",
+          "w": 108,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Resume",
+          "w": 45,
+          "h": 16,
+          "inline": true
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Back to top ↑",
+          "w": 75,
+          "h": 16,
+          "inline": true
+        }
+      ]
+    }
+  ]
+}

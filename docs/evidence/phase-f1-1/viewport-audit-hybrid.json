@@ -1,0 +1,1269 @@
+{
+  "generatedAt": "2026-12-23T12:13:10.132Z",
+  "base": "http://localhost:3100",
+  "note": "Edge launched without --hide-scrollbars so clientWidth reflects real vertical scrollbar width. Zoom is simulated as the layout viewport equal to physical window divided by zoom factor at matching devicePixelRatio.",
+  "runs": [
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-320",
+      "width": 320,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 320,
+      "clientWidth": 320,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 320,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 320,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 320,
+      "rootClientWidth": 320,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 88,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-360",
+      "width": 360,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 360,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 360,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 360,
+      "rootClientWidth": 360,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 101,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-375",
+      "width": 375,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 375,
+      "clientWidth": 375,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 375,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 375,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 375,
+      "rootClientWidth": 375,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 106,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-390",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 390,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 390,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 390,
+      "rootClientWidth": 390,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 111,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-414",
+      "width": 414,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 414,
+      "clientWidth": 414,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 414,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 414,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 414,
+      "rootClientWidth": 414,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 119,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-768",
+      "width": 768,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 753,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 753,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 753,
+      "rootClientWidth": 753,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-820",
+      "width": 820,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 820,
+      "clientWidth": 805,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 805,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 805,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 805,
+      "rootClientWidth": 805,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1024",
+      "width": 1024,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1024,
+      "clientWidth": 1009,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1009,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1009,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1009,
+      "rootClientWidth": 1009,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1180",
+      "width": 1180,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1180,
+      "clientWidth": 1165,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1165,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1165,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1165,
+      "rootClientWidth": 1165,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 106,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1280",
+      "width": 1280,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1280,
+      "clientWidth": 1265,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1265,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1265,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1265,
+      "rootClientWidth": 1265,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1366",
+      "width": 1366,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1366,
+      "clientWidth": 1351,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1351,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1351,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1351,
+      "rootClientWidth": 1351,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1440",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1425,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1425,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1425,
+      "rootClientWidth": 1425,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1536",
+      "width": 1536,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1536,
+      "clientWidth": 1521,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1521,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1521,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1521,
+      "rootClientWidth": 1521,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "width-1920",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1905,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1905,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1905,
+      "rootClientWidth": 1905,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "dark",
+      "label": "width-390",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollbarWidth": 0,
+      "documentScrollWidth": 390,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 390,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 390,
+      "rootClientWidth": 390,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 111,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "dark",
+      "label": "width-768",
+      "width": 768,
+      "height": 800,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 753,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 753,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 753,
+      "rootClientWidth": 753,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "dark",
+      "label": "width-1440",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1425,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1425,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1425,
+      "rootClientWidth": 1425,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-125%-on-1440x900",
+      "width": 1152,
+      "height": 720,
+      "dpr": 1.25,
+      "mobile": false,
+      "innerWidth": 1152,
+      "clientWidth": 1137,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1137,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1137,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1137,
+      "rootClientWidth": 1137,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 103,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-150%-on-1440x900",
+      "width": 960,
+      "height": 600,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 960,
+      "clientWidth": 945,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 945,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 945,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 945,
+      "rootClientWidth": 945,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-175%-on-1440x900",
+      "width": 823,
+      "height": 514,
+      "dpr": 1.75,
+      "mobile": false,
+      "innerWidth": 823,
+      "clientWidth": 808,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 808,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 808,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 808,
+      "rootClientWidth": 808,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-200%-on-1440x900",
+      "width": 720,
+      "height": 450,
+      "dpr": 2,
+      "mobile": false,
+      "innerWidth": 720,
+      "clientWidth": 705,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 705,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 705,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 705,
+      "rootClientWidth": 705,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-125%-on-1366x768",
+      "width": 1093,
+      "height": 614,
+      "dpr": 1.25,
+      "mobile": false,
+      "innerWidth": 1093,
+      "clientWidth": 1078,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1078,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1078,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1078,
+      "rootClientWidth": 1078,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 98,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-150%-on-1366x768",
+      "width": 911,
+      "height": 512,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 911,
+      "clientWidth": 896,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 896,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 896,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 896,
+      "rootClientWidth": 896,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-200%-on-1366x768",
+      "width": 683,
+      "height": 384,
+      "dpr": 2,
+      "mobile": false,
+      "innerWidth": 683,
+      "clientWidth": 668,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 668,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 668,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 668,
+      "rootClientWidth": 668,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "SPAN",
+          "cls": "sr-only",
+          "text": "Open menu",
+          "clientWidth": 1,
+          "scrollWidth": 63
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 135,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 4,
+      "xScrollers": [],
+      "h1": 1
+    },
+    {
+      "concept": "hybrid",
+      "theme": "light",
+      "label": "zoom-150%-on-1920x1080",
+      "width": 1280,
+      "height": 720,
+      "dpr": 1.5,
+      "mobile": false,
+      "innerWidth": 1280,
+      "clientWidth": 1265,
+      "scrollbarWidth": 15,
+      "documentScrollWidth": 1265,
+      "documentOverflow": 0,
+      "bodyScrollWidth": 1265,
+      "bodyOverflow": 0,
+      "rootScrollWidth": 1265,
+      "rootClientWidth": 1265,
+      "beyond": [],
+      "beyondCount": 0,
+      "clippedText": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Search projects",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "text": "Terminal command",
+          "clientWidth": 1,
+          "scrollWidth": 115
+        },
+        {
+          "tag": "FIGCAPTION",
+          "cls": "",
+          "text": "SUHU Training and Consulting",
+          "clientWidth": 114,
+          "scrollWidth": 151
+        }
+      ],
+      "clippedTextCount": 3,
+      "xScrollers": [],
+      "h1": 1
+    }
+  ]
+}

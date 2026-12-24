@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-24T06:27:01.616Z",
+  "archiveLocation": "home:/portfolio-evidence-local/phase-g1/archive",
+  "manifest": "manifest.json (626 archived files; original relative paths, bytes, SHA-256)",
+  "checksums": "SHA256SUMS.txt",
+  "sourceHead": "6d0c8de9a3570e824044984ce8d23d43955017ee",
+  "archived": {
+    "fileCount": 626,
+    "totalBytes": 256534166
+  },
+  "removedFromRepo": {
+    "fileCount": 622,
+    "totalBytes": 256439232,
+    "categories": {
+      "historicalPng": {
+        "count": 413,
+        "bytes": 109451842
+      },
+      "rawLighthouseJson": {
+        "count": 194,
+        "bytes": 146316353
+      },
+      "legacyRootFiles": {
+        "count": 2,
+        "bytes": 489254
+      },
+      "unusedPublicImages": {
+        "count": 3,
+        "bytes": 71034
+      },
+      "obsoleteScripts": {
+        "count": 9,
+        "bytes": 110648
+      },
+      "obsoleteConfig": {
+        "count": 1,
+        "bytes": 101
+      }
+    }
+  },
+  "retainedCompactSummariesRestoredFromArchive": [
+    "docs/evidence/phase-2.1/lighthouse-summary.json",
+    "docs/evidence/phase-2/lighthouse-summary.json",
+    "docs/evidence/phase-f2/lighthouse-results.json",
+    "docs/evidence/phase-g/lighthouse-results.json"
+  ],
+  "verification": {
+    "integrityChecked": 626,
+    "integrityMismatches": 0,
+    "sampleRecoveryChecked": 7,
+    "sampleRecoveryAllMatch": true,
+    "recoveryFiles": [
+      "index.html",
+      "IMG_7475.JPG",
+      "public/images/cinematic.webp",
+      "scripts/hybrid-functional.mjs",
+      "postcss.config.mjs",
+      "docs/evidence/phase-5d/fullpage/desktop-home.png",
+      "docs/evidence/phase-d/lighthouse/after-home-mobile-1.json"
+    ]
+  },
+  "preserved": [
+    "phase reports",
+    "compact verification summaries",
+    "representative WebP evidence screenshots",
+    "design references",
+    "active verification/maintenance scripts",
+    "all production media",
+    "all Git checkpoints/tags"
+  ]
+}

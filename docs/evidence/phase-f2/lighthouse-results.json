@@ -1,0 +1,1931 @@
+{
+  "generatedAt": "2026-12-23T16:14:43.300Z",
+  "base": "http://localhost:3100",
+  "tool": "Lighthouse CLI 13.8.0 via cached npx; headless Edge; local production next start",
+  "conditions": {
+    "mobile": "Lighthouse default mobile emulation + simulated throttling",
+    "desktop": "Lighthouse --preset=desktop",
+    "mobileRunsPerSurface": 3,
+    "desktopRunsPerSurface": 1
+  },
+  "surfaces": [
+    {
+      "key": "home",
+      "route": "/",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 909,
+          "fcpMs": 909,
+          "cls": 0,
+          "tbtMs": 89,
+          "speedIndexMs": 909,
+          "totalKiB": 387.4,
+          "jsKiB": 164.8,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 4.9,
+          "documentKiB": 23.9,
+          "otherKiB": 7.9
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            908,
+            958
+          ],
+          "fcpMs": [
+            908,
+            958
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            40,
+            126
+          ],
+          "speedIndexMs": [
+            908,
+            958
+          ],
+          "totalKiB": [
+            387.4,
+            387.4
+          ],
+          "jsKiB": [
+            164.8,
+            164.8
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            4.9,
+            4.9
+          ],
+          "documentKiB": [
+            23.9,
+            23.9
+          ],
+          "otherKiB": [
+            7.9,
+            7.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "fcpMs": 909,
+            "cls": 0,
+            "tbtMs": 89,
+            "speedIndexMs": 909,
+            "totalKiB": 387.4,
+            "jsKiB": 164.8,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 4.9,
+            "documentKiB": 23.9,
+            "otherKiB": 7.9,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10552
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 958,
+            "fcpMs": 958,
+            "cls": 0,
+            "tbtMs": 40,
+            "speedIndexMs": 958,
+            "totalKiB": 387.4,
+            "jsKiB": 164.8,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 4.9,
+            "documentKiB": 23.9,
+            "otherKiB": 7.9,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10576
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "fcpMs": 908,
+            "cls": 0,
+            "tbtMs": 126,
+            "speedIndexMs": 908,
+            "totalKiB": 387.4,
+            "jsKiB": 164.8,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 4.9,
+            "documentKiB": 23.9,
+            "otherKiB": 7.9,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10507
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 287,
+          "fcpMs": 260,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 260,
+          "totalKiB": 388.8,
+          "jsKiB": 164.8,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 6.3,
+          "documentKiB": 23.9,
+          "otherKiB": 7.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            287,
+            287
+          ],
+          "fcpMs": [
+            260,
+            260
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            260,
+            260
+          ],
+          "totalKiB": [
+            388.8,
+            388.8
+          ],
+          "jsKiB": [
+            164.8,
+            164.8
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            6.3,
+            6.3
+          ],
+          "documentKiB": [
+            23.9,
+            23.9
+          ],
+          "otherKiB": [
+            7.9,
+            7.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 287,
+            "fcpMs": 260,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 260,
+            "totalKiB": 388.8,
+            "jsKiB": 164.8,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 6.3,
+            "documentKiB": 23.9,
+            "otherKiB": 7.9,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10705
+          }
+        ]
+      }
+    },
+    {
+      "key": "projects",
+      "route": "/projects",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 759,
+          "fcpMs": 759,
+          "cls": 0,
+          "tbtMs": 21,
+          "speedIndexMs": 759,
+          "totalKiB": 404.7,
+          "jsKiB": 167.3,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 30.9,
+          "documentKiB": 11.4,
+          "otherKiB": 9.2
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            758,
+            759
+          ],
+          "fcpMs": [
+            758,
+            759
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            15,
+            21
+          ],
+          "speedIndexMs": [
+            758,
+            759
+          ],
+          "totalKiB": [
+            404.7,
+            404.7
+          ],
+          "jsKiB": [
+            167.3,
+            167.3
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            30.9,
+            30.9
+          ],
+          "documentKiB": [
+            11.4,
+            11.4
+          ],
+          "otherKiB": [
+            9.2,
+            9.2
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 21,
+            "speedIndexMs": 759,
+            "totalKiB": 404.7,
+            "jsKiB": 167.3,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 30.9,
+            "documentKiB": 11.4,
+            "otherKiB": 9.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10229
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 758,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 21,
+            "speedIndexMs": 758,
+            "totalKiB": 404.7,
+            "jsKiB": 167.3,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 30.9,
+            "documentKiB": 11.4,
+            "otherKiB": 9.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10095
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 15,
+            "speedIndexMs": 759,
+            "totalKiB": 404.7,
+            "jsKiB": 167.3,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 30.9,
+            "documentKiB": 11.4,
+            "otherKiB": 9.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10231
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 481,
+          "fcpMs": 207,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 207,
+          "totalKiB": 446.5,
+          "jsKiB": 167.3,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 64.2,
+          "documentKiB": 11.4,
+          "otherKiB": 17.8
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            481,
+            481
+          ],
+          "fcpMs": [
+            207,
+            207
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            207,
+            207
+          ],
+          "totalKiB": [
+            446.5,
+            446.5
+          ],
+          "jsKiB": [
+            167.3,
+            167.3
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            64.2,
+            64.2
+          ],
+          "documentKiB": [
+            11.4,
+            11.4
+          ],
+          "otherKiB": [
+            17.8,
+            17.8
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 481,
+            "fcpMs": 207,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 207,
+            "totalKiB": 446.5,
+            "jsKiB": 167.3,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 64.2,
+            "documentKiB": 11.4,
+            "otherKiB": 17.8,
+            "requestCount": 28,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10234
+          }
+        ]
+      }
+    },
+    {
+      "key": "case-oab",
+      "route": "/projects/obsidian-agent-bridge",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 906,
+          "fcpMs": 756,
+          "cls": 0,
+          "tbtMs": 51,
+          "speedIndexMs": 756,
+          "totalKiB": 524.2,
+          "jsKiB": 185.7,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 117.6,
+          "documentKiB": 13.2,
+          "otherKiB": 21.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            906,
+            908
+          ],
+          "fcpMs": [
+            756,
+            758
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            17,
+            62
+          ],
+          "speedIndexMs": [
+            756,
+            758
+          ],
+          "totalKiB": [
+            524.2,
+            524.2
+          ],
+          "jsKiB": [
+            185.7,
+            185.7
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            117.6,
+            117.6
+          ],
+          "documentKiB": [
+            13.2,
+            13.2
+          ],
+          "otherKiB": [
+            21.9,
+            21.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 17,
+            "speedIndexMs": 756,
+            "totalKiB": 524.2,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 117.6,
+            "documentKiB": 13.2,
+            "otherKiB": 21.9,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10093
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 62,
+            "speedIndexMs": 756,
+            "totalKiB": 524.2,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 117.6,
+            "documentKiB": 13.2,
+            "otherKiB": 21.9,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10230
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 51,
+            "speedIndexMs": 758,
+            "totalKiB": 524.2,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 117.6,
+            "documentKiB": 13.2,
+            "otherKiB": 21.9,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10306
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 246,
+          "fcpMs": 206,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 206,
+          "totalKiB": 524.2,
+          "jsKiB": 185.7,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 117.6,
+          "documentKiB": 13.2,
+          "otherKiB": 21.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            246,
+            246
+          ],
+          "fcpMs": [
+            206,
+            206
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            206,
+            206
+          ],
+          "totalKiB": [
+            524.2,
+            524.2
+          ],
+          "jsKiB": [
+            185.7,
+            185.7
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            117.6,
+            117.6
+          ],
+          "documentKiB": [
+            13.2,
+            13.2
+          ],
+          "otherKiB": [
+            21.9,
+            21.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 246,
+            "fcpMs": 206,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 206,
+            "totalKiB": 524.2,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 117.6,
+            "documentKiB": 13.2,
+            "otherKiB": 21.9,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10382
+          }
+        ]
+      }
+    },
+    {
+      "key": "case-ai-workspace",
+      "route": "/projects/ai-agent-workspace",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 907,
+          "fcpMs": 757,
+          "cls": 0,
+          "tbtMs": 21,
+          "speedIndexMs": 757,
+          "totalKiB": 405.9,
+          "jsKiB": 185.7,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 1.3,
+          "documentKiB": 11.1,
+          "otherKiB": 21.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            906,
+            907
+          ],
+          "fcpMs": [
+            756,
+            757
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            18,
+            45
+          ],
+          "speedIndexMs": [
+            756,
+            757
+          ],
+          "totalKiB": [
+            405.9,
+            405.9
+          ],
+          "jsKiB": [
+            185.7,
+            185.7
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            1.3,
+            1.3
+          ],
+          "documentKiB": [
+            11.1,
+            11.1
+          ],
+          "otherKiB": [
+            21.9,
+            21.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 45,
+            "speedIndexMs": 757,
+            "totalKiB": 405.9,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 1.3,
+            "documentKiB": 11.1,
+            "otherKiB": 21.9,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10239
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 18,
+            "speedIndexMs": 757,
+            "totalKiB": 405.9,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 1.3,
+            "documentKiB": 11.1,
+            "otherKiB": 21.9,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 9993
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 21,
+            "speedIndexMs": 756,
+            "totalKiB": 405.9,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 1.3,
+            "documentKiB": 11.1,
+            "otherKiB": 21.9,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 9962
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 246,
+          "fcpMs": 206,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 210,
+          "totalKiB": 405.9,
+          "jsKiB": 185.7,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 1.3,
+          "documentKiB": 11.1,
+          "otherKiB": 21.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            246,
+            246
+          ],
+          "fcpMs": [
+            206,
+            206
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            210,
+            210
+          ],
+          "totalKiB": [
+            405.9,
+            405.9
+          ],
+          "jsKiB": [
+            185.7,
+            185.7
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            1.3,
+            1.3
+          ],
+          "documentKiB": [
+            11.1,
+            11.1
+          ],
+          "otherKiB": [
+            21.9,
+            21.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 246,
+            "fcpMs": 206,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 210,
+            "totalKiB": 405.9,
+            "jsKiB": 185.7,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 1.3,
+            "documentKiB": 11.1,
+            "otherKiB": 21.9,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10216
+          }
+        ]
+      }
+    },
+    {
+      "key": "credentials",
+      "route": "/credentials",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1282,
+          "fcpMs": 757,
+          "cls": 0,
+          "tbtMs": 22,
+          "speedIndexMs": 757,
+          "totalKiB": 422.2,
+          "jsKiB": 155.4,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 68.6,
+          "documentKiB": 11.7,
+          "otherKiB": 0.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1281,
+            1283
+          ],
+          "fcpMs": [
+            756,
+            758
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            19,
+            68
+          ],
+          "speedIndexMs": [
+            756,
+            758
+          ],
+          "totalKiB": [
+            422.2,
+            422.2
+          ],
+          "jsKiB": [
+            155.4,
+            155.4
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            68.6,
+            68.6
+          ],
+          "documentKiB": [
+            11.7,
+            11.7
+          ],
+          "otherKiB": [
+            0.6,
+            0.6
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1282,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 22,
+            "speedIndexMs": 757,
+            "totalKiB": 422.2,
+            "jsKiB": 155.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 68.6,
+            "documentKiB": 11.7,
+            "otherKiB": 0.6,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10265
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1283,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 19,
+            "speedIndexMs": 758,
+            "totalKiB": 422.2,
+            "jsKiB": 155.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 68.6,
+            "documentKiB": 11.7,
+            "otherKiB": 0.6,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10090
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1281,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 68,
+            "speedIndexMs": 756,
+            "totalKiB": 422.2,
+            "jsKiB": 155.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 68.6,
+            "documentKiB": 11.7,
+            "otherKiB": 0.6,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10428
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 207,
+          "fcpMs": 207,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 207,
+          "totalKiB": 413.8,
+          "jsKiB": 155.4,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 60.2,
+          "documentKiB": 11.7,
+          "otherKiB": 0.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            207,
+            207
+          ],
+          "fcpMs": [
+            207,
+            207
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            207,
+            207
+          ],
+          "totalKiB": [
+            413.8,
+            413.8
+          ],
+          "jsKiB": [
+            155.4,
+            155.4
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            60.2,
+            60.2
+          ],
+          "documentKiB": [
+            11.7,
+            11.7
+          ],
+          "otherKiB": [
+            0.6,
+            0.6
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 207,
+            "fcpMs": 207,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 207,
+            "totalKiB": 413.8,
+            "jsKiB": 155.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 60.2,
+            "documentKiB": 11.7,
+            "otherKiB": 0.6,
+            "requestCount": 28,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10290
+          }
+        ]
+      }
+    },
+    {
+      "key": "github",
+      "route": "/github",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 756,
+          "fcpMs": 756,
+          "cls": 0,
+          "tbtMs": 24,
+          "speedIndexMs": 756,
+          "totalKiB": 369.4,
+          "jsKiB": 165.2,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 0,
+          "documentKiB": 9.1,
+          "otherKiB": 9.2
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            755,
+            759
+          ],
+          "fcpMs": [
+            755,
+            759
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            21,
+            25
+          ],
+          "speedIndexMs": [
+            755,
+            759
+          ],
+          "totalKiB": [
+            369.4,
+            369.4
+          ],
+          "jsKiB": [
+            165.2,
+            165.2
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            9.1,
+            9.1
+          ],
+          "otherKiB": [
+            9.2,
+            9.2
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 755,
+            "fcpMs": 755,
+            "cls": 0,
+            "tbtMs": 21,
+            "speedIndexMs": 755,
+            "totalKiB": 369.4,
+            "jsKiB": 165.2,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 9.1,
+            "otherKiB": 9.2,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10049
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 25,
+            "speedIndexMs": 759,
+            "totalKiB": 369.4,
+            "jsKiB": 165.2,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 9.1,
+            "otherKiB": 9.2,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 9949
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 756,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 24,
+            "speedIndexMs": 756,
+            "totalKiB": 369.4,
+            "jsKiB": 165.2,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 9.1,
+            "otherKiB": 9.2,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 9890
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 206,
+          "fcpMs": 206,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 206,
+          "totalKiB": 386.1,
+          "jsKiB": 165.2,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 0,
+          "documentKiB": 9.1,
+          "otherKiB": 25.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            206,
+            206
+          ],
+          "fcpMs": [
+            206,
+            206
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            206,
+            206
+          ],
+          "totalKiB": [
+            386.1,
+            386.1
+          ],
+          "jsKiB": [
+            165.2,
+            165.2
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            9.1,
+            9.1
+          ],
+          "otherKiB": [
+            25.9,
+            25.9
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 206,
+            "fcpMs": 206,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 206,
+            "totalKiB": 386.1,
+            "jsKiB": 165.2,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 9.1,
+            "otherKiB": 25.9,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10075
+          }
+        ]
+      }
+    },
+    {
+      "key": "resume",
+      "route": "/resume",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 758,
+          "fcpMs": 758,
+          "cls": 0,
+          "tbtMs": 54,
+          "speedIndexMs": 758,
+          "totalKiB": 342.8,
+          "jsKiB": 146.4,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 0,
+          "documentKiB": 10,
+          "otherKiB": 0.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            756,
+            760
+          ],
+          "fcpMs": [
+            756,
+            760
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            36,
+            57
+          ],
+          "speedIndexMs": [
+            756,
+            760
+          ],
+          "totalKiB": [
+            342.8,
+            342.8
+          ],
+          "jsKiB": [
+            146.4,
+            146.4
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            10,
+            10
+          ],
+          "otherKiB": [
+            0.6,
+            0.6
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 760,
+            "fcpMs": 760,
+            "cls": 0,
+            "tbtMs": 57,
+            "speedIndexMs": 760,
+            "totalKiB": 342.8,
+            "jsKiB": 146.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 10,
+            "otherKiB": 0.6,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10001
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 758,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 36,
+            "speedIndexMs": 758,
+            "totalKiB": 342.8,
+            "jsKiB": 146.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 10,
+            "otherKiB": 0.6,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 9927
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 756,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 54,
+            "speedIndexMs": 756,
+            "totalKiB": 342.8,
+            "jsKiB": 146.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 10,
+            "otherKiB": 0.6,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10228
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 206,
+          "fcpMs": 206,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 241,
+          "totalKiB": 342.8,
+          "jsKiB": 146.4,
+          "cssKiB": 13.7,
+          "fontKiB": 172.1,
+          "imageKiB": 0,
+          "documentKiB": 10,
+          "otherKiB": 0.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            206,
+            206
+          ],
+          "fcpMs": [
+            206,
+            206
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            241,
+            241
+          ],
+          "totalKiB": [
+            342.8,
+            342.8
+          ],
+          "jsKiB": [
+            146.4,
+            146.4
+          ],
+          "cssKiB": [
+            13.7,
+            13.7
+          ],
+          "fontKiB": [
+            172.1,
+            172.1
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            10,
+            10
+          ],
+          "otherKiB": [
+            0.6,
+            0.6
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 206,
+            "fcpMs": 206,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 241,
+            "totalKiB": 342.8,
+            "jsKiB": 146.4,
+            "cssKiB": 13.7,
+            "fontKiB": 172.1,
+            "imageKiB": 0,
+            "documentKiB": 10,
+            "otherKiB": 0.6,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "durationMs": 10648
+          }
+        ]
+      }
+    }
+  ]
+}

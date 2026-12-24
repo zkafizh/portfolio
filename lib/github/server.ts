@@ -18,7 +18,7 @@ import {
 
 const LOGIN = "zkafizh";
 const API_BASE = "https://api.github.com";
-const USER_AGENT = "portfolio-v2-github-integration";
+const USER_AGENT = "portfolio-v3-github-integration";
 const REQUEST_TIMEOUT_MS = 8000;
 const MAX_PAGES = 5;
 const REVALIDATE_SECONDS = 3600;
@@ -35,9 +35,9 @@ function fallbackDataset(message: string): GitHubDataset {
   const repositories: RepositorySummary[] = githubFallback.map((repo) => ({
     id: 0,
     name: repo.name,
-    description: repo.description,
+    description: repo.description || null,
     htmlUrl: repo.url,
-    homepage: null,
+    homepage: repo.homepage,
     primaryLanguage: repo.language || null,
     stars: repo.stars,
     forks: repo.forks,
@@ -46,8 +46,8 @@ function fallbackDataset(message: string): GitHubDataset {
     isArchived: repo.isArchived,
     createdAt: "",
     updatedAt: repo.updatedAt,
-    pushedAt: "",
-    license: null,
+    pushedAt: repo.pushedAt,
+    license: repo.license,
     defaultBranch: null,
   }));
   return {

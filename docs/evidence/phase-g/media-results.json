@@ -1,0 +1,207 @@
+{
+  "generatedAt": "2026-12-24T05:11:39.977Z",
+  "base": "http://localhost:3100",
+  "routes": [
+    {
+      "route": "/",
+      "imageCount": 6,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects",
+      "imageCount": 8,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/credentials",
+      "imageCount": 12,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/github",
+      "imageCount": 0,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/resume",
+      "imageCount": 0,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/obsidian-agent-bridge",
+      "imageCount": 1,
+      "videoCount": 1,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": [
+        {
+          "poster": "/media/oab-launch-poster.jpg",
+          "sources": [
+            "/media/oab-review-cut-v31-primary.mp4"
+          ],
+          "preload": "none"
+        }
+      ]
+    },
+    {
+      "route": "/projects/survive-the-random-chaos",
+      "imageCount": 5,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/cinematic-code-lyrics",
+      "imageCount": 2,
+      "videoCount": 1,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": [
+        {
+          "poster": "/images/cinematic-poster.webp",
+          "sources": [
+            "/media/cinematic-preview.mp4"
+          ],
+          "preload": "none"
+        }
+      ]
+    },
+    {
+      "route": "/projects/motion-graphics-agent-skill",
+      "imageCount": 3,
+      "videoCount": 1,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": [
+        {
+          "poster": "/images/motion-poster.webp",
+          "sources": [
+            "/media/motion-hello-reel.mp4"
+          ],
+          "preload": "none"
+        }
+      ]
+    },
+    {
+      "route": "/projects/ppm-printing-service",
+      "imageCount": 6,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/campus-canteen",
+      "imageCount": 5,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/ai-agent-workspace",
+      "imageCount": 1,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/coin-collector",
+      "imageCount": 2,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    },
+    {
+      "route": "/projects/gas-leak-alert",
+      "imageCount": 0,
+      "videoCount": 0,
+      "brokenImages": [],
+      "brokenVideos": [],
+      "videos": []
+    }
+  ],
+  "broken": [],
+  "assets": [
+    {
+      "url": "/credentials/imphnen-official-community-member-thumb.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "/cv/Muhammad-Azka-Hafizh-CV-Public.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "/icon.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "/images/ai-workspace-architecture.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "/images/cinematic-poster.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "/images/motion-poster.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "/images/obsidian-agent-bridge.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "/media/cinematic-preview.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "url": "/media/motion-hello-reel.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "url": "/media/oab-launch-poster.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/media/oab-review-cut-v31-primary.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    }
+  ],
+  "summary": {
+    "routes": 14,
+    "images": 51,
+    "videos": 3,
+    "assetsChecked": 11,
+    "broken": 0
+  }
+}

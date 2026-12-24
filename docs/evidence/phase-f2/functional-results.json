@@ -1,0 +1,355 @@
+{
+  "generatedAt": "2026-12-23T16:20:42.064Z",
+  "base": "http://localhost:3100",
+  "total": 69,
+  "passed": 69,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "home fold desktop 1440x900: name, headline, portrait, CTA, web resume and public CV above fold",
+      "pass": true,
+      "detail": "{\"vh\":900,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":268,\"inFold\":true},\"portrait\":{\"top\":157,\"bottom\":427,\"inFold\":true},\"primaryCta\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"resume\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"cv\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"workTop\":523}"
+    },
+    {
+      "name": "home fold desktop 1440x900: selected work begins within first viewport",
+      "pass": true,
+      "detail": "workTop=523 vh=900"
+    },
+    {
+      "name": "home fold laptop 1366x768: name, headline, portrait, CTA, web resume and public CV above fold",
+      "pass": true,
+      "detail": "{\"vh\":768,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":261,\"inFold\":true},\"portrait\":{\"top\":157,\"bottom\":427,\"inFold\":true},\"primaryCta\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"resume\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"cv\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"workTop\":517}"
+    },
+    {
+      "name": "home fold laptop 1366x768: selected work begins within first viewport",
+      "pass": true,
+      "detail": "workTop=517 vh=768"
+    },
+    {
+      "name": "home fold tablet 768x1024: name, headline, portrait, CTA, web resume and public CV above fold",
+      "pass": true,
+      "detail": "{\"vh\":1024,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":221,\"inFold\":true},\"portrait\":{\"top\":155,\"bottom\":382,\"inFold\":true},\"primaryCta\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"resume\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"cv\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"workTop\":593}"
+    },
+    {
+      "name": "home fold tablet 768x1024: selected work begins within first viewport",
+      "pass": true,
+      "detail": "workTop=593 vh=1024"
+    },
+    {
+      "name": "home fold mobile 390x844: name, headline, portrait, CTA, web resume and public CV above fold",
+      "pass": true,
+      "detail": "{\"vh\":844,\"name\":{\"top\":81,\"bottom\":116,\"inFold\":true},\"h1\":{\"top\":164,\"bottom\":317,\"inFold\":true},\"portrait\":{\"top\":176,\"bottom\":308,\"inFold\":true},\"primaryCta\":{\"top\":469,\"bottom\":513,\"inFold\":true},\"resume\":{\"top\":469,\"bottom\":513,\"inFold\":true},\"cv\":{\"top\":521,\"bottom\":565,\"inFold\":true},\"workTop\":735}"
+    },
+    {
+      "name": "home fold mobile 390x844: selected work begins within first viewport",
+      "pass": true,
+      "detail": "workTop=735 vh=844"
+    },
+    {
+      "name": "home fold mobile 360x780: name, headline, portrait, CTA, web resume and public CV above fold",
+      "pass": true,
+      "detail": "{\"vh\":780,\"name\":{\"top\":81,\"bottom\":116,\"inFold\":true},\"h1\":{\"top\":164,\"bottom\":302,\"inFold\":true},\"portrait\":{\"top\":175,\"bottom\":284,\"inFold\":true},\"primaryCta\":{\"top\":454,\"bottom\":498,\"inFold\":true},\"resume\":{\"top\":454,\"bottom\":498,\"inFold\":true},\"cv\":{\"top\":506,\"bottom\":550,\"inFold\":true},\"workTop\":728}"
+    },
+    {
+      "name": "home fold mobile 360x780: selected work begins within first viewport",
+      "pass": true,
+      "detail": "workTop=728 vh=780"
+    },
+    {
+      "name": "theme switches to dark, persists and updates single theme-color meta",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"mode\":\"dark\",\"stored\":\"dark\",\"meta\":1,\"content\":\"#11100D\"}"
+    },
+    {
+      "name": "dark theme persists after reload without flash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "system theme resolves from OS light preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\"}"
+    },
+    {
+      "name": "system theme follows live OS change to dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal help lists real command set and keeps focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal contact returns email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal github returns profile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal unknown command answers honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal clear resets log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "copy email gives copied feedback",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\"}"
+    },
+    {
+      "name": "`/` shortcut focuses project search",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage search filters by discipline (game = 2)",
+      "pass": true,
+      "detail": "{\"tabs\":2,\"count\":\"2 of 9 builds\"}"
+    },
+    {
+      "name": "stage multi-token search narrows to Campus Canteen",
+      "pass": true,
+      "detail": "{\"tabs\":1,\"title\":\"Campus Canteen\"}"
+    },
+    {
+      "name": "stage empty state is honest and offers clear action",
+      "pass": true,
+      "detail": "{\"title\":\"No build matches “zzzz”.\",\"button\":true}"
+    },
+    {
+      "name": "stage clear restores all 9 tabs and focus to search",
+      "pass": true,
+      "detail": "{\"value\":\"\",\"focused\":true,\"tabs\":9}"
+    },
+    {
+      "name": "stage ArrowDown moves selection and focus",
+      "pass": true,
+      "detail": "{\"selected\":\"ph-tab-survive-the-random-chaos\",\"focused\":\"ph-tab-survive-the-random-chaos\",\"title\":\"Survive the Random Chaos\"}"
+    },
+    {
+      "name": "stage End selects Gas Leak Alert with honest no-media state",
+      "pass": true,
+      "detail": "{\"selected\":\"ph-tab-gas-leak-alert\",\"title\":\"Gas Leak Alert\",\"noMedia\":true,\"metric\":\"Simulated\"}"
+    },
+    {
+      "name": "stage Home returns to first project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage renders all 9 project tabs",
+      "pass": true,
+      "detail": "obsidian-agent-bridge, survive-the-random-chaos, cinematic-code-lyrics, motion-graphics-agent-skill, ppm-printing-service, campus-canteen, ai-agent-workspace, coin-collector, gas-leak-alert"
+    },
+    {
+      "name": "all 9 stage tabs link to the right case study and media state",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile stage uses two-column index, 44px+ targets, zero overflow/scrollers",
+      "pass": true,
+      "detail": "{\"tabs\":9,\"columns\":2,\"minW\":160,\"minH\":62,\"overflow\":0,\"xScrollers\":0}"
+    },
+    {
+      "name": "mobile stage tap updates panel to Cinematic Code Lyrics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu is a modal dialog with focus inside, inert background and 9+ links",
+      "pass": true,
+      "detail": "{\"exists\":true,\"dialog\":true,\"focusInside\":true,\"mainInert\":true,\"footerInert\":true,\"bodyOverflow\":\"hidden\",\"links\":10,\"themeButtons\":3}"
+    },
+    {
+      "name": "mobile menu theme switch applies dark and persists",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"stored\":\"dark\"}"
+    },
+    {
+      "name": "Escape closes mobile menu and restores focus/inert/scroll",
+      "pass": true,
+      "detail": "{\"exists\":false,\"focusOnTrigger\":true,\"mainInert\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "prefers-reduced-motion collapses entrance animations with content visible",
+      "pass": true,
+      "detail": "{\"duration\":\"1e-05s\",\"visible\":true,\"overflow\":0}"
+    },
+    {
+      "name": "projects explorer renders all 9 rows",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "name": "projects search narrows to Campus Canteen with live count",
+      "pass": true,
+      "detail": "{\"rows\":1,\"title\":\"Campus Canteen\",\"count\":\"1 of 9 projects\"}"
+    },
+    {
+      "name": "projects Game filter shows 2 game projects with aria-pressed",
+      "pass": true,
+      "detail": "{\"rows\":2,\"titles\":[\"Survive the Random Chaos\",\"3D Coin Collector\"],\"pressed\":\"Game\"}"
+    },
+    {
+      "name": "projects sort A-Z orders by title",
+      "pass": true,
+      "detail": "[\"3D Coin Collector\",\"AI Agent Workspace\",\"Campus Canteen\"]"
+    },
+    {
+      "name": "projects empty state appears and offers reset",
+      "pass": true,
+      "detail": "{\"title\":\"No projects match.\",\"rows\":0,\"reset\":true}"
+    },
+    {
+      "name": "projects reset restores 9 rows and focus",
+      "pass": true,
+      "detail": "{\"rows\":9,\"focused\":true,\"query\":\"\"}"
+    },
+    {
+      "name": "AI Agent Workspace case study renders metrics, overview, gallery and media",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Gas Leak Alert case study uses honest no-media placeholder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all 9 case studies render template, record, related, pager, breadcrumb and canonical",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "credentials renders all 12 documented records",
+      "pass": true,
+      "detail": "{\"rows\":12,\"count\":\"12 of 12 credentials\"}"
+    },
+    {
+      "name": "credentials search filters to IBM records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials category filter narrows results with live count",
+      "pass": true,
+      "detail": "{\"rows\":3,\"pressed\":\"Business & professional development3\",\"count\":\"3 of 12 credentials\"}"
+    },
+    {
+      "name": "credentials empty state appears with reset",
+      "pass": true,
+      "detail": "{\"title\":\"No credentials match.\",\"reset\":true}"
+    },
+    {
+      "name": "credentials reset restores 12 records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "certificate dialog opens with title, image, count, focus and scroll lock",
+      "pass": true,
+      "detail": "{\"open\":true,\"role\":\"dialog\",\"modal\":\"true\",\"title\":\"Official Community Member\",\"count\":\"1 of 12\",\"focusInside\":true,\"bodyOverflow\":\"hidden\",\"imageLoaded\":true}"
+    },
+    {
+      "name": "certificate ArrowRight navigates to next certificate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "certificate ArrowLeft returns to first certificate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes certificate dialog and restores trigger focus",
+      "pass": true,
+      "detail": "{\"open\":false,\"focusOnTrigger\":true,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "GitHub page renders repos, freshness disclosure, featured items and language bars",
+      "pass": true,
+      "detail": "{\"rows\":6,\"count\":\"6 of 6 repositories\",\"freshness\":\"GitHub API · hourly refreshFetched 23 Dec 2026, 23:12 GMT+7\",\"featured\":3,\"bars\":4}"
+    },
+    {
+      "name": "GitHub explorer search filters repositories",
+      "pass": true,
+      "detail": "{\"rows\":1,\"name\":\"obsidian-agent-bridge\"}"
+    },
+    {
+      "name": "GitHub kind filter works or shows honest empty state",
+      "pass": true,
+      "detail": "{\"rows\":0,\"pressed\":\"Forks0\",\"empty\":true}"
+    },
+    {
+      "name": "GitHub sort A-Z orders repositories by name",
+      "pass": true,
+      "detail": "CanteenApp, cinematic-code-lyrics, motion-graphics-agent-skill"
+    },
+    {
+      "name": "GitHub API returns normalized dataset with source",
+      "pass": true,
+      "detail": "source=live"
+    },
+    {
+      "name": "resume renders web resume sections, selected projects, credentials and public CV link",
+      "pass": true,
+      "detail": "{\"sections\":5,\"school\":\"President University\",\"projects\":5,\"credentials\":6,\"download\":\"/cv/Muhammad-Azka-Hafizh-CV-Public.pdf\",\"title\":\"Muhammad Azka Hafizh.\"}"
+    },
+    {
+      "name": "SEO metadata, canonical, OG and JSON-LD present and indexable in production mode",
+      "pass": true,
+      "detail": "[{\"route\":\"/\",\"ok\":true,\"title\":\"Azka Hafizh — Software, AI, and creative technology\",\"canonical\":\"https://zkafizh-portfolio.vercel.app\"},{\"route\":\"/projects\",\"ok\":true,\"title\":\"All projects — Azka Hafizh\",\"canonical\":\"https://zkafizh-portfolio.vercel.app/projects\"},{\"route\":\"/credentials\",\"ok\":true,\"title\":\"Credentials — Azka Hafizh\",\"canonical\":\"https://zkafizh-portfolio.vercel.app/credentials\"}"
+    },
+    {
+      "name": "robots.txt and sitemap.xml include public routes in production build",
+      "pass": true,
+      "detail": "robots=141b sitemap=2072b"
+    },
+    {
+      "name": "404 route returns honest not-found content and useful links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prototype routes are no longer deployable (404)",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "public CV PDF returns 200 application/pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all private CV paths return 404",
+      "pass": true,
+      "detail": "[{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-ATS.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-Modern.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-Private.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-ATS.docx\",\"status\":404},{\"p\":\"/local-deliverables/CV/Muhammad-Azka-Hafizh-CV-ATS.pdf\",\"status\":404}]"
+    },
+    {
+      "name": "public pages contain no phone number or credential-store paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all 14 internal routes return 200",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no unexpected console errors during main interaction flow",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "consoleMessages": []
+}

@@ -1,7 +1,8 @@
 import { ImageResponse } from "next/og";
 import { profile } from "@/content/profile";
 
-export const alt = "Azka Hafizh — Software, AI, and creative technology";
+export const alt =
+  "Muhammad Azka Hafizh: software, AI, and creative technology";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -16,9 +17,9 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "56px 64px",
-          background: "#0A0B0C",
-          color: "#F3EFE6",
-          fontFamily: "Georgia, serif",
+          background: "#11100D",
+          color: "#F2EDE2",
+          fontFamily: "Arial, Helvetica, sans-serif",
         }}
       >
         <div
@@ -26,44 +27,108 @@ export default function OpenGraphImage() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            fontFamily: "monospace",
-            fontSize: 16,
-            letterSpacing: 3,
-            textTransform: "uppercase",
-            color: "#E86A33",
           }}
         >
-          <span>Azka Hafizh</span>
-          <span style={{ color: "#9AA0A6" }}>Portfolio</span>
+          <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+            <div
+              style={{
+                display: "flex",
+                width: 44,
+                height: 44,
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: 2,
+                background: "#2563EB",
+                color: "#FFFFFF",
+                fontSize: 18,
+                fontWeight: 700,
+                letterSpacing: "-0.02em",
+              }}
+            >
+              AH
+            </div>
+            <span
+              style={{
+                fontSize: 21,
+                fontWeight: 600,
+                letterSpacing: "-0.02em",
+              }}
+            >
+              {profile.name}
+            </span>
+          </div>
+          <span
+            style={{
+              fontFamily: "monospace",
+              fontSize: 15,
+              color: "#AAA293",
+            }}
+          >
+            zkafizh-portfolio.vercel.app
+          </span>
         </div>
-        <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-          <div style={{ display: "flex", fontSize: 64, lineHeight: 1.05, maxWidth: 900 }}>
-            Software, AI, and creative technology
+
+        <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+            <div
+              style={{
+                display: "flex",
+                width: 52,
+                height: 4,
+                background: "#93B4FF",
+              }}
+            />
+            <span
+              style={{
+                fontFamily: "monospace",
+                fontSize: 14,
+                letterSpacing: "0.08em",
+                textTransform: "uppercase",
+                color: "#93B4FF",
+              }}
+            >
+              Software builder · Informatics, President University
+            </span>
           </div>
           <div
             style={{
               display: "flex",
-              fontSize: 24,
-              lineHeight: 1.4,
-              color: "#C9C4B8",
-              maxWidth: 860,
-              fontFamily: "sans-serif",
+              maxWidth: 1020,
+              fontSize: 70,
+              fontWeight: 600,
+              lineHeight: 1.04,
+              letterSpacing: "-0.035em",
             }}
           >
-            {profile.role} at President University — verified projects,
-            credentials, and public repositories.
+            Software, AI, and creative technology.
+          </div>
+          <div
+            style={{
+              display: "flex",
+              maxWidth: 860,
+              fontSize: 25,
+              lineHeight: 1.4,
+              color: "#CDC5B6",
+            }}
+          >
+            Real projects, credentials, and public repositories — each shown
+            with its evidence and limits.
           </div>
         </div>
+
         <div
           style={{
             display: "flex",
             justifyContent: "space-between",
+            alignItems: "center",
+            borderTop: "1px solid #3A352B",
+            paddingTop: 22,
             fontFamily: "monospace",
-            fontSize: 16,
-            color: "#9AA0A6",
+            fontSize: 15,
+            color: "#AAA293",
           }}
         >
-          <span>zkafizh-portfolio.vercel.app</span>
+          <span>Nine case studies · twelve credential records</span>
           <span>github.com/zkafizh</span>
         </div>
       </div>

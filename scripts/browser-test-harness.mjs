@@ -11,13 +11,15 @@
 //   await withBrowser(async ({ page, evaluate }) => { ... });
 
 import { spawn } from "node:child_process";
+import os from "node:os";
+import path from "node:path";
 
 const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 const CDP_HOST = "127.0.0.1";
 const CDP_PORT = Number(process.env.EDGE_DEBUG_PORT ?? 9222);
 const PROFILE_DIR =
   process.env.EDGE_PROFILE_DIR ??
-  "C:\\Users\\HP VICTUS\\AppData\\Local\\Temp\\edge-portfolio-test";
+  path.join(os.tmpdir(), "edge-portfolio-test");
 
 async function probe() {
   try {

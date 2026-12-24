@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { resume } from "@/content/resume";
 import { credentialTypeMeta } from "@/lib/credentials";
+import { defaultOgImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -18,6 +19,14 @@ export const metadata: Metadata = {
     description:
       "Computing undergraduate building software, AI-assisted workflows, and creative technology.",
     url: "/resume",
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary",
+    title: "Resume — Azka Hafizh",
+    description:
+      "Computing undergraduate building software, AI-assisted workflows, and creative technology.",
+    images: [defaultOgImage.url],
   },
 };
 
@@ -26,37 +35,32 @@ export default function ResumePage() {
     <>
       <SiteHeader />
       <main id="main" tabIndex={-1}>
-        <section aria-labelledby="resume-title">
-          <div className="mx-auto max-w-[1320px] px-5 pb-12 pt-16 md:px-8 lg:pb-16 lg:pt-24">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
-              Resume
+        <section aria-labelledby="resume-title" className="page-hero">
+          <div className="page-wrap">
+            <p className="ph-folio">
+              Resume <span aria-hidden="true">/</span> Web
             </p>
-            <h1
-              id="resume-title"
-              className="mt-5 max-w-[18ch] font-serif text-[clamp(2.8rem,6vw,5.5rem)] leading-[0.98] tracking-[-0.03em] text-balance"
-            >
-              Muhammad Azka Hafizh
+            <h1 id="resume-title" className="page-title">
+              Muhammad Azka <em>Hafizh.</em>
             </h1>
-            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+            <p className="page-sub resume-role">
               {resume.title} · {resume.location}
             </p>
-            <p className="mt-6 max-w-[64ch] text-[17px] leading-[1.65] text-muted">
-              {resume.summary}
-            </p>
+            <p className="page-lede">{resume.summary}</p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="page-actions">
               {resume.pdfPublished ? (
                 <a
                   href={`/cv/${resume.pdfFileName}`}
                   download={resume.pdfFileName}
-                  className="inline-flex min-h-11 items-center gap-2 border border-accent bg-accent-soft px-4 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-accent transition-colors duration-200 hover:bg-accent hover:text-ink"
+                  className="ph-btn ph-btn-primary"
                 >
-                  <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                  Download CV (PDF)
+                  <Download aria-hidden="true" />
+                  Download Public CV (PDF)
                 </a>
               ) : (
-                <span className="inline-flex min-h-11 items-center border border-line px-4 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-                  PDF available on request
+                <span className="ph-btn ph-btn-secondary">
+                  Public CV available on request
                 </span>
               )}
               {resume.links.map((link) => (
@@ -65,37 +69,41 @@ export default function ResumePage() {
                   href={link.href}
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
+                  className="ph-btn ph-btn-secondary"
                 >
                   {link.label}
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  <ArrowUpRight aria-hidden="true" />
                 </a>
               ))}
-              <a
-                href={`mailto:${resume.email}`}
-                className="inline-flex min-h-11 items-center gap-2 border border-line px-3 py-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:border-accent hover:text-accent active:translate-y-px"
-              >
+              <a href={`mailto:${resume.email}`} className="ph-link-quiet">
                 {resume.email}
               </a>
             </div>
           </div>
         </section>
 
-        <section aria-labelledby="resume-education-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <SectionHeading index="01" label="Education" title={<span id="resume-education-title">Education</span>} />
-            <ol className="mt-8 grid gap-6 md:grid-cols-2">
+        <section
+          aria-labelledby="resume-education-title"
+          className="page-section"
+        >
+          <div className="page-wrap">
+            <SectionHeading
+              index="01"
+              label="Education"
+              title={<span id="resume-education-title">Education</span>}
+            />
+            <ol className="res-grid">
               {resume.education.map((entry) => (
-                <li key={entry.institution} className="border-t border-line pt-4">
-                  <h3 className="font-serif text-xl leading-tight">{entry.institution}</h3>
-                  <p className="mt-1 text-sm text-muted">
+                <li key={entry.institution} className="res-entry">
+                  <h3>{entry.institution}</h3>
+                  <p className="res-sub">
                     {entry.program} · {entry.location}
                   </p>
-                  <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                  <p className="res-meta">
                     <time>{entry.period}</time>
                   </p>
                   {entry.detail ? (
-                    <p className="mt-2 text-sm leading-[1.6] text-muted">{entry.detail}</p>
+                    <p className="res-detail">{entry.detail}</p>
                   ) : null}
                 </li>
               ))}
@@ -103,19 +111,26 @@ export default function ResumePage() {
           </div>
         </section>
 
-        <section aria-labelledby="resume-skills-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <SectionHeading index="02" label="Skills" title={<span id="resume-skills-title">Technical skills</span>} />
-            <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <section aria-labelledby="resume-skills-title" className="page-section">
+          <div className="page-wrap">
+            <SectionHeading
+              index="02"
+              label="Skills"
+              title={<span id="resume-skills-title">Technical skills</span>}
+            />
+            <div className="res-skills">
               {resume.skills.map((group) => (
-                <section key={group.label} aria-labelledby={`resume-skill-${group.label}`}>
+                <section
+                  key={group.label}
+                  aria-labelledby={`resume-skill-${group.label}`}
+                >
                   <h3
                     id={`resume-skill-${group.label}`}
-                    className="border-b border-line pb-3 font-mono text-[11px] uppercase tracking-[0.14em] text-accent"
+                    className="res-skill-title"
                   >
                     {group.label}
                   </h3>
-                  <ul className="mt-3 space-y-1.5 text-sm leading-[1.5] text-muted">
+                  <ul className="res-skill-list">
                     {group.items.map((item) => (
                       <li key={item}>{item}</li>
                     ))}
@@ -126,84 +141,103 @@ export default function ResumePage() {
           </div>
         </section>
 
-        <section aria-labelledby="resume-projects-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <SectionHeading index="03" label="Projects" title={<span id="resume-projects-title">Selected projects</span>} />
-            <ol className="mt-8 border-t border-line">
+        <section
+          aria-labelledby="resume-projects-title"
+          className="page-section"
+        >
+          <div className="page-wrap">
+            <SectionHeading
+              index="03"
+              label="Projects"
+              title={<span id="resume-projects-title">Selected projects</span>}
+            />
+            <ol className="res-projects">
               {resume.projects.map((project, index) => (
-                <li key={project.slug} className="border-b border-line py-5">
-                  <div className="grid gap-2 sm:grid-cols-[3rem_minmax(0,1fr)_auto] sm:items-baseline sm:gap-5">
-                    <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div className="min-w-0">
-                      <h3 className="font-serif text-[1.4rem] leading-tight">
-                        <Link href={`/projects/${project.slug}`} className="transition-colors duration-200 hover:text-accent">
-                          {project.title}
-                        </Link>
-                      </h3>
-                      <p className="mt-1 text-sm leading-[1.6] text-muted">{project.summary}</p>
-                      <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
-                        {project.stack.join(" · ")}
-                      </p>
-                    </div>
-                    <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted sm:text-right">
-                      {project.statusLabel}
-                    </span>
+                <li key={project.slug} className="res-project">
+                  <span className="res-project-num">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div className="res-project-body">
+                    <h3>
+                      <Link href={`/projects/${project.slug}`}>
+                        {project.title}
+                      </Link>
+                    </h3>
+                    <p className="res-detail">{project.summary}</p>
+                    <p className="res-stack">{project.stack.join(" · ")}</p>
                   </div>
+                  <span className="res-project-status">
+                    {project.statusLabel}
+                  </span>
                 </li>
               ))}
             </ol>
           </div>
         </section>
 
-        <section aria-labelledby="resume-experience-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <SectionHeading index="04" label="Experience" title={<span id="resume-experience-title">Experience</span>} />
-            <ol className="mt-8 grid gap-6 md:grid-cols-2">
+        <section
+          aria-labelledby="resume-experience-title"
+          className="page-section"
+        >
+          <div className="page-wrap">
+            <SectionHeading
+              index="04"
+              label="Experience"
+              title={<span id="resume-experience-title">Experience</span>}
+            />
+            <ol className="res-grid">
               {resume.experience.map((entry) => (
-                <li key={`${entry.organization}-${entry.role}`} className="border-t border-line pt-4">
-                  <h3 className="text-sm font-medium text-paper">{entry.role}</h3>
-                  <p className="mt-1 text-sm text-muted">
+                <li
+                  key={`${entry.organization}-${entry.role}`}
+                  className="res-entry"
+                >
+                  <h3>{entry.role}</h3>
+                  <p className="res-sub">
                     {entry.organization} · {entry.location}
                   </p>
-                  <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                  <p className="res-meta">
                     <time>{entry.period}</time>
                   </p>
-                  <p className="mt-2 text-sm leading-[1.6] text-muted">{entry.detail}</p>
+                  <p className="res-detail">{entry.detail}</p>
                 </li>
               ))}
             </ol>
           </div>
         </section>
 
-        <section aria-labelledby="resume-credentials-title" className="border-t border-line">
-          <div className="mx-auto max-w-[1320px] px-5 py-12 md:px-8 lg:py-16">
-            <SectionHeading index="05" label="Credentials" title={<span id="resume-credentials-title">Selected credentials</span>} />
-            <ol className="mt-8 border-t border-line">
+        <section
+          aria-labelledby="resume-credentials-title"
+          className="page-section"
+        >
+          <div className="page-wrap">
+            <SectionHeading
+              index="05"
+              label="Credentials"
+              title={
+                <span id="resume-credentials-title">
+                  Selected credentials
+                </span>
+              }
+            />
+            <ol className="res-credentials">
               {resume.credentials.map((credential) => (
-                <li key={credential.id} className="border-b border-line py-4">
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                    <div className="min-w-0">
-                      <h3 className="text-sm font-medium text-paper">{credential.title}</h3>
-                      <p className="mt-1 text-sm text-muted">
-                        {credential.issuer} · {credentialTypeMeta[credential.credentialType]}
-                      </p>
-                    </div>
-                    <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
-                      {credential.issueDate ?? credential.period ?? ""}
-                    </span>
+                <li key={credential.id} className="res-credential">
+                  <div>
+                    <h3>{credential.title}</h3>
+                    <p className="res-sub">
+                      {credential.issuer} ·{" "}
+                      {credentialTypeMeta[credential.credentialType]}
+                    </p>
                   </div>
+                  <span className="res-credential-date">
+                    {credential.issueDate ?? credential.period ?? ""}
+                  </span>
                 </li>
               ))}
             </ol>
-            <p className="mt-6">
-              <Link
-                href="/credentials"
-                className="inline-flex min-h-11 items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted transition-colors duration-200 hover:text-accent"
-              >
-                View all credentials
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <p className="res-more">
+              <Link href="/credentials" className="ph-link-strong">
+                View all credentials <span aria-hidden="true">→</span>
               </Link>
             </p>
           </div>

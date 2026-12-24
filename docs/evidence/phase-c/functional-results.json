@@ -1,0 +1,663 @@
+{
+  "base": "http://localhost:3100",
+  "total": 131,
+  "passed": 131,
+  "failed": 0,
+  "results": [
+    {
+      "name": "route 200 /",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /credentials",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /github",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /resume",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/obsidian-agent-bridge",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/survive-the-random-chaos",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/cinematic-code-lyrics",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/motion-graphics-agent-skill",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/ppm-printing-service",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/campus-canteen",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/ai-agent-workspace",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/coin-collector",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 200 /projects/gas-leak-alert",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route 404 /projects/definitely-not-a-real-project",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "route 404 /this-route-does-not-exist",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "public CV 200",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "public CV content type",
+      "ok": true,
+      "detail": "application/pdf"
+    },
+    {
+      "name": "public CV non-empty",
+      "ok": true,
+      "detail": "6905 bytes"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-Modern.pdf",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV.docx",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-Public.docx",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "private CV 404 /CV/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "private CV 404 /local-deliverables/CV/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "api/github 200",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "api/github normalized shape",
+      "ok": true,
+      "detail": "source=live, repos=6"
+    },
+    {
+      "name": "stored dark applies before DOMContentLoaded",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"mode\":\"dark\",\"bodyBg\":\"rgb(10, 11, 12)\"}"
+    },
+    {
+      "name": "dark first paint background",
+      "ok": true,
+      "detail": "rgb(10, 11, 12)"
+    },
+    {
+      "name": "single theme-color meta",
+      "ok": true,
+      "detail": "count 1"
+    },
+    {
+      "name": "theme-color meta matches dark",
+      "ok": true,
+      "detail": "#0A0B0C"
+    },
+    {
+      "name": "theme light click applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme light persisted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme persists after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme persists across navigation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "system mode sets system preference",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "system follows OS dark",
+      "ok": true,
+      "detail": "dark"
+    },
+    {
+      "name": "system follows OS light",
+      "ok": true,
+      "detail": "light"
+    },
+    {
+      "name": "no external runtime requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors or warnings on home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage blocked falls back to system",
+      "ok": true,
+      "detail": "{\"theme\":\"light\",\"mode\":\"system\"}"
+    },
+    {
+      "name": "storage blocked allows session theme change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage blocked causes no errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop navigation targets preserved",
+      "ok": true,
+      "detail": "/#work,/projects,/github,/credentials,/#about,/#currently,/#systems,/#contact"
+    },
+    {
+      "name": "hero actions preserved",
+      "ok": true,
+      "detail": "{\"explore\":1,\"resume\":1,\"github\":1,\"about\":1}"
+    },
+    {
+      "name": "terminal static rows intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal command help",
+      "ok": true,
+      "detail": "log length 65"
+    },
+    {
+      "name": "terminal command whoami",
+      "ok": true,
+      "detail": "log length 96"
+    },
+    {
+      "name": "terminal command study",
+      "ok": true,
+      "detail": "log length 161"
+    },
+    {
+      "name": "terminal command focus",
+      "ok": true,
+      "detail": "log length 218"
+    },
+    {
+      "name": "terminal command status",
+      "ok": true,
+      "detail": "log length 267"
+    },
+    {
+      "name": "terminal command contact",
+      "ok": true,
+      "detail": "log length 300"
+    },
+    {
+      "name": "terminal command github",
+      "ok": true,
+      "detail": "log length 329"
+    },
+    {
+      "name": "terminal command hello",
+      "ok": true,
+      "detail": "log length 376"
+    },
+    {
+      "name": "terminal clear empties dynamic log",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal input focus ring visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "six project evidence disclosures exist",
+      "ok": true,
+      "detail": "count 6"
+    },
+    {
+      "name": "all evidence disclosures open and remain readable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first project evidence and note preserved",
+      "ok": true,
+      "detail": "Evidence & notes\n\nEvidence\n\n101-test suite with an exact test-inventory guard (99 passed, 2 host-capability skips locall"
+    },
+    {
+      "name": "six featured projects rendered",
+      "ok": true,
+      "detail": "count 6"
+    },
+    {
+      "name": "featured project order preserved",
+      "ok": true,
+      "detail": "Obsidian Agent Bridge | Survive the Random Chaos | Cinematic Code Lyrics | Motion Graphics Agent Skill | PPM Printing Service System | Campus Canteen"
+    },
+    {
+      "name": "project title and case study links preserved",
+      "ok": true,
+      "detail": "links 12"
+    },
+    {
+      "name": "project repository links preserved",
+      "ok": true,
+      "detail": "links 4"
+    },
+    {
+      "name": "contact mailto preserved",
+      "ok": true,
+      "detail": "mailto:hafizhziyad@gmail.com"
+    },
+    {
+      "name": "copy email shows Copied state",
+      "ok": true,
+      "detail": "Copied\nEmail address copied to clipboard"
+    },
+    {
+      "name": "copy email writes address to clipboard",
+      "ok": true,
+      "detail": "hafizhziyad@gmail.com"
+    },
+    {
+      "name": "copy email live announcement",
+      "ok": true,
+      "detail": "Email address copied to clipboard"
+    },
+    {
+      "name": "copy email resets after timeout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "contact social links preserved",
+      "ok": true,
+      "detail": "links 3"
+    },
+    {
+      "name": "no console errors on homepage interactions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile navigation targets preserved",
+      "ok": true,
+      "detail": "/#work,/projects,/github,/credentials,/#about,/#currently,/#systems,/#contact"
+    },
+    {
+      "name": "mobile menu opens with aria-expanded true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu applies inert to main and footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu locks body scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu moves focus inside dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu focus trap wraps backward",
+      "ok": true,
+      "detail": "{\"firstFocusable\":{\"first\":\"Close\",\"count\":12},\"afterShiftTab\":{\"inDialog\":true,\"text\":\"Dark\"}}"
+    },
+    {
+      "name": "mobile menu Escape closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu restores focus to trigger",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu removes inert after close",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu restores body scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors in mobile nav test",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion collapses hero animation",
+      "ok": true,
+      "detail": "1e-05s"
+    },
+    {
+      "name": "reduced motion disables smooth scroll",
+      "ok": true,
+      "detail": "auto"
+    },
+    {
+      "name": "reduced motion content visible",
+      "ok": true,
+      "detail": "{\"h1Animation\":\"1e-05s\",\"figureTransition\":\"1e-05s\",\"scrollBehavior\":\"auto\",\"h1Visible\":true,\"figureVisible\":true}"
+    },
+    {
+      "name": "first Tab reaches skip link",
+      "ok": true,
+      "detail": "{\"tag\":\"A\",\"cls\":\"skip-link\",\"text\":\"Skip to content\"}"
+    },
+    {
+      "name": "skip link jumps to main",
+      "ok": true,
+      "detail": "#main"
+    },
+    {
+      "name": "theme selector reachable by keyboard with visible focus",
+      "ok": true,
+      "detail": "{\"tag\":\"BUTTON\",\"option\":\"system\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"2px\"}"
+    },
+    {
+      "name": "no horizontal overflow 320px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":320,\"scrollWidth\":320,\"bodyScrollWidth\":320,\"h1Right\":300,\"figureRight\":300,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 320px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":320,\"scrollWidth\":320,\"bodyScrollWidth\":320,\"h1Right\":300,\"figureRight\":300,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 320px light",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 320px light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 320px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":320,\"scrollWidth\":320,\"bodyScrollWidth\":320,\"h1Right\":300,\"figureRight\":300,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 320px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":320,\"scrollWidth\":320,\"bodyScrollWidth\":320,\"h1Right\":300,\"figureRight\":300,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 320px dark",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 320px dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 390px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"h1Right\":364,\"figureRight\":370,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 390px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"h1Right\":364,\"figureRight\":370,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 390px light",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 390px light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 390px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"h1Right\":364,\"figureRight\":370,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 390px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"h1Right\":364,\"figureRight\":370,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 390px dark",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 390px dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 768px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"h1Right\":546,\"figureRight\":672,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 768px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"h1Right\":546,\"figureRight\":672,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 768px light",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 768px light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 768px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"h1Right\":546,\"figureRight\":672,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "hero fits viewport 768px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"h1Right\":546,\"figureRight\":672,\"headerHeight\":72,\"mobileTriggerVisible\":true}"
+    },
+    {
+      "name": "header height 72px 768px dark",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger visible 768px dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 1024px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":1024,\"scrollWidth\":1024,\"bodyScrollWidth\":1024,\"h1Right\":453,\"figureRight\":992,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "hero fits viewport 1024px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":1024,\"scrollWidth\":1024,\"bodyScrollWidth\":1024,\"h1Right\":453,\"figureRight\":992,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "header height 72px 1024px light",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger hidden 1024px light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 1024px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":1024,\"scrollWidth\":1024,\"bodyScrollWidth\":1024,\"h1Right\":453,\"figureRight\":992,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "hero fits viewport 1024px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":1024,\"scrollWidth\":1024,\"bodyScrollWidth\":1024,\"h1Right\":453,\"figureRight\":992,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "header height 72px 1024px dark",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger hidden 1024px dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 1440px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"bodyScrollWidth\":1440,\"h1Right\":684,\"figureRight\":1348,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "hero fits viewport 1440px light",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"bodyScrollWidth\":1440,\"h1Right\":684,\"figureRight\":1348,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "header height 72px 1440px light",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger hidden 1440px light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 1440px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"bodyScrollWidth\":1440,\"h1Right\":684,\"figureRight\":1348,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "hero fits viewport 1440px dark",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"bodyScrollWidth\":1440,\"h1Right\":684,\"figureRight\":1348,\"headerHeight\":72,\"mobileTriggerVisible\":false}"
+    },
+    {
+      "name": "header height 72px 1440px dark",
+      "ok": true,
+      "detail": "72"
+    },
+    {
+      "name": "mobile trigger hidden 1440px dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "200% zoom no horizontal overflow",
+      "ok": true,
+      "detail": "{\"innerWidth\":720,\"scrollWidth\":720,\"bodyScrollWidth\":720,\"h1Visible\":true,\"triggerVisible\":true}"
+    },
+    {
+      "name": "200% zoom hero visible and navigation reachable",
+      "ok": true,
+      "detail": "{\"innerWidth\":720,\"scrollWidth\":720,\"bodyScrollWidth\":720,\"h1Visible\":true,\"triggerVisible\":true}"
+    },
+    {
+      "name": "200% zoom mobile menu fits viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "200% zoom no console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

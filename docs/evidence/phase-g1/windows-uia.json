@@ -1,0 +1,263 @@
+{
+  "generatedAt": "2026-12-24T06:49:32.227Z",
+  "base": "http://localhost:3100",
+  "tooling": {
+    "uia": "Windows UI Automation (UIAutomationClient/UIAutomationTypes) against Chrome for Testing with --force-renderer-accessibility",
+    "narrator": "C:\\Windows\\System32\\Narrator.exe present (version 10.0.26100.10075); automated spoken-output capture not performed",
+    "nvda": "not installed / not in PATH",
+    "jaws": "not installed"
+  },
+  "checks": [
+    {
+      "name": "UIA homepage exposes window title, named theme/navigation/terminal controls, 9 visible project tabs, portrait image and labelled edit fields",
+      "pass": true,
+      "detail": "{\"window\":\"Azka Hafizh — Software, AI, and creative technology - Google Chrome for Testing\",\"buttons\":[\"Auto\",\"Light\",\"Dark\",\"Run\",\"Copy email\"],\"edits\":[\"Search projects\",\"Terminal command\"],\"tabItems\":[\"01 Obsidian Agent Bridge AI & automation · 2026\",\"02 Survive the Random Chaos Game development · 2026\",\"03 Cinematic Code Lyrics AI & automation · 2026\",\"04 Motion Graphics Agent Skill AI & automation · 2026\",\"05 PPM Printing Service System Web development · 2026\",\"06 Campus Canteen Mobile deve"
+    },
+    {
+      "name": "UIA TogglePattern activates Dark and Light theme buttons and updates the real page theme",
+      "pass": true,
+      "detail": "{\"darkInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Toggle\",\"patterns\":[\"TogglePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"afterDark\":{\"theme\":\"dark\",\"stored\":\"dark\"},\"lightInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Toggle\",\"patterns\":[\"TogglePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"afterLight\":{\"theme\":\"light\",\"stored\":\"light\"}}"
+    },
+    {
+      "name": "UIA opens the mobile Site menu dialog via the Menu button and exposes named dialog, links, theme buttons and Close",
+      "pass": true,
+      "detail": "{\"menuButton\":{\"type\":\"Button\",\"name\":\"Menu Open menu\",\"offscreen\":false,\"enabled\":true},\"menuOpenInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Expand\",\"patterns\":[\"ExpandCollapsePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"menuWindow\":{\"type\":\"Window\",\"name\":\"Site menu\",\"offscreen\":false,\"enabled\":true},\"menuClose\":{\"type\":\"Button\",\"name\":\"Close\",\"offscreen\":false,\"enabled\":true},\"menuButtons\":[\"Menu Open menu\",\"Close\",\"Auto\""
+    },
+    {
+      "name": "UIA InvokePattern on Close dismisses the mobile menu",
+      "pass": true,
+      "detail": "{\"menuCloseInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Invoke\",\"patterns\":[\"InvokePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"menuClosedDom\":0}"
+    },
+    {
+      "name": "UIA opens the certificate dialog from Preview and exposes named dialog window, certificate image, Previous/Next and Close buttons",
+      "pass": true,
+      "detail": "{\"previewButtons\":12,\"previewInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Invoke\",\"patterns\":[\"InvokePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":28,\"offscreen\":false,\"type\":\"Button\"},\"dialogWindow\":{\"type\":\"Window\",\"name\":\"Official Community Member\",\"offscreen\":false,\"enabled\":true},\"closeBtn\":{\"type\":\"Button\",\"name\":\"Close certificate preview\",\"offscreen\":false,\"enabled\":true},\"prevBtn\":{\"type\":\"Button\",\"name\":\"Previous certificate\",\"offscreen\":false,\"enabled\":"
+    },
+    {
+      "name": "UIA Next certificate advances the dialog to a different named certificate",
+      "pass": true,
+      "detail": "{\"nextInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Invoke\",\"patterns\":[\"InvokePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"firstDialogName\":\"Official Community Member\",\"nextWindow\":{\"type\":\"Window\",\"name\":\"Web Recon 101: How to Map the Attack Surface\",\"offscreen\":false,\"enabled\":true}}"
+    },
+    {
+      "name": "UIA InvokePattern on Close certificate preview dismisses the dialog",
+      "pass": true,
+      "detail": "{\"closeInvoke\":{\"found\":true,\"invoked\":true,\"action\":\"Invoke\",\"patterns\":[\"InvokePatternIdentifiers.Pattern\",\"ScrollItemPatternIdentifiers.Pattern\"],\"count\":1,\"offscreen\":false,\"type\":\"Button\"},\"closedDom\":0}"
+    }
+  ],
+  "homepage": {
+    "windowName": "Azka Hafizh — Software, AI, and creative technology - Google Chrome for Testing",
+    "elementCount": 478,
+    "buttonNames": [
+      "Auto",
+      "Light",
+      "Dark",
+      "Run",
+      "Copy email"
+    ],
+    "editNames": [
+      "Search projects",
+      "Terminal command"
+    ],
+    "tabCount": 9,
+    "tabNames": [
+      "01 Obsidian Agent Bridge AI & automation · 2026",
+      "02 Survive the Random Chaos Game development · 2026",
+      "03 Cinematic Code Lyrics AI & automation · 2026",
+      "04 Motion Graphics Agent Skill AI & automation · 2026",
+      "05 PPM Printing Service System Web development · 2026",
+      "06 Campus Canteen Mobile development · 2026",
+      "07 AI Agent Workspace Systems · 2026",
+      "08 3D Coin Collector Game development · 2026",
+      "09 Gas Leak Alert IoT · 2026"
+    ],
+    "imageNames": [
+      "Muhammad Azka Hafizh",
+      "Architecture diagram: two AI agents connect through reviewed checkpoints to a shared Obsidian vault holding the memory index, skill index, and MCP registry, with installer, backup, and validator tools alongside",
+      "Architecture diagram linking OMP and DSH through shared skills, MCP servers, memory index, and session bridge",
+      "Introduction to Large Language Models certificate thumbnail",
+      "Lab: Troubleshoot Your Code Using IBM Bob certificate thumbnail",
+      "E-Learning Preparation for BNSP Certified Cyber Security Analyst certificate thumbnail"
+    ],
+    "linkSample": [
+      "Skip to content",
+      "Azka Hafizh Software builder",
+      "Work",
+      "Projects",
+      "GitHub",
+      "Credentials",
+      "About",
+      "Contact",
+      "Resume",
+      "Explore selected work",
+      "Web resume",
+      "Public CV · PDF",
+      "GitHub",
+      "ALL PROJECTS"
+    ],
+    "landmarkGroups": [
+      "Primary",
+      "Color theme",
+      "Building software. Exploring intelligence.",
+      "Portrait",
+      "Nine builds, shown with their evidence.",
+      "What I'm building now.",
+      "Run identity.sh.",
+      "The workspace behind the work.",
+      "A builder with an editor's eye.",
+      "Background",
+      "EDUCATION",
+      "EXPERIENCE",
+      "Credentials, with records attached.",
+      "Building in public.",
+      "Start with a real problem."
+    ]
+  },
+  "mobileMenu": {
+    "menuButton": {
+      "type": "Button",
+      "name": "Menu Open menu",
+      "offscreen": false,
+      "enabled": true
+    },
+    "window": {
+      "type": "Window",
+      "name": "Site menu",
+      "offscreen": false,
+      "enabled": true
+    },
+    "closeButton": {
+      "type": "Button",
+      "name": "Close",
+      "offscreen": false,
+      "enabled": true
+    },
+    "buttons": [
+      "Menu Open menu",
+      "Close",
+      "Auto",
+      "Light",
+      "Dark"
+    ],
+    "links": [
+      "Azka Hafizh",
+      "01 Selected work",
+      "02 Projects",
+      "03 GitHub",
+      "04 Credentials",
+      "05 About",
+      "06 Currently",
+      "07 Systems",
+      "08 Contact",
+      "09 Resume",
+      "hafizhziyad@gmail.com"
+    ],
+    "openInvoke": {
+      "found": true,
+      "invoked": true,
+      "action": "Expand",
+      "patterns": [
+        "ExpandCollapsePatternIdentifiers.Pattern",
+        "ScrollItemPatternIdentifiers.Pattern"
+      ],
+      "count": 1,
+      "offscreen": false,
+      "type": "Button"
+    },
+    "closeInvoke": {
+      "found": true,
+      "invoked": true,
+      "action": "Invoke",
+      "patterns": [
+        "InvokePatternIdentifiers.Pattern",
+        "ScrollItemPatternIdentifiers.Pattern"
+      ],
+      "count": 1,
+      "offscreen": false,
+      "type": "Button"
+    },
+    "closedDomCount": 0
+  },
+  "certificateDialog": {
+    "previewButtonCount": 12,
+    "previewInvoke": {
+      "found": true,
+      "invoked": true,
+      "action": "Invoke",
+      "patterns": [
+        "InvokePatternIdentifiers.Pattern",
+        "ScrollItemPatternIdentifiers.Pattern"
+      ],
+      "count": 28,
+      "offscreen": false,
+      "type": "Button"
+    },
+    "firstWindow": {
+      "type": "Window",
+      "name": "Official Community Member",
+      "offscreen": false,
+      "enabled": true
+    },
+    "image": {
+      "type": "Image",
+      "name": "Certificate: Official Community Member issued by IMPHNEN",
+      "offscreen": false,
+      "enabled": true
+    },
+    "buttons": {
+      "close": {
+        "type": "Button",
+        "name": "Close certificate preview",
+        "offscreen": false,
+        "enabled": true
+      },
+      "previous": {
+        "type": "Button",
+        "name": "Previous certificate",
+        "offscreen": false,
+        "enabled": true
+      },
+      "next": {
+        "type": "Button",
+        "name": "Next certificate",
+        "offscreen": false,
+        "enabled": true
+      }
+    },
+    "nextInvoke": {
+      "found": true,
+      "invoked": true,
+      "action": "Invoke",
+      "patterns": [
+        "InvokePatternIdentifiers.Pattern",
+        "ScrollItemPatternIdentifiers.Pattern"
+      ],
+      "count": 1,
+      "offscreen": false,
+      "type": "Button"
+    },
+    "nextWindow": {
+      "type": "Window",
+      "name": "Web Recon 101: How to Map the Attack Surface",
+      "offscreen": false,
+      "enabled": true
+    },
+    "closeInvoke": {
+      "found": true,
+      "invoked": true,
+      "action": "Invoke",
+      "patterns": [
+        "InvokePatternIdentifiers.Pattern",
+        "ScrollItemPatternIdentifiers.Pattern"
+      ],
+      "count": 1,
+      "offscreen": false,
+      "type": "Button"
+    },
+    "closedDomCount": 0
+  },
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  }
+}

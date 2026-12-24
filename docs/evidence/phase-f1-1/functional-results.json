@@ -1,0 +1,230 @@
+{
+  "generatedAt": "2026-12-23T12:24:55.322Z",
+  "base": "http://localhost:3100",
+  "url": "http://localhost:3100/prototypes/hybrid",
+  "total": 44,
+  "passed": 44,
+  "failed": 0,
+  "results": [
+    {
+      "name": "fold desktop 1440x900: name, headline, portrait, primary CTA, Resume, and CV are fully above the fold",
+      "pass": true,
+      "detail": "{\"vh\":900,\"h1\":[141,268,64.8],\"portrait\":[157,427],\"cta\":423,\"resume\":423,\"cv\":423,\"workTop\":523}"
+    },
+    {
+      "name": "fold desktop 1440x900: selected work begins within the first viewport",
+      "pass": true,
+      "detail": "workTop=523 vh=900"
+    },
+    {
+      "name": "fold laptop 1366x768: name, headline, portrait, primary CTA, Resume, and CV are fully above the fold",
+      "pass": true,
+      "detail": "{\"vh\":768,\"h1\":[141,261,61.47],\"portrait\":[157,427],\"cta\":417,\"resume\":417,\"cv\":417,\"workTop\":517}"
+    },
+    {
+      "name": "fold laptop 1366x768: selected work begins within the first viewport",
+      "pass": true,
+      "detail": "workTop=517 vh=768"
+    },
+    {
+      "name": "fold tablet 768x1024: name, headline, portrait, primary CTA, Resume, and CV are fully above the fold",
+      "pass": true,
+      "detail": "{\"vh\":1024,\"h1\":[141,221,40.8],\"portrait\":[155,382],\"cta\":402,\"resume\":402,\"cv\":402,\"workTop\":593}"
+    },
+    {
+      "name": "fold tablet 768x1024: selected work begins within the first viewport",
+      "pass": true,
+      "detail": "workTop=593 vh=1024"
+    },
+    {
+      "name": "fold mobile 390x844: name, headline, portrait, primary CTA, Resume, and CV are fully above the fold",
+      "pass": true,
+      "detail": "{\"vh\":844,\"h1\":[164,317,39],\"portrait\":[176,308],\"cta\":513,\"resume\":513,\"cv\":565,\"workTop\":735}"
+    },
+    {
+      "name": "fold mobile 390x844: selected work begins within the first viewport",
+      "pass": true,
+      "detail": "workTop=735 vh=844"
+    },
+    {
+      "name": "fold mobile 360x780: name, headline, portrait, primary CTA, Resume, and CV are fully above the fold",
+      "pass": true,
+      "detail": "{\"vh\":780,\"h1\":[164,302,35.28],\"portrait\":[175,284],\"cta\":498,\"resume\":498,\"cv\":550,\"workTop\":728}"
+    },
+    {
+      "name": "fold mobile 360x780: selected work begins within the first viewport",
+      "pass": true,
+      "detail": "workTop=728 vh=780"
+    },
+    {
+      "name": "theme control switches to dark and persists key",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"stored\":\"dark\"}"
+    },
+    {
+      "name": "dark theme persists after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "system theme resolves light from OS preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\"}"
+    },
+    {
+      "name": "system theme follows live OS change to dark",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "terminal help lists the real command set",
+      "pass": true,
+      "detail": "$helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "terminal contact returns the email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal github returns the profile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal unknown command answers honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal clear resets the log",
+      "pass": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "copy email gives copied feedback",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\"}"
+    },
+    {
+      "name": "landmarks, lang, title, one h1 and one main",
+      "pass": true,
+      "detail": "{\"h1\":1,\"main\":1,\"header\":7,\"footer\":1}"
+    },
+    {
+      "name": "images have alt and controls have accessible names",
+      "pass": true,
+      "detail": "{\"noAlt\":0,\"unnamed\":0}"
+    },
+    {
+      "name": "privacy boundaries hold (no phone, no restricted repos)",
+      "pass": true,
+      "detail": "{\"phone\":false,\"restricted\":false}"
+    },
+    {
+      "name": "email and public CV PDF are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every in-page anchor resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every internal link returns 200 (13 routes incl. CV)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage: default project, 9 tabs, roving tabindex, real image loaded",
+      "pass": true,
+      "detail": "{\"title\":\"Obsidian Agent Bridge\",\"tabs\":9,\"count\":\"9 of 9 builds\",\"selected\":\"ph-tab-obsidian-agent-bridge\",\"roving\":\"0,-1,-1,-1,-1,-1,-1,-1,-1\",\"metric\":\"101\",\"imgLoaded\":true,\"panelRole\":\"tabpanel\"}"
+    },
+    {
+      "name": "stage: / shortcut focuses the search input",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage: search narrows to matching build and updates panel",
+      "pass": true,
+      "detail": "{\"tabs\":1,\"count\":\"1 of 9 builds\",\"title\":\"Campus Canteen\",\"clear\":true}"
+    },
+    {
+      "name": "stage: discipline search matches multiple builds",
+      "pass": true,
+      "detail": "Survive the Random Chaos, 3D Coin Collector"
+    },
+    {
+      "name": "stage: empty state explains and offers a clear action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage: clear search restores all nine builds and focus",
+      "pass": true,
+      "detail": "{\"tabs\":9,\"count\":\"9 of 9 builds\",\"title\":\"Obsidian Agent Bridge\",\"focus\":\"ph-stage-search\",\"value\":\"\"}"
+    },
+    {
+      "name": "stage: ArrowDown moves to the next project and updates the panel",
+      "pass": true,
+      "detail": "{\"title\":\"Survive the Random Chaos\",\"focused\":\"ph-tab-survive-the-random-chaos\",\"selected\":\"ph-tab-survive-the-random-chaos\"}"
+    },
+    {
+      "name": "stage: End jumps to the last build",
+      "pass": true,
+      "detail": "{\"title\":\"Gas Leak Alert\",\"focused\":\"ph-tab-gas-leak-alert\"}"
+    },
+    {
+      "name": "stage: Home returns to the first build",
+      "pass": true,
+      "detail": "{\"title\":\"Obsidian Agent Bridge\",\"focused\":\"ph-tab-obsidian-agent-bridge\"}"
+    },
+    {
+      "name": "stage: no-media build states the boundary honestly",
+      "pass": true,
+      "detail": "{\"title\":\"Gas Leak Alert\",\"empty\":\"09No public screenshotThis prototype has no publishable capture. The case study states the simulation boundary plainly.\",\"metric\":\"Simulated\",\"hasImg\":false}"
+    },
+    {
+      "name": "stage: all nine tabs open their matching case study with real image or honest no-media state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile stage: two-column project grid, no horizontal scroller, 44px+ targets",
+      "pass": true,
+      "detail": "{\"tabs\":9,\"columns\":2,\"rows\":5,\"minHeight\":62,\"minWidth\":160,\"horizontalOverflow\":0,\"noXScroller\":true}"
+    },
+    {
+      "name": "mobile stage: tapping a project selects it and updates the plate",
+      "pass": true,
+      "detail": "{\"title\":\"Cinematic Code Lyrics\",\"selected\":\"ph-tab-cinematic-code-lyrics\"}"
+    },
+    {
+      "name": "mobile menu: opens as modal with focus inside and inert background",
+      "pass": true,
+      "detail": "{\"exists\":true,\"role\":\"dialog\",\"modal\":\"true\",\"focusInside\":true,\"inertMain\":true,\"inertFooter\":true,\"bodyOverflow\":\"hidden\",\"links\":10,\"expanded\":\"true\"}"
+    },
+    {
+      "name": "mobile menu: Tab wraps at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu: theme switches inside the sheet",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu: Escape closes, restores focus, and removes inert",
+      "pass": true,
+      "detail": "{\"dialog\":false,\"focusReturned\":true,\"inertMain\":false,\"inertFooter\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "reduced motion collapses animations and keeps content visible",
+      "pass": true,
+      "detail": "{\"heroLine\":{\"name\":\"ph-rise\",\"duration\":\"1e-05s\"},\"panel\":{\"name\":\"ph-swap\",\"duration\":\"1e-05s\"},\"overflow\":0,\"ctaVisible\":true}"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "generatedAt": "2026-12-23T12:20:54.900Z",
+  "base": "http://localhost:3100",
+  "note": "Local production build via next start, cold cache (Network.setCacheDisabled), LCP/CLS/long tasks from PerformanceObserver, bytes from PerformanceResourceTiming transferSize.",
+  "runs": [
+    {
+      "route": "phase-f",
+      "path": "/",
+      "viewport": "desktop",
+      "lcp": {
+        "ms": 104,
+        "size": 56440,
+        "el": "P.mt-6.max-w-[58ch]|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 9,
+      "domContentLoadedMs": 31,
+      "loadMs": 116,
+      "resourceCount": 29,
+      "documentBytes": 31329,
+      "resourceBytes": 352966,
+      "totalBytes": 384295,
+      "jsBytes": 303159,
+      "byInit": {
+        "link": 99521,
+        "script": 203638,
+        "img": 11542,
+        "fetch": 38265
+      },
+      "byExt": {
+        "woff2": 84320,
+        "css": 11160,
+        "js": 207679,
+        "svg": 1497,
+        "img": 10045,
+        "fetch": 38265
+      },
+      "images": 2,
+      "fonts": 4
+    },
+    {
+      "route": "phase-f",
+      "path": "/",
+      "viewport": "mobile",
+      "lcp": {
+        "ms": 104,
+        "size": 47115,
+        "el": "P.mt-6.max-w-[58ch]|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 7,
+      "domContentLoadedMs": 52,
+      "loadMs": 110,
+      "resourceCount": 17,
+      "documentBytes": 31329,
+      "resourceBytes": 270761,
+      "totalBytes": 302090,
+      "jsBytes": 251963,
+      "byInit": {
+        "link": 99521,
+        "script": 152442,
+        "fetch": 18798
+      },
+      "byExt": {
+        "woff2": 84320,
+        "css": 11160,
+        "js": 156483,
+        "fetch": 18798
+      },
+      "images": 0,
+      "fonts": 4
+    },
+    {
+      "route": "editorial",
+      "path": "/prototypes/editorial",
+      "viewport": "desktop",
+      "lcp": {
+        "ms": 128,
+        "size": 98700,
+        "el": "SPAN.pa-h1-line|Exploring intelligence.",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 35,
+          "duration": 65
+        }
+      ],
+      "longTaskTotal": 65,
+      "ttfbMs": 7,
+      "domContentLoadedMs": 35,
+      "loadMs": 126,
+      "resourceCount": 38,
+      "documentBytes": 27258,
+      "resourceBytes": 696509,
+      "totalBytes": 723767,
+      "jsBytes": 637567,
+      "byInit": {
+        "link": 425416,
+        "script": 212151,
+        "img": 15778,
+        "fetch": 43164
+      },
+      "byExt": {
+        "woff2": 376132,
+        "css": 39709,
+        "link": 5534,
+        "js": 216192,
+        "svg": 1497,
+        "img": 14281,
+        "fetch": 43164
+      },
+      "images": 2,
+      "fonts": 7
+    },
+    {
+      "route": "editorial",
+      "path": "/prototypes/editorial",
+      "viewport": "mobile",
+      "lcp": {
+        "ms": 136,
+        "size": 41788,
+        "el": "P.pa-hero-standfirst|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 54,
+          "duration": 58
+        }
+      ],
+      "longTaskTotal": 58,
+      "ttfbMs": 9,
+      "domContentLoadedMs": 54,
+      "loadMs": 134,
+      "resourceCount": 26,
+      "documentBytes": 27258,
+      "resourceBytes": 615610,
+      "totalBytes": 642868,
+      "jsBytes": 591931,
+      "byInit": {
+        "link": 430976,
+        "script": 160955,
+        "fetch": 23679
+      },
+      "byExt": {
+        "woff2": 376132,
+        "css": 39709,
+        "link": 11094,
+        "js": 164996,
+        "fetch": 23679
+      },
+      "images": 0,
+      "fonts": 7
+    },
+    {
+      "route": "showcase",
+      "path": "/prototypes/showcase",
+      "viewport": "desktop",
+      "lcp": {
+        "ms": 112,
+        "size": 77920,
+        "el": "H1.pb-h1|Software, built to be inspected.",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 8,
+      "domContentLoadedMs": 40,
+      "loadMs": 105,
+      "resourceCount": 39,
+      "documentBytes": 26687,
+      "resourceBytes": 702896,
+      "totalBytes": 729583,
+      "jsBytes": 650243,
+      "byInit": {
+        "link": 421379,
+        "script": 228864,
+        "fetch": 52653
+      },
+      "byExt": {
+        "woff2": 376132,
+        "css": 39709,
+        "svg": 1497,
+        "js": 232905,
+        "fetch": 52653
+      },
+      "images": 1,
+      "fonts": 7
+    },
+    {
+      "route": "showcase",
+      "path": "/prototypes/showcase",
+      "viewport": "mobile",
+      "lcp": {
+        "ms": 124,
+        "size": 42471,
+        "el": "P.pb-hero-lede|I'm Muhammad Azka Hafizh, a computing st",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [],
+      "longTaskTotal": 0,
+      "ttfbMs": 9,
+      "domContentLoadedMs": 59,
+      "loadMs": 124,
+      "resourceCount": 26,
+      "documentBytes": 26687,
+      "resourceBytes": 609087,
+      "totalBytes": 635774,
+      "jsBytes": 585055,
+      "byInit": {
+        "link": 421379,
+        "script": 163676,
+        "fetch": 24032
+      },
+      "byExt": {
+        "woff2": 376132,
+        "svg": 1497,
+        "css": 39709,
+        "js": 167717,
+        "fetch": 24032
+      },
+      "images": 1,
+      "fonts": 7
+    },
+    {
+      "route": "hybrid",
+      "path": "/prototypes/hybrid",
+      "viewport": "desktop",
+      "lcp": {
+        "ms": 156,
+        "size": 57131,
+        "el": "IMG.ph-portrait-img|",
+        "url": "http://localhost:3100/_next/image?url=%2Fimages%2Fportrait.webp&w=256&q=75"
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 40,
+          "duration": 64
+        }
+      ],
+      "longTaskTotal": 64,
+      "ttfbMs": 9,
+      "domContentLoadedMs": 40,
+      "loadMs": 139,
+      "resourceCount": 37,
+      "documentBytes": 26368,
+      "resourceBytes": 683061,
+      "totalBytes": 709429,
+      "jsBytes": 639491,
+      "byInit": {
+        "link": 424770,
+        "script": 214721,
+        "fetch": 43570
+      },
+      "byExt": {
+        "woff2": 376132,
+        "css": 39709,
+        "link": 3391,
+        "svg": 1497,
+        "js": 218762,
+        "fetch": 43570
+      },
+      "images": 1,
+      "fonts": 7
+    },
+    {
+      "route": "hybrid",
+      "path": "/prototypes/hybrid",
+      "viewport": "mobile",
+      "lcp": {
+        "ms": 140,
+        "size": 40320,
+        "el": "P.ph-hero-lede|I'm a computing student at President Uni",
+        "url": ""
+      },
+      "cls": 0,
+      "shifts": 0,
+      "longTasks": [
+        {
+          "start": 58,
+          "duration": 56
+        }
+      ],
+      "longTaskTotal": 56,
+      "ttfbMs": 8,
+      "domContentLoadedMs": 58,
+      "loadMs": 139,
+      "resourceCount": 27,
+      "documentBytes": 26368,
+      "resourceBytes": 612380,
+      "totalBytes": 638748,
+      "jsBytes": 588295,
+      "byInit": {
+        "link": 424770,
+        "script": 163525,
+        "fetch": 24085
+      },
+      "byExt": {
+        "woff2": 376132,
+        "css": 39709,
+        "link": 3391,
+        "svg": 1497,
+        "js": 167566,
+        "fetch": 24085
+      },
+      "images": 1,
+      "fonts": 7
+    }
+  ]
+}

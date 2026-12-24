@@ -1,0 +1,556 @@
+{
+  "generatedAt": "2026-12-24T06:22:26.128Z",
+  "base": "http://localhost:3100",
+  "total": 109,
+  "passed": 109,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "homepage sends CSP, nosniff, referrer, frame and permissions headers",
+      "pass": true,
+      "detail": "missing="
+    },
+    {
+      "name": "CSP restricts framing, objects, base and form targets",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-"
+    },
+    {
+      "name": "powered-by header is disabled",
+      "pass": true,
+      "detail": "absent"
+    },
+    {
+      "name": "generated Open Graph image is 1200x630 PNG",
+      "pass": true,
+      "detail": "200 1200x630"
+    },
+    {
+      "name": "14 sitemap routes return 200",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "sitemap lists exactly the 14 canonical URLs and no prototype routes",
+      "pass": true,
+      "detail": "count=14"
+    },
+    {
+      "name": "robots allows public pages, disallows /api/, links sitemap and host",
+      "pass": true,
+      "detail": "User-Agent: * | Allow: / | Disallow: /api/ |  | Host: https://zkafizh-portfolio.vercel.app | Sitemap: https://zkafizh-portfolio.vercel.app/sitemap.xml | "
+    },
+    {
+      "name": "invalid routes, invalid slugs and all prototype routes return 404",
+      "pass": true,
+      "detail": "[{\"p\":\"/does-not-exist\",\"status\":404},{\"p\":\"/projects/not-a-slug\",\"status\":404},{\"p\":\"/prototypes\",\"status\":404},{\"p\":\"/prototypes/hybrid\",\"status\":404},{\"p\":\"/prototypes/editorial\",\"status\":404},{\"p\":\"/prototypes/showcase\",\"status\":404},{\"p\":\"/prototypes/minimal\",\"status\":404},{\"p\":\"/prototypes/review\",\"status\":404}]"
+    },
+    {
+      "name": "404 page has honest copy, home action and useful links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public CV returns 200 application/pdf with PDF signature",
+      "pass": true,
+      "detail": "bytes=6905"
+    },
+    {
+      "name": "private CV variants and staging assets return 404",
+      "pass": true,
+      "detail": "[{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV.pdf\",\"status\":404},{\"p\":\"/cv/CV.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-ATS.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-Modern.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-Private.pdf\",\"status\":404},{\"p\":\"/cv/Muhammad-Azka-Hafizh-CV-ATS.docx\",\"status\":404},{\"p\":\"/local-deliverables/CV/Muhammad-Azka-Hafizh-CV-ATS.pdf\",\"status\":404},{\"p\":\"/.credentials-staging/ibm-introduction-large-language-models-preview.webp\",\"status\":404}]"
+    },
+    {
+      "name": "public HTML contains no phone, local paths, credential stores or private CV names",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "public HTML never names restricted repositories",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "API response exposes only profile/repositories/statistics/status keys",
+      "pass": true,
+      "detail": "profile,repositories,statistics,status"
+    },
+    {
+      "name": "API repositories contain only normalized public fields",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "API live dataset has 6 eligible repos and 2 stars on originals",
+      "pass": true,
+      "detail": "{\"publicRepos\":6,\"displayedRepos\":6,\"originalRepos\":6,\"forkRepos\":0,\"archivedRepos\":0,\"totalStarsOriginals\":2,\"totalForksOriginals\":0,\"languageDistribution\":[{\"language\":\"Java\",\"count\":2},{\"language\":\"TypeScript\",\"count\":2},{\"language\":\"JavaScript\",\"count\":1},{\"language\":\"Python\",\"count\":1}]}"
+    },
+    {
+      "name": "API never includes restricted or private repository names",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "API sets cache-control and security headers",
+      "pass": true,
+      "detail": "public, s-maxage=3600, stale-while-revalidate=86400"
+    },
+    {
+      "name": "all 14 routes have canonical, description, OG/Twitter image and are indexable",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no route advertises an SVG Open Graph image",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "raster-media case study keeps its real poster as OG image",
+      "pass": true,
+      "detail": "https://zkafizh-portfolio.vercel.app/images/cinematic-poster.webp"
+    },
+    {
+      "name": "homepage JSON-LD blocks parse as valid JSON",
+      "pass": true,
+      "detail": "blocks=1"
+    },
+    {
+      "name": "every internal link in rendered pages resolves without redirects or errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "external/new-tab links are https with noopener and noreferrer; no javascript: URLs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "fold desktop 1440x900: identity, headline, portrait, primary CTA, web resume and public CV visible",
+      "pass": true,
+      "detail": "{\"vh\":900,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":268,\"inFold\":true},\"portrait\":{\"top\":157,\"bottom\":427,\"inFold\":true},\"primaryCta\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"resume\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"cv\":{\"top\":379,\"bottom\":423,\"inFold\":true},\"workTop\":523,\"csp\":0}"
+    },
+    {
+      "name": "fold desktop 1440x900: selected work starts inside first viewport and no CSP violations",
+      "pass": true,
+      "detail": "workTop=523 vh=900 csp=0"
+    },
+    {
+      "name": "fold laptop 1366x768: identity, headline, portrait, primary CTA, web resume and public CV visible",
+      "pass": true,
+      "detail": "{\"vh\":768,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":261,\"inFold\":true},\"portrait\":{\"top\":157,\"bottom\":427,\"inFold\":true},\"primaryCta\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"resume\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"cv\":{\"top\":373,\"bottom\":417,\"inFold\":true},\"workTop\":517,\"csp\":0}"
+    },
+    {
+      "name": "fold laptop 1366x768: selected work starts inside first viewport and no CSP violations",
+      "pass": true,
+      "detail": "workTop=517 vh=768 csp=0"
+    },
+    {
+      "name": "fold tablet 768x1024: identity, headline, portrait, primary CTA, web resume and public CV visible",
+      "pass": true,
+      "detail": "{\"vh\":1024,\"name\":{\"top\":89,\"bottom\":107,\"inFold\":true},\"h1\":{\"top\":141,\"bottom\":221,\"inFold\":true},\"portrait\":{\"top\":155,\"bottom\":382,\"inFold\":true},\"primaryCta\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"resume\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"cv\":{\"top\":358,\"bottom\":402,\"inFold\":true},\"workTop\":593,\"csp\":0}"
+    },
+    {
+      "name": "fold tablet 768x1024: selected work starts inside first viewport and no CSP violations",
+      "pass": true,
+      "detail": "workTop=593 vh=1024 csp=0"
+    },
+    {
+      "name": "fold mobile 390x844: identity, headline, portrait, primary CTA, web resume and public CV visible",
+      "pass": true,
+      "detail": "{\"vh\":844,\"name\":{\"top\":81,\"bottom\":116,\"inFold\":true},\"h1\":{\"top\":164,\"bottom\":317,\"inFold\":true},\"portrait\":{\"top\":176,\"bottom\":308,\"inFold\":true},\"primaryCta\":{\"top\":469,\"bottom\":513,\"inFold\":true},\"resume\":{\"top\":469,\"bottom\":513,\"inFold\":true},\"cv\":{\"top\":521,\"bottom\":565,\"inFold\":true},\"workTop\":735,\"csp\":0}"
+    },
+    {
+      "name": "fold mobile 390x844: selected work starts inside first viewport and no CSP violations",
+      "pass": true,
+      "detail": "workTop=735 vh=844 csp=0"
+    },
+    {
+      "name": "fold mobile 360x780: identity, headline, portrait, primary CTA, web resume and public CV visible",
+      "pass": true,
+      "detail": "{\"vh\":780,\"name\":{\"top\":81,\"bottom\":116,\"inFold\":true},\"h1\":{\"top\":164,\"bottom\":302,\"inFold\":true},\"portrait\":{\"top\":175,\"bottom\":284,\"inFold\":true},\"primaryCta\":{\"top\":454,\"bottom\":498,\"inFold\":true},\"resume\":{\"top\":454,\"bottom\":498,\"inFold\":true},\"cv\":{\"top\":506,\"bottom\":550,\"inFold\":true},\"workTop\":728,\"csp\":0}"
+    },
+    {
+      "name": "fold mobile 360x780: selected work starts inside first viewport and no CSP violations",
+      "pass": true,
+      "detail": "workTop=728 vh=780 csp=0"
+    },
+    {
+      "name": "theme switches to dark, persists, updates a single theme-color meta",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"mode\":\"dark\",\"stored\":\"dark\",\"meta\":1,\"content\":\"#11100D\",\"overflow\":0}"
+    },
+    {
+      "name": "dark theme survives reload without flash and stays single-meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "system mode resolves and follows OS light preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\",\"content\":\"#F7F3EA\"}"
+    },
+    {
+      "name": "system mode reacts live to OS dark preference change",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme persists across client-side navigation",
+      "pass": true,
+      "detail": "/projects"
+    },
+    {
+      "name": "terminal help returns the exact command set and keeps focus",
+      "pass": true,
+      "detail": "{\"log\":\"$helpwhoami · study · focus · status · contact · github · clear\",\"input\":\"\",\"focused\":true}"
+    },
+    {
+      "name": "terminal whoami returns verified value",
+      "pass": true,
+      "detail": "i · study · focus · status · contact · github · clear$whoamiMuhammad Azka Hafizh"
+    },
+    {
+      "name": "terminal study returns verified value",
+      "pass": true,
+      "detail": "uhammad Azka Hafizh$studyPresident University · Informatics (Sep 2025 — present)"
+    },
+    {
+      "name": "terminal focus returns verified value",
+      "pass": true,
+      "detail": "matics (Sep 2025 — present)$focusAI automation · Game systems · Creative tooling"
+    },
+    {
+      "name": "terminal status returns verified value",
+      "pass": true,
+      "detail": "n · Game systems · Creative tooling$statusOpen to internships and freelance work"
+    },
+    {
+      "name": "terminal contact returns verified value",
+      "pass": true,
+      "detail": "ooling$statusOpen to internships and freelance work$contacthafizhziyad@gmail.com"
+    },
+    {
+      "name": "terminal github returns verified value",
+      "pass": true,
+      "detail": "rnships and freelance work$contacthafizhziyad@gmail.com$githubgithub.com/zkafizh"
+    },
+    {
+      "name": "terminal normalizes commands to lowercase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal answers unknown commands honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal renders hostile input as inert text (no HTML execution)",
+      "pass": true,
+      "detail": "{\"xss\":false,\"injected\":false}"
+    },
+    {
+      "name": "terminal input enforces the 32-character command limit",
+      "pass": true,
+      "detail": "32"
+    },
+    {
+      "name": "terminal clear resets the log",
+      "pass": true,
+      "detail": "{\"log\":\"\",\"input\":\"\",\"focused\":true}"
+    },
+    {
+      "name": "contact email link is a mailto to the verified address",
+      "pass": true,
+      "detail": "mailto:hafizhziyad@gmail.com"
+    },
+    {
+      "name": "copy email gives copied state and live-region announcement",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\",\"live\":\"Email address copied to clipboard\"}"
+    },
+    {
+      "name": "`/` shortcut focuses project search",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage uses ARIA tablist/tabpanel wiring with a single roving tab stop",
+      "pass": true,
+      "detail": "{\"orientation\":\"vertical\",\"label\":\"Projects\",\"tabs\":9,\"selected\":1,\"tabbable\":1,\"controls\":true,\"labelledby\":true,\"describedby\":true}"
+    },
+    {
+      "name": "stage search filters by discipline and announces a live count",
+      "pass": true,
+      "detail": "{\"tabs\":2,\"count\":\"2 of 9 builds\",\"live\":\"polite\"}"
+    },
+    {
+      "name": "stage multi-token search narrows to Campus Canteen",
+      "pass": true,
+      "detail": "{\"tabs\":1,\"title\":\"Campus Canteen\"}"
+    },
+    {
+      "name": "Escape in a non-empty stage search clears the query",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage empty state is honest and offers a clear action",
+      "pass": true,
+      "detail": "{\"title\":\"No build matches “zzzz”.\",\"button\":true}"
+    },
+    {
+      "name": "stage clear restores all 9 tabs and returns focus to search",
+      "pass": true,
+      "detail": "{\"value\":\"\",\"focused\":true,\"tabs\":9}"
+    },
+    {
+      "name": "stage ArrowDown moves selection and focus to the next project",
+      "pass": true,
+      "detail": "{\"selected\":\"ph-tab-survive-the-random-chaos\",\"focused\":\"ph-tab-survive-the-random-chaos\",\"title\":\"Survive the Random Chaos\"}"
+    },
+    {
+      "name": "stage ArrowUp wraps selection back to the first project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage End selects Gas Leak Alert and shows its honest no-media state",
+      "pass": true,
+      "detail": "{\"selected\":\"ph-tab-gas-leak-alert\",\"title\":\"Gas Leak Alert\",\"noMedia\":true,\"metric\":\"Simulated\"}"
+    },
+    {
+      "name": "stage Home returns to the first project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stage renders all 9 project tabs",
+      "pass": true,
+      "detail": "obsidian-agent-bridge, survive-the-random-chaos, cinematic-code-lyrics, motion-graphics-agent-skill, ppm-printing-service, campus-canteen, ai-agent-workspace, coin-collector, gas-leak-alert"
+    },
+    {
+      "name": "all 9 stage selections link to the matching case study with real media or no-media state",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile stage uses two columns, 44px+ targets, zero overflow and no scrollers",
+      "pass": true,
+      "detail": "{\"tabs\":9,\"columns\":2,\"minW\":160,\"minH\":62,\"overflow\":0,\"xScrollers\":0}"
+    },
+    {
+      "name": "mobile stage tap updates the evidence plate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu is a labelled modal dialog with inert background and scroll lock",
+      "pass": true,
+      "detail": "{\"exists\":true,\"dialog\":true,\"labelled\":true,\"focusInside\":true,\"mainInert\":true,\"footerInert\":true,\"bodyOverflow\":\"hidden\",\"links\":10,\"themeButtons\":3}"
+    },
+    {
+      "name": "mobile menu traps Tab and Shift+Tab inside the panel",
+      "pass": true,
+      "detail": "{\"count\":14,\"wrapForward\":true,\"wrapBackward\":true}"
+    },
+    {
+      "name": "mobile menu theme switch applies dark and persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes mobile menu and restores focus, inert and scroll",
+      "pass": true,
+      "detail": "{\"exists\":false,\"focusOnTrigger\":true,\"mainInert\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "Close button closes menu and returns focus to trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion collapses animations/transitions and disables smooth scrolling",
+      "pass": true,
+      "detail": "{\"duration\":\"1e-05s\",\"transition\":\"1e-05s\",\"scroll\":\"auto\",\"visible\":true,\"overflow\":0}"
+    },
+    {
+      "name": "projects explorer renders all 9 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "projects search narrows to Campus Canteen with live count",
+      "pass": true,
+      "detail": "{\"rows\":1,\"title\":\"Campus Canteen\",\"count\":\"1 of 9 projects\"}"
+    },
+    {
+      "name": "projects Game filter shows 2 game projects and pressed state",
+      "pass": true,
+      "detail": "{\"rows\":2,\"titles\":[\"Survive the Random Chaos\",\"3D Coin Collector\"],\"pressed\":\"Game\"}"
+    },
+    {
+      "name": "projects A–Z sort orders by title",
+      "pass": true,
+      "detail": "[\"3D Coin Collector\",\"AI Agent Workspace\",\"Campus Canteen\"]"
+    },
+    {
+      "name": "projects empty state appears and offers reset",
+      "pass": true,
+      "detail": "{\"title\":\"No projects match.\",\"rows\":0,\"reset\":true}"
+    },
+    {
+      "name": "projects reset restores 9 rows and focus to search",
+      "pass": true,
+      "detail": "{\"rows\":9,\"focused\":true,\"query\":\"\"}"
+    },
+    {
+      "name": "projects explorer exposes all 9 case-study links",
+      "pass": true,
+      "detail": "/projects/obsidian-agent-bridge,/projects/survive-the-random-chaos,/projects/cinematic-code-lyrics,/projects/motion-graphics-agent-skill,/projects/ppm-printing-service,/projects/campus-canteen,/projects/ai-agent-workspace,/projects/coin-collector,/projects/gas-leak-alert"
+    },
+    {
+      "name": "cinematic-code-lyrics case study renders real raster media",
+      "pass": true,
+      "detail": "{\"img\":true,\"naturalWidth\":236}"
+    },
+    {
+      "name": "motion-graphics-agent-skill case study renders real raster media",
+      "pass": true,
+      "detail": "{\"img\":true,\"naturalWidth\":236}"
+    },
+    {
+      "name": "campus-canteen case study renders real raster media",
+      "pass": true,
+      "detail": "{\"img\":true,\"naturalWidth\":279}"
+    },
+    {
+      "name": "AI Agent Workspace renders metrics, overview and the architecture hero diagram once",
+      "pass": true,
+      "detail": "{\"metrics\":3,\"overview\":4,\"heroDiagram\":true,\"galleryItems\":0}"
+    },
+    {
+      "name": "Gas Leak Alert uses an honest no-media placeholder",
+      "pass": true,
+      "detail": "{\"empty\":true,\"text\":\"No publishable screenshot is available for this build. The case study states the simulation boundary plainly.\"}"
+    },
+    {
+      "name": "all 9 case studies render template, record, related, pager, breadcrumb, canonical and zero overflow",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "credentials renders all 12 documented records",
+      "pass": true,
+      "detail": "{\"rows\":12,\"count\":\"12 of 12 credentials\"}"
+    },
+    {
+      "name": "credentials search filters to 2 IBM records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials category filter narrows results with live count",
+      "pass": true,
+      "detail": "{\"rows\":3,\"pressed\":\"Business & professional development3\",\"count\":\"3 of 12 credentials\"}"
+    },
+    {
+      "name": "credentials empty state appears with reset",
+      "pass": true,
+      "detail": "{\"title\":\"No credentials match.\",\"reset\":true}"
+    },
+    {
+      "name": "credentials reset restores 12 records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "certificate dialog opens with semantics, image, count, focus and scroll lock",
+      "pass": true,
+      "detail": "{\"open\":true,\"role\":\"dialog\",\"modal\":\"true\",\"labelled\":true,\"title\":\"Official Community Member\",\"count\":\"1 of 12\",\"focusInside\":true,\"bodyOverflow\":\"hidden\",\"imageLoaded\":true}"
+    },
+    {
+      "name": "certificate dialog keeps Tab focus inside the panel",
+      "pass": true,
+      "detail": "{\"count\":3}"
+    },
+    {
+      "name": "certificate ArrowRight navigates to the next record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "certificate ArrowLeft returns to the first record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes certificate dialog and restores trigger focus and scroll",
+      "pass": true,
+      "detail": "{\"open\":false,\"focusOnTrigger\":true,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "mobile certificate dialog fits viewport and shows footer navigation",
+      "pass": true,
+      "detail": "{\"open\":true,\"panelInViewport\":true,\"mobileNext\":true,\"overflow\":0}"
+    },
+    {
+      "name": "GitHub live page shows 6 repositories, 3 featured repos, stats and language bars",
+      "pass": true,
+      "detail": "{\"rows\":6,\"count\":\"6 of 6 repositories\",\"freshness\":\"GitHub API · hourly refreshFetched 24 Dec 2026, 13:01 GMT+7\",\"featured\":3,\"featuredLinks\":[\"/projects/obsidian-agent-bridge\",\"/projects/cinematic-code-lyrics\",\"/projects/motion-graphics-agent-skill\"],\"bars\":4,\"stats\":5}"
+    },
+    {
+      "name": "featured repository case-study links map to existing project routes",
+      "pass": true,
+      "detail": "[\"/projects/obsidian-agent-bridge\",\"/projects/cinematic-code-lyrics\",\"/projects/motion-graphics-agent-skill\"]"
+    },
+    {
+      "name": "GitHub search filters to obsidian-agent-bridge",
+      "pass": true,
+      "detail": "{\"rows\":1,\"name\":\"obsidian-agent-bridge\"}"
+    },
+    {
+      "name": "GitHub Forks filter shows an honest empty state",
+      "pass": true,
+      "detail": "{\"rows\":0,\"pressed\":\"Forks0\",\"empty\":true,\"emptyTitle\":\"No repositories match.\"}"
+    },
+    {
+      "name": "GitHub language filter narrows to JavaScript",
+      "pass": true,
+      "detail": "{\"rows\":1,\"name\":\"cinematic-code-lyrics\"}"
+    },
+    {
+      "name": "GitHub A–Z sort orders repositories by name",
+      "pass": true,
+      "detail": "CanteenApp, cinematic-code-lyrics, motion-graphics-agent-skill, obsidian-agent-bridge, portfolio, StudentApp"
+    },
+    {
+      "name": "GitHub page does not render restricted repository names",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume renders 5 sections, 5 selected projects, credentials, public CV link and school",
+      "pass": true,
+      "detail": "{\"sections\":5,\"school\":\"President University\",\"projects\":5,\"credentials\":6,\"download\":\"/cv/Muhammad-Azka-Hafizh-CV-Public.pdf\",\"title\":\"Muhammad Azka Hafizh.\"}"
+    },
+    {
+      "name": "all 14 internal routes return 200",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no CSP violations observed in any audited browser flow",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no console errors or hydration warnings during browser flows",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "cspViolations": [],
+  "consoleMessages": []
+}

@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-23T16:32:26.1125454Z",
+  "fixture": "production build and server started with an invalid GITHUB_TOKEN env value",
+  "apiStatus": {
+    "source": "fallback",
+    "fetchedAt": null,
+    "snapshotAt": "2026-12-09",
+    "message": "GitHub profile request failed; showing the latest snapshot."
+  },
+  "repoCount": 4,
+  "apiHasSnapshotDate": true,
+  "githubPageHasSnapshotBadge": true,
+  "githubPageHasFallbackMessage": true,
+  "homeUsesFallback": true
+}

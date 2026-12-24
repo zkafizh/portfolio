@@ -1,0 +1,1527 @@
+{
+  "date": "2026-12-18",
+  "lighthouseVersion": "13.8.0",
+  "tool": "Lighthouse CLI via cached npx; headless Edge 159",
+  "conditions": {
+    "urlBase": "http://localhost:3100",
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "screenEmulation": "412x823 DPR 1.75",
+    "categories": [
+      "performance",
+      "accessibility",
+      "best-practices",
+      "seo"
+    ],
+    "runsPerSurface": 3,
+    "productionBuild": true
+  },
+  "machine": {
+    "os": "Windows 11 x64",
+    "cpu": "AMD Ryzen 7 7445HS",
+    "ram": "16 GB",
+    "gpu": "NVIDIA RTX 3050 6 GB",
+    "backgroundWorkloadObservedBeforeAfterRuns": [
+      "PacketTracer (PID 3216)",
+      "two omp processes",
+      "Brave",
+      "RobloxPlayerBeta",
+      "multiple msedgewebview2 processes"
+    ],
+    "freePhysicalMemoryBeforeAfterRuns": "~1.37 GB of 15,973,788 KB total",
+    "note": "Workload was observed before the after Lighthouse batch. Builds and browser tests were sequential; no other project servers were intentionally left running."
+  },
+  "surfaces": [
+    {
+      "surface": "home",
+      "route": "/",
+      "before": {
+        "medians": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 955,
+          "tbtMs": 151,
+          "cls": 0,
+          "transferKiB": 346.9,
+          "jsTransferKiB": 193.8
+        },
+        "ranges": {
+          "performance": [
+            98,
+            99
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            909,
+            964
+          ],
+          "tbtMs": [
+            137,
+            165
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            346.9,
+            346.9
+          ],
+          "jsTransferKiB": [
+            193.8,
+            193.8
+          ]
+        },
+        "runs": [
+          {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 964,
+            "tbtMs": 165,
+            "cls": 0,
+            "transferKiB": 346.9,
+            "jsTransferKiB": 193.8,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 170,
+              "unattributableMs": 220
+            }
+          },
+          {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 955,
+            "tbtMs": 151,
+            "cls": 0,
+            "transferKiB": 346.9,
+            "jsTransferKiB": 193.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 167,
+              "unattributableMs": 167
+            }
+          },
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 137,
+            "cls": 0,
+            "transferKiB": 346.9,
+            "jsTransferKiB": 193.8,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 142,
+              "unattributableMs": 68
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 908,
+          "tbtMs": 23,
+          "cls": 0,
+          "transferKiB": 307.3,
+          "jsTransferKiB": 153.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            907,
+            916
+          ],
+          "tbtMs": [
+            19,
+            29
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            307.3,
+            307.3
+          ],
+          "jsTransferKiB": [
+            153.6,
+            153.6
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 916,
+            "tbtMs": 29,
+            "cls": 0,
+            "transferKiB": 307.3,
+            "jsTransferKiB": 153.6,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 108,
+              "unattributableMs": 59
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "tbtMs": 19,
+            "cls": 0,
+            "transferKiB": 307.3,
+            "jsTransferKiB": 153.6,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 88,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 23,
+            "cls": 0,
+            "transferKiB": 307.3,
+            "jsTransferKiB": 153.6,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 96,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -39.6,
+        "transferPct": -11.4,
+        "jsTransferKiB": -40.2,
+        "tbtMs": -128,
+        "lcpMs": -47
+      }
+    },
+    {
+      "surface": "projects",
+      "route": "/projects",
+      "before": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 910,
+          "tbtMs": 65,
+          "cls": 0,
+          "transferKiB": 367.9,
+          "jsTransferKiB": 213
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            909,
+            910
+          ],
+          "tbtMs": [
+            42,
+            138
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            367.9,
+            367.9
+          ],
+          "jsTransferKiB": [
+            213,
+            213
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 910,
+            "tbtMs": 42,
+            "cls": 0,
+            "transferKiB": 367.9,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 134,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 910,
+            "tbtMs": 138,
+            "cls": 0,
+            "transferKiB": 367.9,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 197,
+              "unattributableMs": 197
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 65,
+            "cls": 0,
+            "transferKiB": 367.9,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 145,
+              "unattributableMs": 73
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 908,
+          "tbtMs": 20,
+          "cls": 0,
+          "transferKiB": 313.3,
+          "jsTransferKiB": 157.8
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            907,
+            909
+          ],
+          "tbtMs": [
+            18,
+            25
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            313.3,
+            313.3
+          ],
+          "jsTransferKiB": [
+            157.8,
+            157.8
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 18,
+            "cls": 0,
+            "transferKiB": 313.3,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 85,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 20,
+            "cls": 0,
+            "transferKiB": 313.3,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 134,
+              "unattributableMs": 134
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "tbtMs": 25,
+            "cls": 0,
+            "transferKiB": 313.3,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 100,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -54.6,
+        "transferPct": -14.8,
+        "jsTransferKiB": -55.2,
+        "tbtMs": -45,
+        "lcpMs": -2
+      }
+    },
+    {
+      "surface": "obsidian-agent-bridge",
+      "route": "/projects/obsidian-agent-bridge",
+      "before": {
+        "medians": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1058,
+          "tbtMs": 120,
+          "cls": 0,
+          "transferKiB": 467.7,
+          "jsTransferKiB": 213
+        },
+        "ranges": {
+          "performance": [
+            99,
+            99
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1057,
+            1059
+          ],
+          "tbtMs": [
+            114,
+            127
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            467.7,
+            467.7
+          ],
+          "jsTransferKiB": [
+            213,
+            213
+          ]
+        },
+        "runs": [
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1059,
+            "tbtMs": 114,
+            "cls": 0,
+            "transferKiB": 467.7,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 137,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1057,
+            "tbtMs": 120,
+            "cls": 0,
+            "transferKiB": 467.7,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 154,
+              "unattributableMs": 154
+            }
+          },
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 127,
+            "cls": 0,
+            "transferKiB": 467.7,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 148,
+              "unattributableMs": 128
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1058,
+          "tbtMs": 24,
+          "cls": 0,
+          "transferKiB": 413.2,
+          "jsTransferKiB": 157.8
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1057,
+            1058
+          ],
+          "tbtMs": [
+            21,
+            43
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            413.2,
+            413.2
+          ],
+          "jsTransferKiB": [
+            157.8,
+            157.8
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 24,
+            "cls": 0,
+            "transferKiB": 413.2,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 97,
+              "unattributableMs": 69
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 21,
+            "cls": 0,
+            "transferKiB": 413.2,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 92,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1057,
+            "tbtMs": 43,
+            "cls": 0,
+            "transferKiB": 413.2,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 104,
+              "unattributableMs": 104
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -54.5,
+        "transferPct": -11.7,
+        "jsTransferKiB": -55.2,
+        "tbtMs": -96,
+        "lcpMs": 0
+      }
+    },
+    {
+      "surface": "ai-agent-workspace",
+      "route": "/projects/ai-agent-workspace",
+      "before": {
+        "medians": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1058,
+          "tbtMs": 153,
+          "cls": 0,
+          "transferKiB": 349.5,
+          "jsTransferKiB": 213
+        },
+        "ranges": {
+          "performance": [
+            98,
+            99
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1057,
+            1060
+          ],
+          "tbtMs": [
+            114,
+            165
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            349.5,
+            349.5
+          ],
+          "jsTransferKiB": [
+            213,
+            213
+          ]
+        },
+        "runs": [
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1060,
+            "tbtMs": 114,
+            "cls": 0,
+            "transferKiB": 349.5,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 140,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1057,
+            "tbtMs": 153,
+            "cls": 0,
+            "transferKiB": 349.5,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 140,
+              "unattributableMs": 133
+            }
+          },
+          {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 165,
+            "cls": 0,
+            "transferKiB": 349.5,
+            "jsTransferKiB": 213,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 135,
+              "unattributableMs": 94
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1058,
+          "tbtMs": 24,
+          "cls": 0,
+          "transferKiB": 295,
+          "jsTransferKiB": 157.8
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1058,
+            1058
+          ],
+          "tbtMs": [
+            22,
+            28
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            295,
+            295
+          ],
+          "jsTransferKiB": [
+            157.8,
+            157.8
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 22,
+            "cls": 0,
+            "transferKiB": 295,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 94,
+              "unattributableMs": 68
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 24,
+            "cls": 0,
+            "transferKiB": 295,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 97,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1058,
+            "tbtMs": 28,
+            "cls": 0,
+            "transferKiB": 295,
+            "jsTransferKiB": 157.8,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 106,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -54.5,
+        "transferPct": -15.6,
+        "jsTransferKiB": -55.2,
+        "tbtMs": -129,
+        "lcpMs": 0
+      }
+    },
+    {
+      "surface": "credentials",
+      "route": "/credentials",
+      "before": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 911,
+          "tbtMs": 85,
+          "cls": 0,
+          "transferKiB": 384.8,
+          "jsTransferKiB": 206.2
+        },
+        "ranges": {
+          "performance": [
+            98,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            908,
+            912
+          ],
+          "tbtMs": [
+            39,
+            174
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            384.8,
+            384.8
+          ],
+          "jsTransferKiB": [
+            206.2,
+            206.2
+          ]
+        },
+        "runs": [
+          {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 911,
+            "tbtMs": 174,
+            "cls": 0,
+            "transferKiB": 384.8,
+            "jsTransferKiB": 206.2,
+            "longTasks": {
+              "count": 5,
+              "maxMs": 297,
+              "unattributableMs": 129
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "tbtMs": 39,
+            "cls": 0,
+            "transferKiB": 384.8,
+            "jsTransferKiB": 206.2,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 128,
+              "unattributableMs": 122
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 912,
+            "tbtMs": 85,
+            "cls": 0,
+            "transferKiB": 384.8,
+            "jsTransferKiB": 206.2,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 142,
+              "unattributableMs": 101
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 909,
+          "tbtMs": 19,
+          "cls": 0,
+          "transferKiB": 338.1,
+          "jsTransferKiB": 158.9
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            909,
+            909
+          ],
+          "tbtMs": [
+            17,
+            32
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            338.1,
+            338.1
+          ],
+          "jsTransferKiB": [
+            158.9,
+            158.9
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 32,
+            "cls": 0,
+            "transferKiB": 338.1,
+            "jsTransferKiB": 158.9,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 122,
+              "unattributableMs": 178
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 17,
+            "cls": 0,
+            "transferKiB": 338.1,
+            "jsTransferKiB": 158.9,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 84,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 19,
+            "cls": 0,
+            "transferKiB": 338.1,
+            "jsTransferKiB": 158.9,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 88,
+              "unattributableMs": 53
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -46.7,
+        "transferPct": -12.1,
+        "jsTransferKiB": -47.3,
+        "tbtMs": -66,
+        "lcpMs": -2
+      }
+    },
+    {
+      "surface": "github",
+      "route": "/github",
+      "before": {
+        "medians": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 761,
+          "tbtMs": 94,
+          "cls": 0,
+          "transferKiB": 327.9,
+          "jsTransferKiB": 202.6
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            760,
+            762
+          ],
+          "tbtMs": [
+            66,
+            117
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            327.9,
+            327.9
+          ],
+          "jsTransferKiB": [
+            202.6,
+            202.6
+          ]
+        },
+        "runs": [
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 762,
+            "tbtMs": 117,
+            "cls": 0,
+            "transferKiB": 327.9,
+            "jsTransferKiB": 202.6,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 153,
+              "unattributableMs": 142
+            }
+          },
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 761,
+            "tbtMs": 94,
+            "cls": 0,
+            "transferKiB": 327.9,
+            "jsTransferKiB": 202.6,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 151,
+              "unattributableMs": 151
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 760,
+            "tbtMs": 66,
+            "cls": 0,
+            "transferKiB": 327.9,
+            "jsTransferKiB": 202.6,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 136,
+              "unattributableMs": 77
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 757,
+          "tbtMs": 20,
+          "cls": 0,
+          "transferKiB": 294,
+          "jsTransferKiB": 168.2
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            757,
+            759
+          ],
+          "tbtMs": [
+            17,
+            32
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            294,
+            294
+          ],
+          "jsTransferKiB": [
+            168.2,
+            168.2
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 757,
+            "tbtMs": 32,
+            "cls": 0,
+            "transferKiB": 294,
+            "jsTransferKiB": 168.2,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 145,
+              "unattributableMs": 145
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "tbtMs": 17,
+            "cls": 0,
+            "transferKiB": 294,
+            "jsTransferKiB": 168.2,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 84,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 757,
+            "tbtMs": 20,
+            "cls": 0,
+            "transferKiB": 294,
+            "jsTransferKiB": 168.2,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 90,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -33.9,
+        "transferPct": -10.3,
+        "jsTransferKiB": -34.4,
+        "tbtMs": -74,
+        "lcpMs": -4
+      }
+    },
+    {
+      "surface": "resume",
+      "route": "/resume",
+      "before": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 907,
+          "tbtMs": 84,
+          "cls": 0,
+          "transferKiB": 323.1,
+          "jsTransferKiB": 196.5
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            907,
+            908
+          ],
+          "tbtMs": [
+            61,
+            95
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            323.1,
+            323.1
+          ],
+          "jsTransferKiB": [
+            196.5,
+            196.5
+          ]
+        },
+        "runs": [
+          {
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "tbtMs": 95,
+            "cls": 0,
+            "transferKiB": 323.1,
+            "jsTransferKiB": 196.5,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 166,
+              "unattributableMs": 166
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 84,
+            "cls": 0,
+            "transferKiB": 323.1,
+            "jsTransferKiB": 196.5,
+            "longTasks": {
+              "count": 4,
+              "maxMs": 166,
+              "unattributableMs": 166
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 61,
+            "cls": 0,
+            "transferKiB": 323.1,
+            "jsTransferKiB": 196.5,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 136,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "after": {
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 907,
+          "tbtMs": 17,
+          "cls": 0,
+          "transferKiB": 289.8,
+          "jsTransferKiB": 162.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            907,
+            909
+          ],
+          "tbtMs": [
+            16,
+            19
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "transferKiB": [
+            289.8,
+            289.8
+          ],
+          "jsTransferKiB": [
+            162.6,
+            162.6
+          ]
+        },
+        "runs": [
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 909,
+            "tbtMs": 16,
+            "cls": 0,
+            "transferKiB": 289.8,
+            "jsTransferKiB": 162.6,
+            "longTasks": {
+              "count": 2,
+              "maxMs": 81,
+              "unattributableMs": 0
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 19,
+            "cls": 0,
+            "transferKiB": 289.8,
+            "jsTransferKiB": 162.6,
+            "longTasks": {
+              "count": 3,
+              "maxMs": 129,
+              "unattributableMs": 129
+            }
+          },
+          {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "tbtMs": 17,
+            "cls": 0,
+            "transferKiB": 289.8,
+            "jsTransferKiB": 162.6,
+            "longTasks": {
+              "count": 1,
+              "maxMs": 83,
+              "unattributableMs": 0
+            }
+          }
+        ]
+      },
+      "delta": {
+        "transferKiB": -33.3,
+        "transferPct": -10.3,
+        "jsTransferKiB": -33.9,
+        "tbtMs": -67,
+        "lcpMs": 0
+      }
+    }
+  ]
+}

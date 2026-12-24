@@ -1,0 +1,18 @@
+{
+  "results": {
+    "focusRatios": {
+      "light": {
+        "ringOnBg": 4.95,
+        "ringOnSurface": 5.17,
+        "primaryButton": 5.17
+      },
+      "dark": {
+        "ringOnBg": 7.75,
+        "ringOnSurface": 7.31,
+        "primaryButton": 5.17
+      }
+    },
+    "consoleErrors": []
+  },
+  "failures": []
+}

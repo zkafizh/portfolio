@@ -1,0 +1,394 @@
+{
+  "generatedAt": "2026-12-23T10:14:49.226Z",
+  "base": "http://localhost:3100",
+  "total": 77,
+  "passed": 77,
+  "failed": 0,
+  "results": [
+    {
+      "name": "editorial: theme control switches to dark",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"stored\":\"dark\"}"
+    },
+    {
+      "name": "editorial: dark theme persists after reload",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "editorial: system theme resolves from OS preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\"}"
+    },
+    {
+      "name": "editorial: terminal help command runs",
+      "pass": true,
+      "detail": "$helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "editorial: terminal contact returns email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: terminal unknown command answers honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: terminal clear resets log",
+      "pass": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "editorial: copy email gives copied feedback",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\"}"
+    },
+    {
+      "name": "editorial: every in-page anchor resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: every internal link returns 200 (16 routes incl. CV)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: public CV PDF linked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: landmarks and single h1",
+      "pass": true,
+      "detail": "{\"h1\":1,\"main\":1,\"footer\":1,\"lang\":\"en\"}"
+    },
+    {
+      "name": "editorial: images have alt attributes and controls are named",
+      "pass": true,
+      "detail": "{\"noAlt\":0,\"unnamed\":0}"
+    },
+    {
+      "name": "editorial: privacy boundaries hold (no phone, no restricted repos)",
+      "pass": true,
+      "detail": "{\"phone\":false,\"restricted\":false}"
+    },
+    {
+      "name": "editorial: links to all nine case studies (9 unique)",
+      "pass": true,
+      "detail": "/projects/obsidian-agent-bridge,/projects/survive-the-random-chaos,/projects/cinematic-code-lyrics,/projects/motion-graphics-agent-skill,/projects/ppm-printing-service,/projects/campus-canteen,/projects/ai-agent-workspace,/projects/coin-collector,/projects/gas-leak-alert"
+    },
+    {
+      "name": "showcase: theme control switches to dark",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"stored\":\"dark\"}"
+    },
+    {
+      "name": "showcase: dark theme persists after reload",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "showcase: system theme resolves from OS preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\"}"
+    },
+    {
+      "name": "showcase: terminal help command runs",
+      "pass": true,
+      "detail": "d freelance work$ helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "showcase: terminal contact returns email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: terminal unknown command answers honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: terminal clear resets appended output (static rows stay)",
+      "pass": true,
+      "detail": "$ whoamiMuhammad Azka Hafizh$ studyPresident University · Informatics$ focusAI automation · Game systems · Creative tool"
+    },
+    {
+      "name": "showcase: quick command row runs the real command",
+      "pass": true,
+      "detail": " to internships and freelance work$ githubgithub.com/zkafizh"
+    },
+    {
+      "name": "showcase: copy email gives copied feedback",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\"}"
+    },
+    {
+      "name": "showcase: every in-page anchor resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: every internal link returns 200 (13 routes incl. CV)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: public CV PDF linked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: landmarks and single h1",
+      "pass": true,
+      "detail": "{\"h1\":1,\"main\":1,\"footer\":1,\"lang\":\"en\"}"
+    },
+    {
+      "name": "showcase: images have alt attributes and controls are named",
+      "pass": true,
+      "detail": "{\"noAlt\":0,\"unnamed\":0}"
+    },
+    {
+      "name": "showcase: privacy boundaries hold (no phone, no restricted repos)",
+      "pass": true,
+      "detail": "{\"phone\":false,\"restricted\":false}"
+    },
+    {
+      "name": "showcase: links to all nine case studies (6 static + 9 stage tabs)",
+      "pass": true,
+      "detail": "6 static, 9 tabs"
+    },
+    {
+      "name": "minimal: theme control switches to dark",
+      "pass": true,
+      "detail": "{\"attr\":\"dark\",\"stored\":\"dark\"}"
+    },
+    {
+      "name": "minimal: dark theme persists after reload",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "minimal: system theme resolves from OS preference",
+      "pass": true,
+      "detail": "{\"attr\":\"light\",\"stored\":\"system\"}"
+    },
+    {
+      "name": "minimal: terminal help command runs",
+      "pass": true,
+      "detail": "$helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "minimal: terminal contact returns email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: terminal unknown command answers honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: terminal clear resets log",
+      "pass": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "minimal: copy email gives copied feedback",
+      "pass": true,
+      "detail": "{\"copied\":\"true\",\"text\":\"CopiedEmail address copied to clipboard\"}"
+    },
+    {
+      "name": "minimal: every in-page anchor resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: every internal link returns 200 (16 routes incl. CV)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: public CV PDF linked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: landmarks and single h1",
+      "pass": true,
+      "detail": "{\"h1\":1,\"main\":1,\"footer\":1,\"lang\":\"en\"}"
+    },
+    {
+      "name": "minimal: images have alt attributes and controls are named",
+      "pass": true,
+      "detail": "{\"noAlt\":0,\"unnamed\":0}"
+    },
+    {
+      "name": "minimal: privacy boundaries hold (no phone, no restricted repos)",
+      "pass": true,
+      "detail": "{\"phone\":false,\"restricted\":false}"
+    },
+    {
+      "name": "minimal: links to all nine case studies (9 unique)",
+      "pass": true,
+      "detail": "/projects/obsidian-agent-bridge,/projects/survive-the-random-chaos,/projects/cinematic-code-lyrics,/projects/motion-graphics-agent-skill,/projects/ppm-printing-service,/projects/campus-canteen,/projects/ai-agent-workspace,/projects/coin-collector,/projects/gas-leak-alert"
+    },
+    {
+      "name": "showcase stage: default panel and 9 tabs",
+      "pass": true,
+      "detail": "{\"title\":\"Obsidian Agent Bridge\",\"tabs\":9,\"count\":\"9 of 9 builds\"}"
+    },
+    {
+      "name": "showcase stage: / shortcut focuses the search input",
+      "pass": true,
+      "detail": "pb-stage-search"
+    },
+    {
+      "name": "showcase stage: filter narrows to matching project and updates panel",
+      "pass": true,
+      "detail": "{\"tabs\":1,\"count\":\"1 of 9 builds\",\"title\":\"Campus Canteen\"}"
+    },
+    {
+      "name": "showcase stage: multi-word filter matches categories across builds",
+      "pass": true,
+      "detail": "Campus Canteen, Gas Leak Alert"
+    },
+    {
+      "name": "showcase stage: empty state with reset action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase stage: reset restores all builds and panel",
+      "pass": true,
+      "detail": "{\"tabs\":9,\"count\":\"9 of 9 builds\",\"title\":\"Obsidian Agent Bridge\",\"focus\":\"pb-stage-search\"}"
+    },
+    {
+      "name": "showcase stage: ArrowDown selects next project and swaps media/link",
+      "pass": true,
+      "detail": "{\"title\":\"Survive the Random Chaos\",\"focused\":\"pb-tab-survive-the-random-chaos\",\"selected\":\"pb-tab-survive-the-random-chaos\",\"caseHref\":\"/projects/survive-the-random-chaos\",\"img\":\"/_next/image?url=%2Fimages%2Fsurvive-lobby.webp&w=3840&q=75\"}"
+    },
+    {
+      "name": "showcase stage: no-media project states the boundary honestly",
+      "pass": true,
+      "detail": "{\"title\":\"Gas Leak Alert\",\"emptyMedia\":\"No publishable screenshot exists for this build. The case study explains what is public and what is not.\",\"metric\":\"Simulated\"}"
+    },
+    {
+      "name": "showcase stage: all nine tabs open their matching case study",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal work index: 9 rows, ticker 2x9 items",
+      "pass": true,
+      "detail": "{\"rows\":9,\"ticker\":18,\"firstHref\":\"/projects/obsidian-agent-bridge\"}"
+    },
+    {
+      "name": "minimal lens: hover first row shows lens with matching project image",
+      "pass": true,
+      "detail": "{\"on\":true,\"transform\":\"translate3d(316.8px, -103px, 0px)\",\"src\":\"/images/obsidian-agent-bridge.svg\",\"opacity\":\"1\",\"title\":\"Obsidian Agent Bridge\"}"
+    },
+    {
+      "name": "minimal lens: moving to second row swaps image and lens position",
+      "pass": true,
+      "detail": "{\"src\":\"/images/survive-lobby.webp\",\"before\":\"translate3d(316.8px, -103px, 0px)\",\"after\":\"translate3d(316.8px, -31px, 0px)\"}"
+    },
+    {
+      "name": "minimal lens: no-media project shows numbered blue lens",
+      "pass": true,
+      "detail": "{\"fallback\":\"09\",\"on\":true}"
+    },
+    {
+      "name": "minimal lens: hides when pointer leaves the list",
+      "pass": true,
+      "detail": "false"
+    },
+    {
+      "name": "minimal lens: keyboard focus previews focused row",
+      "pass": true,
+      "detail": "{\"on\":true,\"src\":\"/images/cinematic-poster.webp\",\"title\":\"Cinematic Code Lyrics\"}"
+    },
+    {
+      "name": "minimal ticker: pause control works and reports state",
+      "pass": true,
+      "detail": "{\"paused\":true,\"pressed\":\"true\",\"text\":\"Play evidence ticker\",\"state\":\"paused\"}"
+    },
+    {
+      "name": "editorial: mobile menu opens as modal with focus inside and inert background",
+      "pass": true,
+      "detail": "{\"exists\":true,\"role\":\"dialog\",\"modal\":\"true\",\"focusInside\":true,\"inertMain\":true,\"inertFooter\":true,\"bodyOverflow\":\"hidden\",\"links\":10,\"triggerExpanded\":\"true\"}"
+    },
+    {
+      "name": "editorial: mobile menu traps Tab at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial: theme switches inside mobile menu",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "editorial: Escape closes mobile menu and returns focus",
+      "pass": true,
+      "detail": "{\"dialog\":false,\"focusReturned\":true,\"inertMain\":false,\"inertFooter\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "showcase: mobile menu opens as modal with focus inside and inert background",
+      "pass": true,
+      "detail": "{\"exists\":true,\"role\":\"dialog\",\"modal\":\"true\",\"focusInside\":true,\"inertMain\":true,\"inertFooter\":true,\"bodyOverflow\":\"hidden\",\"links\":10,\"triggerExpanded\":\"true\"}"
+    },
+    {
+      "name": "showcase: mobile menu traps Tab at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "showcase: theme switches inside mobile menu",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "showcase: Escape closes mobile menu and returns focus",
+      "pass": true,
+      "detail": "{\"dialog\":false,\"focusReturned\":true,\"inertMain\":false,\"inertFooter\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "minimal: mobile menu opens as modal with focus inside and inert background",
+      "pass": true,
+      "detail": "{\"exists\":true,\"role\":\"dialog\",\"modal\":\"true\",\"focusInside\":true,\"inertMain\":true,\"inertFooter\":true,\"bodyOverflow\":\"hidden\",\"links\":13,\"triggerExpanded\":\"true\"}"
+    },
+    {
+      "name": "minimal: mobile menu traps Tab at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimal: theme switches inside mobile menu",
+      "pass": true,
+      "detail": "dark"
+    },
+    {
+      "name": "minimal: Escape closes mobile menu and returns focus",
+      "pass": true,
+      "detail": "{\"dialog\":false,\"focusReturned\":true,\"inertMain\":false,\"inertFooter\":false,\"bodyOverflow\":\"\"}"
+    },
+    {
+      "name": "editorial: reduced motion collapses animation and keeps content",
+      "pass": true,
+      "detail": "{\"hero\":{\"name\":\"pa-rise\",\"duration\":\"1e-05s\",\"display\":\"block\"},\"extra\":{},\"overflow\":0}"
+    },
+    {
+      "name": "showcase: reduced motion collapses animation and keeps content",
+      "pass": true,
+      "detail": "{\"hero\":{\"name\":\"pb-rise\",\"duration\":\"1e-05s\",\"display\":\"block\"},\"extra\":{},\"overflow\":0}"
+    },
+    {
+      "name": "minimal: reduced motion collapses animation and keeps content",
+      "pass": true,
+      "detail": "{\"hero\":{\"name\":\"none\",\"duration\":\"0s\",\"display\":\"block\"},\"extra\":{\"ticker\":{\"name\":\"none\",\"duration\":\"0s\",\"display\":\"flex\"},\"toggle\":{\"name\":\"none\",\"duration\":\"1e-05s\",\"display\":\"none\"},\"title\":{\"name\":\"none\",\"duration\":\"0s\",\"display\":\"block\"}},\"overflow\":0}"
+    }
+  ]
+}

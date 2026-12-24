@@ -1,0 +1,417 @@
+{
+  "generatedAt": "2026-12-24T05:06:08.885Z",
+  "base": "http://localhost:3100",
+  "rawDir": "home:/portfolio-evidence-local/phase-g/raw",
+  "committedDir": "docs/evidence/phase-g/screenshots",
+  "screens": [
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 5891,
+      "consoleErrors": []
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4054,
+      "consoleErrors": []
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4109,
+      "consoleErrors": []
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 2961,
+      "consoleErrors": []
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 3422,
+      "consoleErrors": []
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 900,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist",
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4022,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4125,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4318,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4437,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4460,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 4596,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 3449,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 3764,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "desktop",
+      "height": 2913,
+      "consoleErrors": []
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 5891,
+      "consoleErrors": []
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4054,
+      "consoleErrors": []
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4109,
+      "consoleErrors": []
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 2961,
+      "consoleErrors": []
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 3422,
+      "consoleErrors": []
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 900,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist",
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4022,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4125,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4318,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4437,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4460,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 4596,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 3449,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 3764,
+      "consoleErrors": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "desktop",
+      "height": 2913,
+      "consoleErrors": []
+    },
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "projects",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "credentials",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "github",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "resume",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "not-found",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist",
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "light",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "projects",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "credentials",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "github",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "resume",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "not-found",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist",
+        "Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3100/does-not-exist"
+      ]
+    },
+    {
+      "route": "case-obsidian-agent-bridge",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-survive-the-random-chaos",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-cinematic-code-lyrics",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-motion-graphics-agent-skill",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ppm-printing-service",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-campus-canteen",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-ai-agent-workspace",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-coin-collector",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "case-gas-leak-alert",
+      "theme": "dark",
+      "viewport": "mobile",
+      "consoleErrors": []
+    },
+    {
+      "route": "home",
+      "theme": "light",
+      "viewport": "mobile-full",
+      "height": 10874,
+      "consoleErrors": []
+    }
+  ]
+}

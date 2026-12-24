@@ -3,28 +3,45 @@ import type { ProjectMedia as ProjectMediaType } from "@/content/types";
 
 export function ProjectMedia({
   media,
-  priority = false,
+  preload = false,
   sizes,
   className = "",
+  frameClassName = "",
+  fit = "cover",
+  aspect,
+  intrinsicAspect = false,
+  showCaption = true,
 }: {
   media: ProjectMediaType;
-  priority?: boolean;
+  preload?: boolean;
   sizes: string;
   className?: string;
+  frameClassName?: string;
+  fit?: "cover" | "contain";
+  aspect?: string;
+  intrinsicAspect?: boolean;
+  showCaption?: boolean;
 }) {
+  const frameAspect =
+    aspect ??
+    (intrinsicAspect ? `${media.width} / ${media.height}` : media.aspect);
+  const fitClass = fit === "contain" ? "is-contain" : "is-cover";
+
   return (
-    <figure className={className}>
+    <figure className={`project-media-figure${className ? ` ${className}` : ""}`}>
       <div
-        className="project-media relative overflow-hidden border border-line bg-surface"
-        style={{ aspectRatio: media.aspect }}
+        className={`project-media ${fitClass}${frameClassName ? ` ${frameClassName}` : ""}`}
+        style={{ aspectRatio: frameAspect }}
       >
         {media.kind === "video" ? (
           <video
-            className="h-full w-full object-cover"
+            className="project-media-el"
             controls
             preload="none"
             playsInline
             poster={media.poster}
+            width={media.width}
+            height={media.height}
             aria-label={media.alt}
           >
             <source src={media.src} type="video/mp4" />
@@ -34,18 +51,19 @@ export function ProjectMedia({
             src={media.src}
             alt={media.alt}
             fill
-            priority={priority}
-            loading={priority ? "eager" : "lazy"}
-            fetchPriority={priority ? "high" : "auto"}
+            preload={preload}
+            loading={preload ? "eager" : "lazy"}
+            fetchPriority={preload ? "high" : "auto"}
             sizes={sizes}
-            className="object-cover"
+            className="project-media-el"
             style={{ objectPosition: media.objectPosition }}
           />
         )}
       </div>
-      {media.caption ? (
-        <figcaption className="mt-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
-          {media.caption}
+      {showCaption && media.caption ? (
+        <figcaption className="ph-figure-caption project-media-caption">
+          <span>Fig.</span>
+          <span>{media.caption}</span>
         </figcaption>
       ) : null}
     </figure>

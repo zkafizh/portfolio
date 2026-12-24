@@ -1,24 +1,50 @@
 import Link from "next/link";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
+
+const helpfulLinks = [
+  { href: "/projects", label: "Projects" },
+  { href: "/github", label: "GitHub" },
+  { href: "/credentials", label: "Credentials" },
+  { href: "/resume", label: "Resume" },
+];
 
 export default function NotFound() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-[1320px] flex-col justify-center px-5 py-20 md:px-8">
-      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
-        404 / Not found
-      </p>
-      <h1 className="mt-5 max-w-[12ch] font-serif text-[clamp(3rem,8vw,6rem)] leading-[0.95] tracking-[-0.03em]">
-        This page is not part of the build.
-      </h1>
-      <p className="mt-6 max-w-[52ch] text-muted">
-        The portfolio is being rebuilt. The work and contact sections are on
-        the home page.
-      </p>
-      <Link
-        href="/"
-        className="mt-8 inline-flex w-fit items-center gap-2 border border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-paper transition-colors duration-200 hover:border-accent hover:text-accent"
-      >
-        Back to the home page
-      </Link>
-    </main>
+    <>
+      <SiteHeader />
+      <main id="main" tabIndex={-1}>
+        <div className="page-wrap nf-wrap">
+          <p className="ph-folio">
+            404 <span aria-hidden="true">/</span> Not found
+          </p>
+          <h1 className="nf-title">
+            This page <em>isn&apos;t here.</em>
+          </h1>
+          <p className="page-lede">
+            The address may be mistyped, or the page may have moved. Return to
+            the home page, or use one of the links below.
+          </p>
+          <div className="nf-actions">
+            <Link href="/" className="ph-btn ph-btn-primary">
+              Back to home
+            </Link>
+          </div>
+          <nav aria-label="Useful pages" className="nf-links">
+            <p className="ph-label">Useful pages</p>
+            <ul>
+              {helpfulLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="ph-link-quiet">
+                    {link.label} <span aria-hidden="true">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </main>
+      <SiteFooter />
+    </>
   );
 }

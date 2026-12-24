@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-24T09:08:00.000Z",
+  "surface": "home",
+  "mode": "mobile",
+  "runs": 1,
+  "note": "Supplementary single release-candidate local production run; Phase G.1 three-run medians remain the verified baseline (app tree identical). Lighthouse 13.8.0, headless Edge 159, production next start.",
+  "lighthouseVersion": "13.8.0",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "firstContentfulPaintMs": 1034.2,
+    "largestContentfulPaintMs": 1034.2,
+    "totalBlockingTimeMs": 42.8,
+    "cumulativeLayoutShift": 0,
+    "speedIndexMs": 1034.2,
+    "totalTransferBytes": 388162,
+    "totalTransferKiB": 379.1,
+    "requests": 18
+  },
+  "transferKiB": {
+    "document": 24.4,
+    "script": 159.9,
+    "stylesheet": 14.2,
+    "font": 173.9,
+    "image": 5.6,
+    "other": 1.1
+  }
+}

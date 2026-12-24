@@ -139,8 +139,11 @@ export interface GitHubRepository {
   stars: number;
   forks: number;
   updatedAt: string;
+  pushedAt: string;
   url: string;
+  homepage: string | null;
   topics: string[];
   isFork: boolean;
   isArchived: boolean;
+  license: string | null;
 }

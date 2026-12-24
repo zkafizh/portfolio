@@ -23,6 +23,10 @@ I try to keep the claims on the site honest: team projects are labelled as team 
 
 The full archive, including the AI Agent Workspace case study (the origin of Obsidian Agent Bridge), 3D Coin Collector, and Gas Leak Alert simulator, is on the site’s [projects page](https://zkafizh-portfolio.vercel.app/projects).
 
+## Design system
+
+The site uses the **Hybrid Editorial** design system documented in [`DESIGN.md`](./DESIGN.md): warm ivory and warm near-black themes, Newsreader display type, Geist UI/body type, Geist Mono metadata, editorial rules, and one Signal Blue accent. Themes support Auto (system), Light, and Dark with a pre-paint initialization script.
+
 ## What’s on the site
 
 - Project explorer with search, discipline filters, and sorting — every filter state is reachable by URL-free keyboard interaction, and results announce politely to screen readers.
@@ -31,17 +35,31 @@ The full archive, including the AI Agent Workspace case study (the origin of Obs
 - Résumé page with a downloadable one-page CV.
 - GitHub dashboard at `/github` plus a homepage summary: repository counts, languages, and featured repos, refreshed hourly.
 
+## Release and deployment
+
+The Hybrid Editorial release is prepared on the local release branch
+`release/portfolio-v3` from a clean squash commit based on `main`; the
+development history remains on `portfolio-v3` with its checkpoint tags. Pushing
+the release branch, opening a pull request, creating a Vercel Preview, merging
+to `main`, and promoting to production are explicit owner-approval gates. See
+[`docs/PROGRESS.md`](./docs/PROGRESS.md) for the current gate and
+[`docs/PHASE_H_RELEASE.md`](./docs/PHASE_H_RELEASE.md) for backups, verification
+evidence, and rollback instructions. Production remains on the previous
+deployment until the preview and production gates are approved.
+
 ## Tech stack
 
 - **Next.js 16** (App Router) and **React 19**
-- **TypeScript**, **Tailwind CSS 4**
-- **Motion** for the mobile menu, **Lucide** icons
-- Fonts: Instrument Serif, Manrope, JetBrains Mono (via `next/font`)
+- **TypeScript**, custom CSS design system (Tailwind/PostCSS and Motion dependencies removed; CSS-only motion)
+- **Lucide** icons
+- Fonts: Newsreader (display), Geist (UI/body), Geist Mono (metadata) via `next/font`
 - Deployed on **Vercel**
 
 ## GitHub data & fallback
 
 The GitHub dashboard is server-rendered. The server fetches my public repositories from the GitHub API (hourly revalidation) and falls back to a dated snapshot if the API is unreachable — the page always tells you which one you’re looking at (“GitHub API · hourly refresh” vs “Snapshot · GitHub unavailable”). There’s no contribution-graph scraping and no fake activity data.
+
+The fallback snapshot (`content/github-fallback.ts`) is refreshed manually with `node scripts/refresh-github-fallback.mjs`, which verifies the `zkafizh` account, fetches public (`type=owner`) repositories only, applies the same eligibility rules as the server normalizer, validates URLs and metadata, and refuses to write if the live data cannot be verified. The current snapshot is dated 2026-12-24 (6 eligible public repositories, 2 stars on originals).
 
 An optional `GITHUB_TOKEN` raises API rate limits. It’s read only on the server (`lib/github/server.ts`) — never expose it as a `NEXT_PUBLIC_` variable. Without a token the site still works via the unauthenticated rate limit and the snapshot fallback.
 
@@ -78,12 +96,13 @@ See `.env.example`.
 ## Repository layout
 
 ```text
-app/          routes: home, projects, case studies, credentials, github, resume
-components/   UI sections and interactive pieces (explorers, terminal, media)
-content/      typed content: profile, projects, case studies, credentials, résumé
-lib/          navigation, display helpers, server-only GitHub data layer
-public/       images, credential previews, downloadable CV
+app/          routes: home, projects, case studies, credentials, github, resume, API, OG
+components/   production UI: header/footer, project stage, terminal, explorers, dialog
+content/      typed content: profile, projects, case studies, credentials, résumé, fallback
+lib/          theme, menu dialog, SEO, display helpers, server-only GitHub data layer
+public/       images, credential previews, downloadable CV, case-study media
 docs/         design notes, checklists, and test evidence from building the site
+scripts/      local verification suites and manually invoked maintenance scripts
 ```
 
 ## Author

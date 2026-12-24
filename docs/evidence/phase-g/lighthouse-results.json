@@ -1,0 +1,1732 @@
+{
+  "generatedAt": "2026-12-24T04:43:52.537Z",
+  "base": "http://localhost:3100",
+  "tool": "Lighthouse CLI 13.8.0 via cached npx; headless Microsoft Edge 159; local production next start",
+  "conditions": {
+    "mobile": "Lighthouse default mobile emulation + simulated throttling",
+    "desktop": "Lighthouse --preset=desktop",
+    "mobileRunsPerSurface": 3,
+    "desktopRunsPerSurface": 1,
+    "desktopSurfaces": [
+      "home"
+    ]
+  },
+  "surfaces": [
+    {
+      "key": "home",
+      "route": "/",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 908,
+          "fcpMs": 908,
+          "cls": 0,
+          "tbtMs": 81,
+          "speedIndexMs": 908,
+          "totalKiB": 396.7,
+          "jsKiB": 169.3,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 5.6,
+          "documentKiB": 24.4
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            908,
+            908
+          ],
+          "fcpMs": [
+            908,
+            908
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            80,
+            121
+          ],
+          "speedIndexMs": [
+            908,
+            908
+          ],
+          "totalKiB": [
+            396.7,
+            396.7
+          ],
+          "jsKiB": [
+            169.3,
+            169.3
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            5.6,
+            5.6
+          ],
+          "documentKiB": [
+            24.4,
+            24.4
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "fcpMs": 908,
+            "cls": 0,
+            "tbtMs": 81,
+            "speedIndexMs": 908,
+            "totalKiB": 396.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 5.6,
+            "documentKiB": 24.4,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3651,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 11860,
+            "diagnostics": {
+              "longTasks": [
+                {
+                  "url": "/",
+                  "duration": 171,
+                  "startTime": 852
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "duration": 83,
+                  "startTime": 3475
+                },
+                {
+                  "url": "Unattributable",
+                  "duration": 75,
+                  "startTime": 754
+                }
+              ],
+              "bootupTime": [
+                {
+                  "url": "/",
+                  "totalMs": 525,
+                  "scriptMs": 12
+                },
+                {
+                  "url": "Unattributable",
+                  "totalMs": 253,
+                  "scriptMs": 2
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "totalMs": 196,
+                  "scriptMs": 160
+                }
+              ],
+              "mainThread": [
+                {
+                  "group": "Style & Layout",
+                  "durationMs": 409
+                },
+                {
+                  "group": "Other",
+                  "durationMs": 293
+                },
+                {
+                  "group": "Script Evaluation",
+                  "durationMs": 201
+                },
+                {
+                  "group": "Rendering",
+                  "durationMs": 61
+                },
+                {
+                  "group": "Script Parsing & Compilation",
+                  "durationMs": 34
+                },
+                {
+                  "group": "Parse HTML & CSS",
+                  "durationMs": 20
+                },
+                {
+                  "group": "Garbage Collection",
+                  "durationMs": 7
+                }
+              ],
+              "unusedJsKiB": 29.5,
+              "thirdParty": []
+            }
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "fcpMs": 908,
+            "cls": 0,
+            "tbtMs": 80,
+            "speedIndexMs": 908,
+            "totalKiB": 396.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 5.6,
+            "documentKiB": 24.4,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3712,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10676,
+            "diagnostics": {
+              "longTasks": [
+                {
+                  "url": "/",
+                  "duration": 176,
+                  "startTime": 838
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "duration": 97,
+                  "startTime": 3473
+                },
+                {
+                  "url": "Unattributable",
+                  "duration": 60,
+                  "startTime": 754
+                }
+              ],
+              "bootupTime": [
+                {
+                  "url": "/",
+                  "totalMs": 524,
+                  "scriptMs": 11
+                },
+                {
+                  "url": "Unattributable",
+                  "totalMs": 239,
+                  "scriptMs": 2
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "totalMs": 218,
+                  "scriptMs": 176
+                }
+              ],
+              "mainThread": [
+                {
+                  "group": "Style & Layout",
+                  "durationMs": 419
+                },
+                {
+                  "group": "Other",
+                  "durationMs": 273
+                },
+                {
+                  "group": "Script Evaluation",
+                  "durationMs": 218
+                },
+                {
+                  "group": "Rendering",
+                  "durationMs": 70
+                },
+                {
+                  "group": "Script Parsing & Compilation",
+                  "durationMs": 29
+                },
+                {
+                  "group": "Parse HTML & CSS",
+                  "durationMs": 16
+                },
+                {
+                  "group": "Garbage Collection",
+                  "durationMs": 8
+                }
+              ],
+              "unusedJsKiB": 29.5,
+              "thirdParty": []
+            }
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 908,
+            "fcpMs": 908,
+            "cls": 0,
+            "tbtMs": 121,
+            "speedIndexMs": 908,
+            "totalKiB": 396.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 5.6,
+            "documentKiB": 24.4,
+            "requestCount": 21,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3708,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10706,
+            "diagnostics": {
+              "longTasks": [
+                {
+                  "url": "/",
+                  "duration": 157,
+                  "startTime": 902
+                },
+                {
+                  "url": "Unattributable",
+                  "duration": 127,
+                  "startTime": 754
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "duration": 91,
+                  "startTime": 3475
+                }
+              ],
+              "bootupTime": [
+                {
+                  "url": "/",
+                  "totalMs": 481,
+                  "scriptMs": 12
+                },
+                {
+                  "url": "Unattributable",
+                  "totalMs": 333,
+                  "scriptMs": 2
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "totalMs": 205,
+                  "scriptMs": 168
+                }
+              ],
+              "mainThread": [
+                {
+                  "group": "Style & Layout",
+                  "durationMs": 375
+                },
+                {
+                  "group": "Other",
+                  "durationMs": 365
+                },
+                {
+                  "group": "Script Evaluation",
+                  "durationMs": 210
+                },
+                {
+                  "group": "Rendering",
+                  "durationMs": 60
+                },
+                {
+                  "group": "Script Parsing & Compilation",
+                  "durationMs": 35
+                },
+                {
+                  "group": "Parse HTML & CSS",
+                  "durationMs": 22
+                },
+                {
+                  "group": "Garbage Collection",
+                  "durationMs": 9
+                }
+              ],
+              "unusedJsKiB": 29.5,
+              "thirdParty": []
+            }
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 1,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 288,
+          "fcpMs": 260,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 260,
+          "totalKiB": 398.5,
+          "jsKiB": 169.3,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 7.4,
+          "documentKiB": 24.4
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            288,
+            288
+          ],
+          "fcpMs": [
+            260,
+            260
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            0,
+            0
+          ],
+          "speedIndexMs": [
+            260,
+            260
+          ],
+          "totalKiB": [
+            398.5,
+            398.5
+          ],
+          "jsKiB": [
+            169.3,
+            169.3
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            7.4,
+            7.4
+          ],
+          "documentKiB": [
+            24.4,
+            24.4
+          ]
+        },
+        "detail": [
+          {
+            "form": "desktop",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 288,
+            "fcpMs": 260,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 260,
+            "totalKiB": 398.5,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 7.4,
+            "documentKiB": 24.4,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3640.5,
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "settingsFormFactor": "desktop",
+            "durationMs": 10354,
+            "diagnostics": {
+              "longTasks": [
+                {
+                  "url": "/",
+                  "duration": 50,
+                  "startTime": 223
+                }
+              ],
+              "bootupTime": [
+                {
+                  "url": "/",
+                  "totalMs": 142,
+                  "scriptMs": 3
+                },
+                {
+                  "url": "Unattributable",
+                  "totalMs": 57,
+                  "scriptMs": 0
+                },
+                {
+                  "url": "/_next/static/chunks/1gyf99v0xm-hn.js",
+                  "totalMs": 56,
+                  "scriptMs": 44
+                }
+              ],
+              "mainThread": [
+                {
+                  "group": "Style & Layout",
+                  "durationMs": 112
+                },
+                {
+                  "group": "Other",
+                  "durationMs": 70
+                },
+                {
+                  "group": "Script Evaluation",
+                  "durationMs": 54
+                },
+                {
+                  "group": "Rendering",
+                  "durationMs": 17
+                },
+                {
+                  "group": "Script Parsing & Compilation",
+                  "durationMs": 8
+                },
+                {
+                  "group": "Parse HTML & CSS",
+                  "durationMs": 4
+                },
+                {
+                  "group": "Garbage Collection",
+                  "durationMs": 2
+                }
+              ],
+              "unusedJsKiB": 29.5,
+              "thirdParty": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "projects",
+      "route": "/projects",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 758,
+          "fcpMs": 758,
+          "cls": 0,
+          "tbtMs": 18,
+          "speedIndexMs": 758,
+          "totalKiB": 414,
+          "jsKiB": 171.4,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 31.9,
+          "documentKiB": 12
+        },
+        "ranges": {
+          "performance": [
+            99,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            758,
+            760
+          ],
+          "fcpMs": [
+            758,
+            760
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            17,
+            112
+          ],
+          "speedIndexMs": [
+            758,
+            760
+          ],
+          "totalKiB": [
+            414,
+            414
+          ],
+          "jsKiB": [
+            171.4,
+            171.4
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            31.9,
+            31.9
+          ],
+          "documentKiB": [
+            12,
+            12
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 760,
+            "fcpMs": 760,
+            "cls": 0,
+            "tbtMs": 17,
+            "speedIndexMs": 760,
+            "totalKiB": 414,
+            "jsKiB": 171.4,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 31.9,
+            "documentKiB": 12,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3757,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10555
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 758,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 18,
+            "speedIndexMs": 758,
+            "totalKiB": 414,
+            "jsKiB": 171.4,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 31.9,
+            "documentKiB": 12,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3565,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10444
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 99,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 758,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 112,
+            "speedIndexMs": 758,
+            "totalKiB": 414,
+            "jsKiB": 171.4,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 31.9,
+            "documentKiB": 12,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3632,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10436
+          }
+        ]
+      },
+      "desktop": {}
+    },
+    {
+      "key": "case-oab",
+      "route": "/projects/obsidian-agent-bridge",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 906,
+          "fcpMs": 756,
+          "cls": 0,
+          "tbtMs": 25,
+          "speedIndexMs": 756,
+          "totalKiB": 535.2,
+          "jsKiB": 190.7,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 118.5,
+          "documentKiB": 13.7
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            906,
+            907
+          ],
+          "fcpMs": [
+            756,
+            757
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            16,
+            46
+          ],
+          "speedIndexMs": [
+            756,
+            757
+          ],
+          "totalKiB": [
+            535.2,
+            535.2
+          ],
+          "jsKiB": [
+            190.7,
+            190.7
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            118.5,
+            118.5
+          ],
+          "documentKiB": [
+            13.7,
+            13.7
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 46,
+            "speedIndexMs": 756,
+            "totalKiB": 535.2,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 118.5,
+            "documentKiB": 13.7,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3556.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10243
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 16,
+            "speedIndexMs": 757,
+            "totalKiB": 535.2,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 118.5,
+            "documentKiB": 13.7,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3657,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10501
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 25,
+            "speedIndexMs": 756,
+            "totalKiB": 535.2,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 118.5,
+            "documentKiB": 13.7,
+            "requestCount": 30,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3573.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10459
+          }
+        ]
+      },
+      "desktop": {}
+    },
+    {
+      "key": "case-ai-workspace",
+      "route": "/projects/ai-agent-workspace",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 906,
+          "fcpMs": 756,
+          "cls": 0,
+          "tbtMs": 33,
+          "speedIndexMs": 756,
+          "totalKiB": 416.5,
+          "jsKiB": 190.7,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 1.8,
+          "documentKiB": 11.6
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            906,
+            907
+          ],
+          "fcpMs": [
+            756,
+            757
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            28,
+            48
+          ],
+          "speedIndexMs": [
+            756,
+            757
+          ],
+          "totalKiB": [
+            416.5,
+            416.5
+          ],
+          "jsKiB": [
+            190.7,
+            190.7
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            1.8,
+            1.8
+          ],
+          "documentKiB": [
+            11.6,
+            11.6
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 33,
+            "speedIndexMs": 756,
+            "totalKiB": 416.5,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 1.8,
+            "documentKiB": 11.6,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3601,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10397
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 906,
+            "fcpMs": 756,
+            "cls": 0,
+            "tbtMs": 28,
+            "speedIndexMs": 756,
+            "totalKiB": 416.5,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 1.8,
+            "documentKiB": 11.6,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3632,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10212
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 907,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 48,
+            "speedIndexMs": 757,
+            "totalKiB": 416.5,
+            "jsKiB": 190.7,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 1.8,
+            "documentKiB": 11.6,
+            "requestCount": 23,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3570,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10458
+          }
+        ]
+      },
+      "desktop": {}
+    },
+    {
+      "key": "credentials",
+      "route": "/credentials",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 1285,
+          "fcpMs": 760,
+          "cls": 0,
+          "tbtMs": 15,
+          "speedIndexMs": 760,
+          "totalKiB": 430.9,
+          "jsKiB": 159.5,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 70,
+          "documentKiB": 12.2
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            1284,
+            1285
+          ],
+          "fcpMs": [
+            759,
+            760
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            14,
+            17
+          ],
+          "speedIndexMs": [
+            759,
+            760
+          ],
+          "totalKiB": [
+            430.9,
+            430.9
+          ],
+          "jsKiB": [
+            159.5,
+            159.5
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            70,
+            70
+          ],
+          "documentKiB": [
+            12.2,
+            12.2
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1285,
+            "fcpMs": 760,
+            "cls": 0,
+            "tbtMs": 14,
+            "speedIndexMs": 760,
+            "totalKiB": 430.9,
+            "jsKiB": 159.5,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 70,
+            "documentKiB": 12.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3690.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10328
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1284,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 15,
+            "speedIndexMs": 759,
+            "totalKiB": 430.9,
+            "jsKiB": 159.5,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 70,
+            "documentKiB": 12.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3546.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10354
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 1285,
+            "fcpMs": 760,
+            "cls": 0,
+            "tbtMs": 17,
+            "speedIndexMs": 760,
+            "totalKiB": 430.9,
+            "jsKiB": 159.5,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 70,
+            "documentKiB": 12.2,
+            "requestCount": 22,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3636,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10479
+          }
+        ]
+      },
+      "desktop": {}
+    },
+    {
+      "key": "github",
+      "route": "/github",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 757,
+          "fcpMs": 757,
+          "cls": 0,
+          "tbtMs": 36,
+          "speedIndexMs": 757,
+          "totalKiB": 377.7,
+          "jsKiB": 169.3,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 0,
+          "documentKiB": 9.7
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            757,
+            759
+          ],
+          "fcpMs": [
+            757,
+            759
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            17,
+            63
+          ],
+          "speedIndexMs": [
+            757,
+            759
+          ],
+          "totalKiB": [
+            377.7,
+            377.7
+          ],
+          "jsKiB": [
+            169.3,
+            169.3
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            9.7,
+            9.7
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 63,
+            "speedIndexMs": 759,
+            "totalKiB": 377.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 9.7,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3485.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10307
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 757,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 36,
+            "speedIndexMs": 757,
+            "totalKiB": 377.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 9.7,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3677,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10290
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 757,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 17,
+            "speedIndexMs": 757,
+            "totalKiB": 377.7,
+            "jsKiB": 169.3,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 9.7,
+            "requestCount": 18,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3708,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 9974
+          }
+        ]
+      },
+      "desktop": {}
+    },
+    {
+      "key": "resume",
+      "route": "/resume",
+      "mobile": {
+        "runs": 3,
+        "medians": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "lcpMs": 758,
+          "fcpMs": 758,
+          "cls": 0,
+          "tbtMs": 47,
+          "speedIndexMs": 758,
+          "totalKiB": 349.7,
+          "jsKiB": 150,
+          "cssKiB": 14.2,
+          "fontKiB": 173.9,
+          "imageKiB": 0,
+          "documentKiB": 10.5
+        },
+        "ranges": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "bestPractices": [
+            100,
+            100
+          ],
+          "seo": [
+            100,
+            100
+          ],
+          "lcpMs": [
+            757,
+            759
+          ],
+          "fcpMs": [
+            757,
+            759
+          ],
+          "cls": [
+            0,
+            0
+          ],
+          "tbtMs": [
+            47,
+            67
+          ],
+          "speedIndexMs": [
+            757,
+            759
+          ],
+          "totalKiB": [
+            349.7,
+            349.7
+          ],
+          "jsKiB": [
+            150,
+            150
+          ],
+          "cssKiB": [
+            14.2,
+            14.2
+          ],
+          "fontKiB": [
+            173.9,
+            173.9
+          ],
+          "imageKiB": [
+            0,
+            0
+          ],
+          "documentKiB": [
+            10.5,
+            10.5
+          ]
+        },
+        "detail": [
+          {
+            "form": "mobile",
+            "run": 1,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 758,
+            "fcpMs": 758,
+            "cls": 0,
+            "tbtMs": 47,
+            "speedIndexMs": 758,
+            "totalKiB": 349.7,
+            "jsKiB": 150,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 10.5,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3552,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10226
+          },
+          {
+            "form": "mobile",
+            "run": 2,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 757,
+            "fcpMs": 757,
+            "cls": 0,
+            "tbtMs": 67,
+            "speedIndexMs": 757,
+            "totalKiB": 349.7,
+            "jsKiB": 150,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 10.5,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3767.5,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10266
+          },
+          {
+            "form": "mobile",
+            "run": 3,
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100,
+            "lcpMs": 759,
+            "fcpMs": 759,
+            "cls": 0,
+            "tbtMs": 47,
+            "speedIndexMs": 759,
+            "totalKiB": 349.7,
+            "jsKiB": 150,
+            "cssKiB": 14.2,
+            "fontKiB": 173.9,
+            "imageKiB": 0,
+            "documentKiB": 10.5,
+            "requestCount": 15,
+            "lighthouseVersion": "13.8.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+            "benchmarkIndex": 3623,
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "settingsFormFactor": "mobile",
+            "durationMs": 10216
+          }
+        ]
+      },
+      "desktop": {}
+    }
+  ]
+}

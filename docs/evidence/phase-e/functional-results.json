@@ -1,0 +1,624 @@
+{
+  "total": 122,
+  "passed": 122,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "sitemap 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap 14 URLs",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "name": "route 200 /",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /credentials",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /github",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /resume",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/obsidian-agent-bridge",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/survive-the-random-chaos",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/cinematic-code-lyrics",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/motion-graphics-agent-skill",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/ppm-printing-service",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/campus-canteen",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/ai-agent-workspace",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/coin-collector",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route 200 /projects/gas-leak-alert",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "invalid route 404 /does-not-exist",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "invalid route 404 /projects/not-a-slug",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "404 h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 has header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 has footer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 has main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 home button href",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 useful links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "404 removes obsolete rebuild copy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public CV 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "public CV content-type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public CV size",
+      "pass": true,
+      "detail": "6905"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-Modern.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-Private.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV 404 /cv/Muhammad-Azka-Hafizh-CV-ATS.docx",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "private CV 404 /local-deliverables/CV/Muhammad-Azka-Hafizh-CV-ATS.pdf",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "credentials h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials 12 records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials initial count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials four category buttons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials filter count",
+      "pass": true,
+      "detail": "5 of 12 credentials"
+    },
+    {
+      "name": "credentials filter rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials filter pressed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials filter+search count",
+      "pass": true,
+      "detail": "2 of 12 credentials"
+    },
+    {
+      "name": "credentials search count",
+      "pass": true,
+      "detail": "2 of 12 credentials"
+    },
+    {
+      "name": "credentials search results",
+      "pass": true,
+      "detail": "Data Science Fundamentals | Introduction to Financial Literacy"
+    },
+    {
+      "name": "credentials empty message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials reset count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials reset focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials reset category",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "credentials three verification links",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "credentials verification targets safe",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog aria-modal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog labelled title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog focus inside",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog scroll locked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog image loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog counter starts 1 of 12",
+      "pass": true,
+      "detail": "1 of 12"
+    },
+    {
+      "name": "dialog ArrowRight increments",
+      "pass": true,
+      "detail": "2 of 12"
+    },
+    {
+      "name": "dialog ArrowLeft decrements",
+      "pass": true,
+      "detail": "1 of 12"
+    },
+    {
+      "name": "dialog Escape closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog focus restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog scroll restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github freshness label",
+      "pass": true,
+      "detail": "GitHub API · hourly refreshFetched 18 Dec 2026, 21:52 GMT+7"
+    },
+    {
+      "name": "github profile link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github featured section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github languages section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github initial count format",
+      "pass": true,
+      "detail": "6 of 6 repositories"
+    },
+    {
+      "name": "github has repositories",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "github search remotion",
+      "pass": true,
+      "detail": "2 of 6 repositories"
+    },
+    {
+      "name": "github language filter",
+      "pass": true,
+      "detail": "1 of 6 repositories"
+    },
+    {
+      "name": "github kind filter pressed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github sort name alphabetical",
+      "pass": true,
+      "detail": "CanteenApp, cinematic-code-lyrics, motion-graphics-agent-skill, obsidian-agent-bridge, portfolio, StudentApp"
+    },
+    {
+      "name": "github empty message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github reset count",
+      "pass": true,
+      "detail": "6 of 6 repositories"
+    },
+    {
+      "name": "github reset focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github reset sort",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github repo links safe",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "github case study link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume five section headings",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "resume verified facts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume PDF link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume social links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume email link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resume credentials link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OG image 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "OG image content-type",
+      "pass": true,
+      "detail": "image/png"
+    },
+    {
+      "name": "OG image 1200x630",
+      "pass": true,
+      "detail": "1200x630"
+    },
+    {
+      "name": "home og:image metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home twitter metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /credentials",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "og:url /credentials",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /github",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "og:url /github",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /resume",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "og:url /resume",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "default system theme light",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "system theme follows OS dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu inert background",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu scroll locked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu eight links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu Escape closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu focus returns to trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu inert removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "single theme-color meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark persists reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark persists navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme light selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme system selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage terminal help",
+      "pass": true,
+      "detail": "$helpwhoami · study · focus · status · contact · github · clear"
+    },
+    {
+      "name": "homepage terminal contact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage terminal clear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "projects 9 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "projects header preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "case study h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "case study breadcrumb",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no unexpected console errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no hydration warnings",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "consoleMessages": [
+    {
+      "label": "404",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}
