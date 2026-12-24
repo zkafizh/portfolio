@@ -2,7 +2,7 @@
 name: Azka Hafizh Portfolio V3
 codename: Hybrid Editorial
 version: 3.1
-status: approved; integrated on portfolio-v3 (pending release)
+status: live in production (released 2026-12-24)
 direction: 55% Editorial Developer / 40% Engineering Showcase / 5% Experimental Minimalism
 dial: ENERGY 4 / RHYTHM 4 / MOTION 3
 source_of_truth: this file
@@ -22,8 +22,7 @@ evidence workbench. Warm paper, precise rules, real project media, and one
 restrained Signal Blue mark.
 
 The approved direction is the Phase F.1.1 Concept D Hybrid, promoted into the
-production app tree in Phase F.2 (local branch `portfolio-v3`; not yet
-deployed):
+production app tree in Phase F.2 and released on 2026-12-24:
 
 | Source | Share | What carries over |
 | --- | --- | --- |

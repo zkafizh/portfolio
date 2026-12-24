@@ -2,23 +2,22 @@
 
 ## Portfolio V3 — Hybrid Editorial
 
-Status (2026-12-24): Phase H.1 release preparation is complete locally on
-branch `release/portfolio-v3` (one clean squash commit based on `origin/main`
-`2f9ede5`) in isolated worktree `home:/portfolio-vercel-release`. The
-application tree matches the approved G.1 checkpoint
-`checkpoint/phase-g1-release-ready` (`3a9be1c`); release-only documentation
-differences and verification evidence are recorded in
-`docs/PHASE_H_RELEASE.md` and `docs/evidence/phase-h/`. Local backups were
-verified (complete Git bundle, SHA-256 `a6587a54…`; G.1 archive 626/626; dirty
-`AGENTS.md` patch preserved separately). Release-candidate checks pass: lint,
-typecheck, production build (20 routes), `npm audit` 0, functional 109/109,
-cross-browser 66/66 checks + 180/180 route-matrix, axe 74/74 (0 violations),
-responsive/zoom 261/261, media 51 images/3 videos/0 broken, GitHub live and
-invalid-token/network-failure fallback fixtures, and supplementary mobile
-Lighthouse home 100/100/100/100 (379.1 KiB; G.1 3-run baseline 99/100/100/100,
-LCP 908 ms, TBT 138 ms, CLS 0). **No push, PR, preview, merge, deploy or
-history rewrite has been performed; Gate H.1 awaits explicit owner approval.**
-Production remains V2 at deployment `dpl_M87PLzZRCb2HQWhnBVU61ZqVEq8N`.
+Status (2026-12-24): **Portfolio V3 is live in production and in maintenance-only mode.**
+Production runs on Vercel at `https://zkafizh-portfolio.vercel.app` from
+`main` commit `e5c334edb35ad6bee594c3f239b9fd6f9391254c` (release PR #1 followed
+by the GitHub timezone hydration hotfix PR #2). Final production verification:
+109/109 functional checks, 74/74 automated accessibility runs (0 violations),
+261/261 responsive/zoom runs, 51 images + 3 videos with 0 broken, and 0
+reported npm audit vulnerabilities. Production mobile Lighthouse medians:
+homepage 94/100/100/100 (documented performance exception accepted by the
+owner), Projects 99/100/100/100, and the remaining five surfaces
+100/100/100/100. GitHub Pages was disabled on 2026-12-24; Vercel is the
+canonical and only production host.
+
+The notes below record the development phases and the pre-release Phase H.1
+state. Where they mention pending approval or production V2, they describe the
+state at that time; the release and hotfix are summarized under "Phase
+H.2–H.3.1 outputs" below.
 
 Phases A through G.1 were completed and verified on local branch
 `portfolio-v3` (baseline `main` `2f9ede5`). Checkpoints:
@@ -32,10 +31,10 @@ Phases A through G.1 were completed and verified on local branch
 `checkpoint/phase-g-verified` (Phase G commit),
 `checkpoint/phase-g1-start` (pre-G.1 start), and
 `checkpoint/phase-g1-release-ready` (Phase G.1 commit). A local release branch
-`release/portfolio-v3` (single clean squash commit on `origin/main`) and
-release worktree `home:/portfolio-vercel-release` were prepared for Phase H.1;
-the development branch, all checkpoints, and separate backups remain intact.
-Nothing pushed, merged, previewed, or deployed. Production remains V2.
+`release/portfolio-v3` (single clean squash commit on `origin/main`) and an
+isolated release worktree were prepared for Phase H.1; the development branch,
+all checkpoints, and separate backups remain intact. At Gate H.1, nothing had
+been pushed, merged, previewed, or deployed, and production was still V2.
 
 | Phase | Status | Notes |
 |---|---|---|
@@ -49,10 +48,33 @@ Nothing pushed, merged, previewed, or deployed. Production remains V2.
 | F.1.1 — Hybrid design refinement | Approved; promoted in F.2 | Concept D Hybrid prototype at `/prototypes/hybrid` approved; source/thumbnail archive kept locally; prototype route removed from production build |
 | F.2 — Production integration of approved direction | Complete locally; verified in Phase G | Hybrid Editorial promoted to `/` and all routes/states; prototype routes/assets/fonts removed; lint/typecheck/build, 69/69 functional, 67/67 axe (0 violations), 5,042 contrast samples (0 failures), 336 viewport/zoom runs (0 issues), Lighthouse 100/100/100/100 mobile medians; see `docs/PHASE_F2_HYBRID_PRODUCTION.md` |
 | G — Verification and regression | Complete locally (2026-12-24) | Independent audit: 109/109 functional, 74/74 axe runs 0 violations, 5,042 contrast samples 0 failures, 0 small targets/heading issues, 261/261 viewport/zoom runs, 51 images + 3 videos 0 broken; fixed CSP/headers, OG/Twitter images, reduced-motion scroll, featured-repo mapping, stale fallback (2026-12-24, 6 repos/2 stars), docs/local paths; see `docs/PHASE_G_VERIFICATION.md` |
-| G.1 — Final verification and pre-release cleanup | Complete locally (2026-12-24); release-ready pending owner approval | Chromium/Firefox/WebKit 66/66 checks + 180/180 route-matrix, Windows UIA 7/7, 109/109 functional, 74/74 axe (0 violations), 5,042 contrast samples (0 failures), 261/261 responsive/zoom runs, 51 images + 3 videos 0 broken; removed 4 unused dependencies + PostCSS config (25 packages pruned), renamed package `portfolio-v3`; archived 626 files/244.6 MiB, removed 622/244.6 MiB; mobile Lighthouse Home 99/100/100/100 (LCP 908 ms, TBT 138 ms, CLS 0, 379.1 KiB), six other surfaces 100/100/100/100; see `docs/PHASE_G1_VERIFICATION.md` |
-| H — Release and deployment | In progress — H.1 local release prep complete; awaiting owner approval | Clean squash commit `release/portfolio-v3` based on `origin/main`; application tree matches G.1 checkpoint; backups verified; release-candidate lint/typecheck/build/audit, functional 109/109, cross-browser 66/66 + 180/180 matrix, axe 74/74 0 violations, responsive 261/261, media 0 broken, live/fallback fixtures pass; no push/PR/preview/deploy; see `docs/PHASE_H_RELEASE.md` |
+| G.1 — Final verification and pre-release cleanup | Complete (2026-12-24); released in Phase H | Chromium/Firefox/WebKit 66/66 checks + 180/180 route-matrix, Windows UIA 7/7, 109/109 functional, 74/74 axe (0 violations), 5,042 contrast samples (0 failures), 261/261 responsive/zoom runs, 51 images + 3 videos 0 broken; removed 4 unused dependencies + PostCSS config (25 packages pruned), renamed package `portfolio-v3`; archived 626 files/244.6 MiB, removed 622/244.6 MiB; mobile Lighthouse Home 99/100/100/100 (LCP 908 ms, TBT 138 ms, CLS 0, 379.1 KiB), six other surfaces 100/100/100/100; see `docs/PHASE_G1_VERIFICATION.md` |
+| H — Release and deployment | Complete (2026-12-24) | PR #1 merged `release/portfolio-v3` into `main`; hotfix PR #2 merged `4714a16` as `e5c334e` to fix GitHub date hydration across time zones; Vercel production verified (109/109 functional, 74/74 axe, 261/261 responsive/zoom, 0 reported audit vulnerabilities); homepage Lighthouse median 94/100/100/100 (accepted exception); GitHub Pages disabled; maintenance-only mode; see `docs/PHASE_H_RELEASE.md` |
 
-### Phase H.1 outputs (release candidate preparation)
+### Phase H.2–H.3.1 outputs (release, hotfix, and production verification)
+
+- **Release:** PR #1 merged `release/portfolio-v3` into `main` as
+  `b30fa14eed2bb1befbc751346b4a59c78927ae71`; the Vercel production deployment
+  completed successfully.
+- **Production hotfix:** PR #2 fixed the `/github` hydration/theme defect by
+  pinning `formatRepoDate()` and `formatTimestamp()` to UTC
+  (`4714a162d08b3b05b4e11e51f38fc977cbee0498`); merge commit and live `main`
+  is `e5c334edb35ad6bee594c3f239b9fd6f9391254c`. Added durable
+  `npm run test:timezone` regression (five time zones, three engines).
+- **Final production verification (2026-12-24):** 109/109
+  functional/privacy/security/SEO checks, 74/74 axe runs with 0 violations
+  (5,042 contrast samples, 0 failures), 261/261 responsive/zoom runs,
+  51 images + 3 videos with 0 broken, 0 reported npm audit vulnerabilities;
+  production timezone regression 107/108 (one Firefox cached HTTP 304 status
+  assertion; behavior passed). Production mobile Lighthouse medians: home
+  94/100/100/100 (LCP 1099 ms, TBT 275 ms, CLS 0, 373.3 KiB; accepted
+  exception under a lower host benchmark), Projects 99/100/100/100, and the
+  other five surfaces 100/100/100/100.
+- **Administrative closure:** legacy GitHub Pages disabled on 2026-12-24;
+  Vercel remains the canonical production host. Portfolio V3 is in
+  maintenance-only mode.
+
+### Phase H.1 outputs (release candidate preparation, historical)
 
 - **Backups/recovery:** complete local Git bundle
   `home:/portfolio-evidence-local/phase-h/backup/portfolio-vercel-20261224.bundle`
